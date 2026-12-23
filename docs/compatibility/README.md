@@ -18,8 +18,8 @@ Nothing in this table was verified by running a model conversation.
 | Agents (subagents) | Yes, `.claude/agents/` | Copy | | Rendered | https://code.claude.com/docs/en/sub-agents |
 | Rules | Yes, `.claude/rules/` | Copy | | Rendered | https://code.claude.com/docs/en/memory |
 | MCP servers | Yes, `.mcp.json` | Merge into `mcpServers` | User approves project servers on first use | Rendered | https://code.claude.com/docs/en/mcp |
-| Plugin marketplace | Yes | Generated manifests and bundles | Skills are namespaced by plugin | Tested: `claude plugin validate` passed for the marketplace and all 27 plugins | https://code.claude.com/docs/en/plugin-marketplaces |
-| Session-only loading | Yes, `--plugin-dir`, `--mcp-config` | Generated overlay directory | Cannot hide project-level components | Rendered; launching a session with the overlay was not exercised | https://code.claude.com/docs/en/cli-reference |
+| Plugin marketplace | Yes | Generated manifests and bundles | Skills are namespaced by plugin | Tested: `claude plugin validate` passed for the marketplace and all 27 plugins; `marketplace add`, `plugin install` and `plugin uninstall` from a fresh clone succeeded with an isolated configuration directory | https://code.claude.com/docs/en/plugin-marketplaces |
+| Session-only loading | Yes, `--plugin-dir`, `--mcp-config` | Generated overlay directory | Cannot hide project-level components | Tested in part: two overlays created side by side and each passed `claude plugin validate`; starting a model session with an overlay was not exercised | https://code.claude.com/docs/en/cli-reference |
 | Hooks | Yes | None shipped | | Not applicable | https://code.claude.com/docs/en/hooks |
 
 ## Cursor (documentation as served on the date above)
@@ -81,7 +81,8 @@ No live connection to any of these servers was made during the build.
 | System | Evidence |
 |---|---|
 | Windows 11, Python 3.12 | Full test suite and validation run locally |
-| Ubuntu (GitHub-hosted), Python 3.10 and 3.12 | Run by the `validate` workflow on every push to `v2`; see the workflow results |
+| Ubuntu 24.04 under WSL, Python 3.12.3 | Validation, drift check and full test suite run locally |
+| Ubuntu (GitHub-hosted), Python 3.10 and 3.12; Windows (GitHub-hosted) | Run by the `validate` workflow on every push to `v2`; see the workflow results |
 | macOS | Not tested |
 
 ## Not verified, stated once

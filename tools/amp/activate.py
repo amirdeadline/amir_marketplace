@@ -413,7 +413,8 @@ def session_start(catalog: Catalog, project: Path, enable: list[str], disable: l
     for sub in ("tmp", "work", "logs", "outputs"):
         (sdir / sub).mkdir(parents=True, exist_ok=True)
     write_json(plugin / ".claude-plugin" / "plugin.json",
-               {"name": "amir-session", "version": version(catalog.root), "description": f"Session overlay {sid}"})
+               {"name": "amir-session", "version": version(catalog.root), "description": f"Session overlay {sid}",
+                "author": {"name": "Amir Marketplace"}})
     for cid in session_only:
         component = catalog.components[cid]
         if component.kind == "skill":

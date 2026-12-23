@@ -1,6 +1,5 @@
 """Render the real catalog for every client into a temporary project and check the documented shapes."""
 import json
-import tomllib
 from pathlib import Path
 
 import pytest
@@ -57,6 +56,7 @@ def test_claude_cursor_and_vscode_mcp_files_have_client_keys(rendered):
 
 
 def test_codex_block_parses_and_uses_codex_keys(rendered):
+    tomllib = pytest.importorskip("tomllib", reason="the TOML parser is in the standard library from Python 3.11")
     _, project, _ = rendered
     servers = tomllib.loads((project / ".codex/config.toml").read_text(encoding="utf-8"))["mcp_servers"]
     assert servers["github"]["bearer_token_env_var"] == "GITHUB_PERSONAL_ACCESS_TOKEN"

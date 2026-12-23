@@ -149,7 +149,7 @@ def test_mcp_rendering_per_client_preserves_user_servers(catalog, project):
 
 
 def test_generated_codex_block_is_valid_toml(catalog, project):
-    import tomllib
+    tomllib = pytest.importorskip("tomllib", reason="the TOML parser is in the standard library from Python 3.11")
     activate.change_project(catalog, project, ["docs-server", "remote-server"], [], ["codex"])
     data = tomllib.loads((project / ".codex/config.toml").read_text(encoding="utf-8"))
     assert data["mcp_servers"]["docs-server"]["args"] == ["-y", "pkg@1.2.3"]

@@ -32,7 +32,7 @@ CLIENT_FILES = {
 IGNORE_REQUIRED = ("/.agent/", "/.amir/", "/input/", ".env")
 IGNORE_EXPECTED = ("/.agents/", "/.claude/", "/.cursor/", "/.vscode/", "/.codex/", "/references/private/", ".env.*")
 SRC_FORBIDDEN = {".agent", ".agents", ".amir", ".env", "tmp", ".tmp"}
-ABSOLUTE_PATH = re.compile(r"(?<![A-Za-z])[A-Za-z]:[\\/]{1,2}[^\s\"']|(?<![\w.])/(?:home|Users|mnt|root)/\w")
+ABSOLUTE_PATH = re.compile(r"(?<![A-Za-z])[A-Za-z]:[\\/]{1,2}[^\s\"']|(?<![\w.])/(?:home|Users|mnt|root|tmp|var|opt|srv|data|workspace|private)/\w")
 HANDOFFS = (".agent/handoff.md", ".ai/context_handoff.md", "HANDOFF.md")
 
 

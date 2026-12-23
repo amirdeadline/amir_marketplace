@@ -53,7 +53,8 @@ def catalog_record(component: Component) -> dict:
         "source": component.rel,
         "entry": entry.relative_to(component.path).as_posix() if entry else "",
         "documentation": f"{component.rel}/README.md" if readme.is_file() else "",
-        "tests": sorted(p.relative_to(component.path.parents[2]).as_posix() for p in tests_dir.rglob("*") if p.is_file())
+        "tests": sorted(p.relative_to(component.path.parents[2]).as_posix() for p in tests_dir.rglob("*")
+                        if p.is_file() and not ({"__pycache__", ".pytest_cache"} & set(p.parts)) and p.suffix != ".pyc")
         if tests_dir.is_dir() else [],
         "status": component.status,
         "aliases": list(component.aliases),

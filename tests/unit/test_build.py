@@ -67,3 +67,15 @@ def test_eval_scores_literals_and_defers_the_rest(market, tmp_path):
     result = evaluate.score(market, answers)
     assert {r["case"]: r["result"] for r in result["results"]} == {"a": "fail", "b": "needs-review", "zz": "unknown-case"}
     assert evaluate.summary(market) == {"skills": 3, "cases": 6, "by_type": {"activate": 3, "do-not-activate": 3}}
+
+
+def test_interpreter_caches_never_reach_generated_files(market):
+    cache = market / "components/skills/alpha/tests/__pycache__"
+    cache.mkdir(parents=True, exist_ok=True)
+    (cache / "x.cpython-312.pyc").write_bytes(b"\x00")
+    scripts = market / "components/skills/alpha/scripts/__pycache__"
+    scripts.mkdir(parents=True, exist_ok=True)
+    (scripts / "y.cpython-312.pyc").write_bytes(b"\x00")
+    files = build.generate(market)
+    assert not any("__pycache__" in rel for rel in files)
+    assert b"__pycache__" not in files["catalog/components.json"]

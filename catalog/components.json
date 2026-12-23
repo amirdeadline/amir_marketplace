@@ -3248,7 +3248,6 @@
       "entry": "SKILL.md",
       "documentation": "components/skills/project-status/README.md",
       "tests": [
-        "components/skills/project-status/tests/__pycache__/test_project_check.cpython-312-pytest-9.2.0.pyc",
         "components/skills/project-status/tests/cases.json",
         "components/skills/project-status/tests/test_project_check.py"
       ],

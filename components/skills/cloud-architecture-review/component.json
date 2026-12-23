@@ -1,0 +1,10 @@
+{
+  "id": "cloud-architecture-review",
+  "name": "Cloud architecture review",
+  "summary": "Review AWS, Azure or Google Cloud designs for reliability, security, cost and operations against the provider's published framework.",
+  "version": "1.0.0",
+  "pack": "amir-cloud",
+  "tags": ["cloud", "aws", "azure", "google-cloud", "architecture", "review"],
+  "effects": ["read-project", "network-read", "run-commands"],
+  "replaces": ["aws_well_architected", "azure_core", "azure_networking", "azure_monitor"]
+}

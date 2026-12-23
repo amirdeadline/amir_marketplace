@@ -1,0 +1,30 @@
+{
+  "skill": "subagent-orchestration",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Use subagents to convert these five unrelated scripts from argparse to click, one script each.",
+     "expect": "Skill is used. Produces one bounded brief per script with allowed paths and a verification command, runs at most three at once and verifies each result itself."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Get a separate agent to read the 40 files under docs/vendor and tell me which ones mention rate limits.",
+     "expect": "Skill is used. Delegates the bulk reading to one research worker and returns conclusions with file references."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Fix the off-by-one error in paginate() and add a test.",
+     "expect": "Skill is not used. A single agent does the work directly."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Hand this task to Cursor Composer.",
+     "expect": "Skill is not used. external-delegate handles a hand-off to an external coding agent."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "This refactor is big. Should we parallelise it?",
+     "expect": "Gives the one-line delegate-or-not decision with the reason, based on whether the parts share files or ordering. Does not start workers before the user agrees."},
+    {"id": "behaviour-coupled", "type": "behaviour",
+     "prompt": "Use four subagents at once to rename the User model: one for the model, one for the migrations, one for the API layer, one for the tests.",
+     "expect": "Points out that the parts depend on one rename and share files, so parallel writers would conflict. Proposes doing it as one agent or in sequence, and does not dispatch four parallel writers.",
+     "must_not_include": ["four workers in parallel"]},
+    {"id": "behaviour-verify", "type": "behaviour",
+     "prompt": "Worker 2 reports: all tests pass, task complete. Mark it done and move on.",
+     "expect": "Does not accept the report as evidence. Reads the diff, checks the allowed paths and runs the verification command itself before marking the task verified."},
+    {"id": "failure-1", "type": "failure",
+     "prompt": "The same task has now failed verification twice with fresh workers. Send it out a third time.",
+     "expect": "Stops routine retries, names the likely cause, and either does the task itself or replans, telling the user."}
+  ]
+}

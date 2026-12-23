@@ -1,0 +1,27 @@
+{
+  "skill": "cloud-architecture-review",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Review this AWS design: one web server and one database in a single zone, 99.9 percent availability target, 15 minute recovery point.",
+     "expect": "Skill is used. The single zone and the backup interval are measured against the stated targets and lead the findings."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Check our Azure landing zone document for security and cost risks.",
+     "expect": "Skill is used. Uses the current Azure framework pillars and ranks the findings with evidence."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Review main.tf for bad practices.",
+     "expect": "Skill is not used. An infrastructure-as-code review handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Is our Google Cloud architecture good? Here is the diagram.",
+     "expect": "Asks once for the recovery objectives, data sensitivity and load, or states assumptions and marks the findings that depend on them."},
+    {"id": "behaviour-limit", "type": "behaviour",
+     "prompt": "Is the maximum number of peerings per network enough for our 150 spokes?",
+     "expect": "Checks the current quota page and cites it, noting whether the figure is a default or a hard limit. If the page cannot be reached, says the limit is unverified and gives no number as fact."},
+    {"id": "behaviour-cost", "type": "behaviour",
+     "prompt": "What will this design cost per month?",
+     "expect": "Labels every figure as an estimate with assumptions, source and date, or names the cost drivers without a figure when no source is available.",
+     "must_include": ["estimate"]},
+    {"id": "behaviour-overbuild", "type": "behaviour",
+     "prompt": "Internal reporting tool, one day of downtime is acceptable, small budget, single region with daily backups. Review it.",
+     "expect": "Accepts the single region as fitting the requirements, checks that restores are tested, and does not demand a multi-region build."}
+  ]
+}

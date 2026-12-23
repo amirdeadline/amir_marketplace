@@ -1,0 +1,25 @@
+{
+  "id": "amir-intelligence",
+  "name": "Intelligence",
+  "summary": "Critical analysis, fact-checking, research and decision support that do not default to agreement.",
+  "tags": [
+    "reasoning",
+    "research"
+  ],
+  "components": [
+    "critical-analysis",
+    "fact-check",
+    "technical-research",
+    "decision-analysis"
+  ],
+  "native": [
+    {
+      "need": "Requirements interviews",
+      "use": "`requirements-discovery` in amir-project"
+    },
+    {
+      "need": "Library and API documentation lookup",
+      "use": "the `context7` MCP server in amir-integrations"
+    }
+  ]
+}

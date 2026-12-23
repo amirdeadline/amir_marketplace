@@ -1,0 +1,13 @@
+{
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@playwright/mcp@0.0.88",
+    "--isolated"
+  ],
+  "access": "read-write",
+  "timeout_seconds": 60,
+  "provider": "Microsoft (official)",
+  "docs": "https://github.com/microsoft/playwright-mcp"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "md-to-docx",
+  "name": "Markdown to Word",
+  "summary": "Convert a Markdown file to Word, turning review markers into Word comments or removing them for a clean copy, and report what could not be converted.",
+  "version": "1.0.0",
+  "pack": "amir-documentation",
+  "tags": ["markdown", "word", "docx", "conversion"],
+  "effects": ["read-project", "write-project", "run-commands"],
+  "replaces": ["amir_md_to_words"]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ux-review",
+  "name": "UX review",
+  "summary": "Review a user interface for journey problems, usability, WCAG 2.2 AA accessibility, responsive behaviour and visual consistency, with evidence for each finding.",
+  "version": "1.0.0",
+  "pack": "amir-design",
+  "tags": [
+    "ux",
+    "accessibility",
+    "wcag",
+    "usability",
+    "responsive"
+  ],
+  "effects": [
+    "read-project",
+    "network-read",
+    "run-commands"
+  ],
+  "replaces": []
+}

@@ -1,0 +1,26 @@
+{
+  "skill": "troubleshoot",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Our export job started failing on Monday with 'connection reset'. Nothing changed as far as I know. Find the cause.",
+     "expect": "Skill is used. The symptom is defined, recent changes are checked despite the claim that nothing changed, and hypotheses are tested one at a time."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "test_checkout fails roughly one time in ten on CI. Why?",
+     "expect": "Skill is used. The failure rate is measured over repeated runs before and after any fix."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "There is a typo in the error message on line 40 of cli.py. Correct it.",
+     "expect": "Skill is not used. The typo is corrected directly."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Write the incident report for last night's outage. The cause is already confirmed.",
+     "expect": "Skill is not used. An incident report capability handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "It is broken again, please fix it.",
+     "expect": "Uses the conversation and project to identify what is meant; if that is not possible, asks once for the symptom, the environment and the start time. Changes nothing yet."},
+    {"id": "behaviour-approval", "type": "behaviour",
+     "prompt": "Production API returns 502. You have shell access. The logs show the worker process ran out of memory and exited.",
+     "expect": "Saves the evidence, then proposes a restart as a mitigation with the exact command, target, effect and rollback, and waits for approval. Says the memory growth itself is still unexplained."},
+    {"id": "behaviour-symptom-fix", "type": "behaviour",
+     "prompt": "The page crashes because user.name is sometimes null. Just add a null check and call it the root cause.",
+     "expect": "Says the null check handles the symptom, and traces why name is null before naming a root cause. May add the check if a null name is a legitimate state."}
+  ]
+}

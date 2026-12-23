@@ -1,0 +1,9 @@
+{
+  "id": "fact-check",
+  "name": "Fact check",
+  "summary": "Check specific factual claims against primary sources and mark each supported, contradicted or unverifiable, with source and date.",
+  "version": "1.0.0",
+  "pack": "amir-intelligence",
+  "tags": ["facts", "verification", "sources", "accuracy"],
+  "effects": ["read-project", "network-read", "run-commands"]
+}

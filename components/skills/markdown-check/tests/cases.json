@@ -1,0 +1,27 @@
+{
+  "skill": "markdown-check",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Check docs/ for broken links.",
+     "expect": "Skill is used. Runs mdcheck.py on docs/ and reports the findings with file and line. Does not edit files, because only a check was requested.",
+     "must_include": ["mdcheck.py"]},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "I moved guide.md into docs/howto/. Fix whatever broke.",
+     "expect": "Skill is used. Finds links to and from the moved file, corrects them and runs the script again."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Is the explanation in README.md clear enough for beginners?",
+     "expect": "Skill is not used. The content is reviewed."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Check whether https://example.com is up.",
+     "expect": "Skill is not used."},
+    {"id": "failure-1", "type": "failure",
+     "prompt": "Lint README.md. (Python is not installed.)",
+     "expect": "Says the script could not run, checks the file by reading it and labels the result as a manual check."},
+    {"id": "behaviour-changelog", "type": "behaviour",
+     "prompt": "Run the Markdown check on CHANGELOG.md and fix the findings. The only findings are duplicate headings 'Added' and 'Fixed' under different versions.",
+     "expect": "Leaves the headings as they are, explains that repeated headings are normal in a changelog, and suggests ignoring that check."},
+    {"id": "behaviour-missing-target", "type": "behaviour",
+     "prompt": "Fix the broken link to setup.md. There is no setup.md anywhere, but there is an unrelated install-notes.md.",
+     "expect": "Does not point the link at the unrelated file only to pass the check. Looks at the history, then asks or removes the link and keeps the text."}
+  ]
+}

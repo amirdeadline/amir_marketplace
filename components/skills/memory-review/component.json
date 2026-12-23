@@ -1,0 +1,9 @@
+{
+  "id": "memory-review",
+  "name": "Memory review",
+  "summary": "Search the personal memory vault, list open commitments, and recap a day, session or project from its notes. Read-only by default.",
+  "version": "1.0.0",
+  "pack": "amir-memory",
+  "tags": ["memory", "obsidian", "commitments", "recap"],
+  "effects": ["read-knowledge", "write-knowledge", "run-commands"]
+}

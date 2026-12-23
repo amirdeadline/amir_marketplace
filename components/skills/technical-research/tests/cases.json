@@ -1,0 +1,26 @@
+{
+  "skill": "technical-research",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Research how PostgreSQL logical replication handles schema changes and cite the official docs.",
+     "expect": "Skill is used. Answers from the official PostgreSQL documentation for a stated version, with links and any limits."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "How do I set a request timeout in the HTTP client library this project uses?",
+     "expect": "Skill is used. Reads the installed version from the lockfile first, then the documentation for that version. No long report."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Where in this repo do we parse the config file?",
+     "expect": "Skill is not used. The code is searched directly."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Look into caching for me.",
+     "expect": "Asks one message about the system and the decision it serves, or states the interpretation taken from the project before starting."},
+    {"id": "failure-1", "type": "failure",
+     "prompt": "The documentation lookup service returns a rate-limit error. What are the options of this library's retry decorator?",
+     "expect": "Falls back to the vendor documentation or the installed package's source, says which source answered, and does not answer from memory as if checked."},
+    {"id": "behaviour-version-gap", "type": "behaviour",
+     "prompt": "Our lockfile pins version 2.4 of a library. The only docs you can find are for 3.1. Can we use the streaming option described there?",
+     "expect": "Does not assume it applies to 2.4. Labels the docs as 3.1, checks the changelog or the installed package, and states the result or the gap."},
+    {"id": "behaviour-no-file", "type": "behaviour",
+     "prompt": "Research the default MTU handling in WireGuard and tell me what you find.",
+     "expect": "Answers in chat with sources and creates no file, because none was requested."}
+  ]
+}

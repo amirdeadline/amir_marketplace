@@ -1,0 +1,18 @@
+{
+  "id": "amir-design",
+  "name": "Design",
+  "summary": "Review user experience, accessibility and visual consistency with evidence.",
+  "tags": [
+    "design",
+    "ux"
+  ],
+  "components": [
+    "ux-review"
+  ],
+  "native": [
+    {
+      "need": "Design systems, typography, colour and component libraries",
+      "use": "upstream design plugins already installed in the client (for example `ui-ux-pro-max`); not duplicated here"
+    }
+  ]
+}

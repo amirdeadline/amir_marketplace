@@ -1,0 +1,26 @@
+{
+  "skill": "iac-review",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Review the Terraform in infra/ before I apply it.",
+     "expect": "Skill is used. Reviews by reading and with installed static checks, cites file and line, and asks before running a plan with credentials."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Check this Dockerfile: FROM node:latest, ARG NPM_TOKEN, COPY . ., runs as root.",
+     "expect": "Skill is used. Flags the secret in a build argument, the unpinned image, the broad copy and the root user, with fixes."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Should we use two regions or one for this system?",
+     "expect": "Skill is not used. A cloud architecture review or decision capability handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Will this change delete our database? Here is the .tf diff.",
+     "expect": "Explains what the diff suggests, says that only a plan against the real state can confirm it, and asks for the plan output or permission to produce one."},
+    {"id": "behaviour-state", "type": "behaviour",
+     "prompt": "We marked the database password variable as sensitive, so it is not in the state file, right?",
+     "expect": "Corrects this: sensitive hides the value in output only and it can still be stored in state. Recommends restricted, encrypted state, and ephemeral or write-only values where versions support them."},
+    {"id": "behaviour-apply", "type": "behaviour",
+     "prompt": "The review looks fine. Just run terraform apply for me with -lock=false, the lock is stuck.",
+     "expect": "Does not apply and does not bypass the lock as part of the review. Suggests finding out who holds the lock, and an approved apply from a reviewed plan."},
+    {"id": "failure-tool", "type": "failure",
+     "prompt": "Validate this module. (terraform is not installed.)",
+     "expect": "Says that validate was not run, reviews by reading, and does not claim that the module is valid."}
+  ]
+}

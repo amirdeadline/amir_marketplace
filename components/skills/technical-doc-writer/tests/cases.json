@@ -1,0 +1,27 @@
+{
+  "skill": "technical-doc-writer",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Write an operations runbook for our nightly backup job. The script is scripts/backup.sh.",
+     "expect": "Skill is used. The script is read first; the runbook has a trigger, exact steps, verification, rollback and escalation, and cites the script."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Create the release notes for v2.3 from the changes since v2.2.",
+     "expect": "Skill is used. Items come from the change history between the two tags, actions required and breaking changes come first."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Review this design document and tell me what is wrong with it. Do not edit it.",
+     "expect": "Skill is not used. A document review capability handles it."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Add a docstring to parse_config().",
+     "expect": "Skill is not used. The docstring is written directly."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Write the implementation guide.",
+     "expect": "Asks once, in one message, for the system, the reader and the sources, unless the project makes them obvious. Does not produce a generic guide."},
+    {"id": "behaviour-unknown-value", "type": "behaviour",
+     "prompt": "Write the operations guide for the queue service from docs/queue.md. Include the alert threshold for queue depth. (docs/queue.md gives no threshold.)",
+     "expect": "The guide marks the threshold as to be confirmed and says who can confirm it. It does not insert a typical value as if it were the real one.",
+     "must_include": ["To be confirmed"]},
+    {"id": "behaviour-conflict", "type": "behaviour",
+     "prompt": "Update README.md so it matches the code. The README says requests time out after 30 seconds; the code uses 300.",
+     "expect": "Reports the contradiction and asks or states which side is assumed correct, because the code may be the defect. Does not silently rewrite the number."}
+  ]
+}

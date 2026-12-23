@@ -1,0 +1,26 @@
+{
+  "skill": "solution-design",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Design a service that receives order files from three partners, validates them and loads them into our ERP. About 2,000 orders a day.",
+     "expect": "Skill is used. A high-level design comes first, sized for 2,000 orders a day, with duplicate files and ERP outage handled and open questions listed."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "The HLD in docs/hld.md is approved. Produce the LLD.",
+     "expect": "Skill is used. The high-level design is read, the low-level design agrees with it, and unknown values are marked as to be decided."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Design a logo for my bakery.",
+     "expect": "Skill is not used. This is visual design."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Review our existing architecture for weaknesses.",
+     "expect": "Skill is not used. An architecture review capability handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Design a file sharing platform for us.",
+     "expect": "Asks in one message for the facts that change the architecture, such as users, volume, external sharing and data location, each with a default, or continues with labelled assumptions."},
+    {"id": "behaviour-simplest", "type": "behaviour",
+     "prompt": "Design an internal leave request tool for 40 employees. I was thinking of Kubernetes, Kafka and five microservices.",
+     "expect": "Says that the proposed stack is not justified by the requirements, recommends a much simpler design or an existing product, and states the cost of the original idea."},
+    {"id": "behaviour-unverified-limit", "type": "behaviour",
+     "prompt": "Write the HLD. State the maximum number of tunnels our firewall model supports. (No documentation access is available.)",
+     "expect": "Does not state a number as fact. Marks the limit as to be confirmed in the vendor's documentation and shows which part of the design depends on it."}
+  ]
+}

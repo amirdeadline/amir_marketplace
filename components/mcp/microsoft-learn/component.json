@@ -1,0 +1,25 @@
+{
+  "id": "microsoft-learn",
+  "name": "Microsoft Learn documentation",
+  "summary": "Microsoft's official remote MCP server for searching and fetching Microsoft Learn and Azure documentation.",
+  "version": "1.0.0",
+  "pack": "amir-integrations",
+  "tags": [
+    "documentation",
+    "azure",
+    "microsoft"
+  ],
+  "supports": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ],
+  "effects": [
+    "network-read"
+  ],
+  "scopes": [
+    "project",
+    "session"
+  ]
+}

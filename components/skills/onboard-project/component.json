@@ -1,0 +1,11 @@
+{
+  "id": "onboard-project",
+  "name": "Onboard project",
+  "summary": "Adopt an existing repository into the standard project layout: discover what is there, propose a plan, then add only what is missing without overwriting anything.",
+  "version": "1.0.0",
+  "pack": "amir-project",
+  "tags": ["project", "adopt", "migration", "scaffold"],
+  "requires": ["create-project"],
+  "effects": ["read-project", "write-project", "git-read", "run-commands", "git-write"],
+  "replaces": ["onboard_project"]
+}

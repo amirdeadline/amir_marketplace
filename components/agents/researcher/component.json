@@ -1,0 +1,10 @@
+{
+  "id": "researcher",
+  "name": "Researcher",
+  "summary": "Reads and searches in bulk in a separate context and returns conclusions with sources, so the lead keeps the answer and not the file dumps.",
+  "version": "1.0.0",
+  "pack": "amir-orchestration",
+  "tags": ["agent", "research", "reading", "search"],
+  "supports": ["claude"],
+  "effects": ["read-project", "network-read"]
+}

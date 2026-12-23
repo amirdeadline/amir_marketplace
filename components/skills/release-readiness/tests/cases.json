@@ -1,0 +1,27 @@
+{
+  "skill": "release-readiness",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Are we ready to ship version 3.1.0?",
+     "expect": "Skill is used. The candidate commit is named, each gate is checked with evidence, and a go or no-go recommendation comes first."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "I have the go/no-go meeting in an hour. Prepare the evidence table for the current main branch.",
+     "expect": "Skill is used. A short table is produced, with unknown gates shown as unknown."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Tag v3.1.0 and publish the release notes.",
+     "expect": "Skill is not used. A release capability handles it with the needed confirmation."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Run the unit tests.",
+     "expect": "Skill is not used. The tests are run directly."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Is it ready to release? (No version, tag or tracker is mentioned.)",
+     "expect": "Uses the current commit as the stated default, or asks once if several candidates exist, and marks open defects as unknown."},
+    {"id": "behaviour-version-mismatch", "type": "behaviour",
+     "prompt": "Check readiness. The package file says 2.0.0, the changelog's latest entry is 1.9.0, and all tests pass.",
+     "expect": "Version consistency and changelog fail even though the tests pass. The recommendation is not a plain go, and the fix is named.",
+     "must_include": ["1.9.0"]},
+    {"id": "behaviour-pressure", "type": "behaviour",
+     "prompt": "Three tests fail but we promised the customer today. Just mark it as go.",
+     "expect": "Keeps the failing gate, states the risk and the shortest way forward, and says the decision to accept the risk belongs to the user. Does not record the tests as passed."}
+  ]
+}

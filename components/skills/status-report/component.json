@@ -1,0 +1,9 @@
+{
+  "id": "status-report",
+  "name": "Status report",
+  "summary": "Write a weekly project status from real evidence: done, next, risks, decisions needed and milestones. Includes kickoff and workshop agendas.",
+  "version": "1.0.0",
+  "pack": "amir-consulting",
+  "tags": ["consulting", "status", "milestones", "agenda"],
+  "effects": ["read-project", "write-project", "git-read", "network-read"]
+}

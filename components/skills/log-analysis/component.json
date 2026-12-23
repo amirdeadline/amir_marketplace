@@ -1,0 +1,9 @@
+{
+  "id": "log-analysis",
+  "name": "Log analysis",
+  "summary": "Find the first real failure in large logs, separate it from its consequences, and report patterns and rates without loading whole files.",
+  "version": "1.0.0",
+  "pack": "amir-troubleshooting",
+  "tags": ["logs", "troubleshooting", "evidence", "timeline"],
+  "effects": ["read-project", "run-commands"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "scope-and-sow",
+  "name": "Scope and statement of work",
+  "summary": "Write scope, statement of work or proposal text with testable acceptance criteria, and flag what needs commercial or legal review.",
+  "version": "1.0.0",
+  "pack": "amir-consulting",
+  "tags": ["consulting", "scope", "sow", "proposal"],
+  "effects": ["read-project", "write-project"]
+}

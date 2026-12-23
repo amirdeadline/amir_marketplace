@@ -1,0 +1,17 @@
+{
+  "id": "secrets-handling",
+  "name": "Secrets handling",
+  "summary": "Never print, commit or pass secrets on a command line; refer to them by environment variable name, and act at once if one is exposed.",
+  "version": "1.0.0",
+  "pack": "amir-core",
+  "tags": [
+    "rule",
+    "security",
+    "secrets"
+  ],
+  "supports": [
+    "claude",
+    "cursor"
+  ],
+  "effects": []
+}

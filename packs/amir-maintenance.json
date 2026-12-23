@@ -1,0 +1,17 @@
+{
+  "id": "amir-maintenance",
+  "name": "Maintenance",
+  "summary": "Keep the marketplace healthy: validation, drift, versions, references and upgrade planning.",
+  "tags": [
+    "maintenance"
+  ],
+  "components": [
+    "marketplace-maintenance"
+  ],
+  "native": [
+    {
+      "need": "Validation, drift and version checks",
+      "use": "`python tools/amp validate`, `build --check`, `doctor`"
+    }
+  ]
+}

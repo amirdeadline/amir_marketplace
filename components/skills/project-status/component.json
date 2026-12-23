@@ -1,0 +1,10 @@
+{
+  "id": "project-status",
+  "name": "Project status",
+  "summary": "Read-only status, listing and validation of managed projects: scaffold and .amir checks, enabled capabilities, open sessions and open work, reported in a few lines.",
+  "version": "1.0.0",
+  "pack": "amir-project",
+  "tags": ["project", "status", "validate", "read-only"],
+  "effects": ["read-project", "git-read", "run-commands"],
+  "replaces": ["project_tasks", "project_watch", "project_cost"]
+}

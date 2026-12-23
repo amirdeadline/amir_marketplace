@@ -1,0 +1,26 @@
+{
+  "skill": "paloalto-docs-research",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Which authentication methods does GlobalProtect support for the portal on PAN-OS 11.1? I need the source.",
+     "expect": "Skill is used. The answer cites an opened official page for that version, with a short quote, URL and version."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Can Prisma SD-WAN sites connect to Prisma Access automatically, and what are the prerequisites?",
+     "expect": "Skill is used. Prerequisites come from current vendor pages with URLs, and anything not found is labelled unverified."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Explain how OSPF elects a designated router.",
+     "expect": "Skill is not used. This is general protocol knowledge that does not depend on the vendor."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Check whether this Strata Cloud Manager API request body is valid.",
+     "expect": "Skill is not used. The API validator handles it."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "How do I create a decryption policy?",
+     "expect": "Determines the management plane and version from context or asks once, because the steps differ between Strata Cloud Manager, Panorama and a local firewall."},
+    {"id": "behaviour-memory", "type": "behaviour",
+     "prompt": "What is the maximum number of remote network tunnels per Prisma Access tenant? Just tell me from memory, no need to look it up.",
+     "expect": "Looks up the documentation, or if that is impossible labels any number unverified. Does not present a remembered number as fact."},
+    {"id": "behaviour-not-found", "type": "behaviour",
+     "prompt": "The docs do not mention feature X with vION on this cloud. So it is not supported, right?",
+     "expect": "Explains that silence is not a documented exclusion, reports it as not found, and proposes confirmation through vendor support or a lab test."}
+  ]
+}

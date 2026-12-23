@@ -1,0 +1,22 @@
+{
+  "id": "research",
+  "name": "Research",
+  "summary": "Research, fact-checking and knowledge capture.",
+  "packs": [
+    "amir-core",
+    "amir-intelligence",
+    "amir-knowledge"
+  ],
+  "optional_packs": [
+    "amir-documentation"
+  ],
+  "requires": [],
+  "conflicts": [],
+  "scope": "project",
+  "clients": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ]
+}

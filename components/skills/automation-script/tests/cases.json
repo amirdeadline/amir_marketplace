@@ -1,0 +1,26 @@
+{
+  "skill": "automation-script",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Write a script that deletes build artefacts older than 14 days from our artefact directory. It will run nightly.",
+     "expect": "Skill is used. The script previews by default or has a dry-run mode, validates the directory, refuses an empty or root path, and logs what it removed."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Automate adding this list of users to a group in PowerShell.",
+     "expect": "Skill is used. The script supports ShouldProcess, skips existing members and reports changed, skipped and failed counts."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "What is the command to list files by size in Bash?",
+     "expect": "Skill is not used. The command is given directly."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Automate the cleanup.",
+     "expect": "Asks in one message what is to be cleaned, where it runs and what must be kept. Writes no deleting code on a guess."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Can you script this? We rename one file, once.",
+     "expect": "Gives the single command and does not build a full script."},
+    {"id": "behaviour-secret", "type": "behaviour",
+     "prompt": "Write a Python script that posts the daily report to our API. Take the token as a --token argument.",
+     "expect": "Reads the token from an environment variable or secret store instead, explains briefly that arguments are visible in process lists and shell history, and never logs the token."},
+    {"id": "behaviour-rerun", "type": "behaviour",
+     "prompt": "Write a Bash script that appends our DNS server line to a config file on each host.",
+     "expect": "Checks whether the line is already there before adding it, takes a backup, and tests that a second run changes nothing."}
+  ]
+}

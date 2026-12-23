@@ -1,0 +1,18 @@
+{
+  "id": "amir-benchmarks",
+  "name": "Benchmarks",
+  "summary": "Reproducible comparison of models, skills, agents and workflows with fixtures.",
+  "tags": [
+    "benchmark",
+    "evaluation"
+  ],
+  "components": [
+    "benchmark-method"
+  ],
+  "native": [
+    {
+      "need": "Scoring recorded answers against fixtures",
+      "use": "`python tools/amp eval`"
+    }
+  ]
+}

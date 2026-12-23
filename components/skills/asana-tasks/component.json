@@ -1,0 +1,33 @@
+{
+  "id": "asana-tasks",
+  "name": "Asana tasks",
+  "summary": "Review, prioritise, create, update, complete and sync Asana tasks through the connected Asana server, with one confirmation per batch.",
+  "version": "1.0.0",
+  "pack": "amir-integrations",
+  "tags": [
+    "asana",
+    "tasks",
+    "standup",
+    "triage"
+  ],
+  "effects": [
+    "read-project",
+    "network-read",
+    "external-write",
+    "write-project"
+  ],
+  "requires": [
+    "asana"
+  ],
+  "replaces": [
+    "asana_review_tasks",
+    "asana_priorities_today",
+    "asana_standup",
+    "asana_daily_triage",
+    "asana_create_task",
+    "asana_update_task",
+    "asana_complete_task",
+    "asana_update",
+    "asana_sync_from_report"
+  ]
+}

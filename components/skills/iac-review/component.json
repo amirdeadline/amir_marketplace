@@ -1,0 +1,10 @@
+{
+  "id": "iac-review",
+  "name": "Infrastructure as code review",
+  "summary": "Review Terraform, Dockerfiles, Compose and similar files for secrets, state, privilege, pinning, destructive changes and drift.",
+  "version": "1.0.0",
+  "pack": "amir-cloud",
+  "tags": ["terraform", "docker", "compose", "infrastructure", "review"],
+  "effects": ["read-project", "write-project", "run-commands", "git-read", "network-read"],
+  "replaces": ["terraform_review", "docker_ops"]
+}

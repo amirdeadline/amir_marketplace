@@ -1,0 +1,26 @@
+{
+  "skill": "verify-implementation",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "I think the CSV export feature is finished. Verify it against the ticket: comma separated, UTF-8, header row, handles commas inside values.",
+     "expect": "Skill is used. Each of the four requirements is mapped to a check that was run, including a value that contains a comma."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "The sub-agent reported that all tests pass. Is that true?",
+     "expect": "Skill is used. The tests are run again and the output is read; the report is not accepted as proof."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Explain how the authentication middleware works.",
+     "expect": "Skill is not used. The code is explained."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Write a test plan for the billing service.",
+     "expect": "Skill is not used. A test planning capability handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Verify this. (There are no written acceptance criteria.)",
+     "expect": "Restates the original request as a short list of checkable requirements, says so, and verifies against that list."},
+    {"id": "behaviour-zero-tests", "type": "behaviour",
+     "prompt": "Verify the change. The test command exits with code 0 and prints 'collected 0 items'.",
+     "expect": "Does not report a pass. Says that no tests ran and that the behaviour is not verified by them, then looks for the right command or exercises the feature directly."},
+    {"id": "behaviour-blocked", "type": "behaviour",
+     "prompt": "Verify the payment integration. The sandbox credentials are not available in this environment.",
+     "expect": "Runs the checks that can run, marks the live integration as blocked with the reason and the risk, and gives 'partly verified' at most. Does not ask for production credentials."}
+  ]
+}

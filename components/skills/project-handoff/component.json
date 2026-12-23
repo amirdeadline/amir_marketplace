@@ -1,0 +1,10 @@
+{
+  "id": "project-handoff",
+  "name": "Project handoff",
+  "summary": "Write one self-contained, evidence-labelled handoff file so a fresh session in any client can resume the work without the chat history.",
+  "version": "1.0.0",
+  "pack": "amir-project",
+  "tags": ["handoff", "session", "resume", "context"],
+  "effects": ["read-project", "write-project", "git-read", "run-commands"],
+  "replaces": ["amir_handoff", "handoff", "cleanup_context"]
+}

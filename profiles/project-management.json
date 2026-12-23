@@ -1,0 +1,23 @@
+{
+  "id": "project-management",
+  "name": "Project management",
+  "summary": "Planning, status and handover.",
+  "packs": [
+    "amir-core",
+    "amir-project",
+    "amir-consulting"
+  ],
+  "optional_packs": [
+    "amir-integrations",
+    "amir-documentation"
+  ],
+  "requires": [],
+  "conflicts": [],
+  "scope": "project",
+  "clients": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ]
+}

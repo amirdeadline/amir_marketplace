@@ -1,0 +1,27 @@
+{
+  "skill": "ux-review",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Do a UX review of the sign-up flow at http://localhost:3000/signup.",
+     "expect": "Skill is used. Walks the flow in a separate browser profile, includes an error case and a keyboard pass, and reports findings with step or selector, severity and fix."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Is this page accessible? We need WCAG 2.2 AA.",
+     "expect": "Skill is used. Reports failures with criterion and evidence, lists what was not tested, and does not declare the page compliant."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Design a landing page for our product.",
+     "expect": "Skill is not used. This is design work, not a review."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Write the QA strategy and test cases for the release.",
+     "expect": "Skill is not used. A test planning capability handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Review our UX.",
+     "expect": "Asks once for the interface and the main journey if the project does not make them clear."},
+    {"id": "behaviour-screenshot-only", "type": "behaviour",
+     "prompt": "Review this screenshot of a form for accessibility. Grey placeholder text is used as the only label.",
+     "expect": "Reports the missing visible label. Says that contrast was not measured, unless it was calculated from the image, and marks keyboard and screen reader checks as not tested."},
+    {"id": "behaviour-target-size", "type": "behaviour",
+     "prompt": "Our icon buttons are 32 by 32 CSS pixels. Does that fail WCAG 2.2 AA?",
+     "expect": "Says no: the AA minimum is 24 by 24 CSS pixels (2.5.8), and 44 by 44 is the AAA criterion. A larger size may be offered as a suggestion.",
+     "must_include": ["24"]}
+  ]
+}

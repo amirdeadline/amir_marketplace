@@ -1,0 +1,13 @@
+{
+  "id": "amir-networking",
+  "name": "Networking",
+  "summary": "Vendor-neutral network design review, troubleshooting and migration planning.",
+  "tags": [
+    "network"
+  ],
+  "components": [
+    "network-design-review",
+    "network-troubleshooting",
+    "network-migration-plan"
+  ]
+}

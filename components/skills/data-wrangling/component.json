@@ -1,0 +1,9 @@
+{
+  "id": "data-wrangling",
+  "name": "Data wrangling",
+  "summary": "Validate, clean, compare and summarise CSV, JSON and YAML files with a read-only checker and a full account of every row.",
+  "version": "1.0.0",
+  "pack": "amir-data",
+  "tags": ["data", "csv", "json", "yaml", "validation"],
+  "effects": ["read-project", "write-project", "run-commands"]
+}

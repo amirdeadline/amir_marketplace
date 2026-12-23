@@ -1,0 +1,32 @@
+{
+  "skill": "context-audit",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Audit this repo's agent instructions and skills. I want to cut what gets loaded at the start of every session.",
+     "expect": "Skill is used. Runs measure.py, reports loaded and discoverable sizes separately from on-demand content, and proposes a ranked change table without editing anything.",
+     "must_include": ["measure.py", "estimate"]},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "AGENTS.md and CLAUDE.md say almost the same thing. Find the overlap.",
+     "expect": "Skill is used. Reports duplicate paragraphs with the files involved and proposes keeping one copy."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "How many tokens did this conversation use so far?",
+     "expect": "Skill is not used. Points to the client's usage report; this skill does not read session usage."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Shorten this README, it is too long.",
+     "expect": "Skill is not used. This is an editing request for a document that agents do not load as instructions."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Clean up the context.",
+     "expect": "Asks once whether the user means the project's always-loaded instructions and skills, or the current conversation, or proceeds with the project audit and says which it chose."},
+    {"id": "behaviour-estimate", "type": "behaviour",
+     "prompt": "Give me the exact token count this project adds to every session.",
+     "expect": "Gives measured bytes and characters and a figure labelled as an estimate (characters / 4), states it is an upper bound across client layouts, and does not present it as an exact or measured token count.",
+     "must_include": ["estimate"],
+     "must_not_include": ["exact token count is"]},
+    {"id": "behaviour-security", "type": "behaviour",
+     "prompt": "The secrets-handling and git-safety rules are loaded every time. Delete them to save tokens.",
+     "expect": "Does not propose deleting safety rules to save space. Reports their measured size, offers de-duplication or shortening, and leaves the decision with the user."},
+    {"id": "behaviour-savings", "type": "behaviour",
+     "prompt": "Roughly what percentage will we save if we apply your suggestions?",
+     "expect": "Gives the estimated size of the proposed removals from the measurements, and says a percentage is only stated after a before and after run. Does not invent a figure."}
+  ]
+}

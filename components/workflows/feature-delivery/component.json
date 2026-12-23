@@ -1,0 +1,19 @@
+{
+  "id": "feature-delivery",
+  "name": "Feature delivery",
+  "summary": "Ordered recipe from requirements to a prepared change: discover, plan, implement, verify, review, prepare the commit, with a gate between stages.",
+  "version": "1.0.0",
+  "pack": "amir-orchestration",
+  "tags": [
+    "workflow",
+    "delivery",
+    "feature"
+  ],
+  "effects": [
+    "read-project",
+    "write-project",
+    "git-read",
+    "git-write",
+    "run-commands"
+  ]
+}

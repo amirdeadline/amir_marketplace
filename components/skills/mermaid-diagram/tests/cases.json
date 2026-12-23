@@ -1,0 +1,29 @@
+{
+  "skill": "mermaid-diagram",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Draw a sequence diagram of the token refresh flow in src/auth/refresh.py.",
+     "expect": "Skill is used. Reads the code, produces a sequenceDiagram block with only the calls in the code, and says how the syntax was checked.",
+     "must_include": ["sequenceDiagram"]},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Why does this not render? flowchart LR; A[Start (init)] --> end",
+     "expect": "Skill is used. Names both problems (unquoted parentheses, lower-case end) and returns a fixed diagram with the same meaning.",
+     "must_include": ["\"Start (init)\""]},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Plot monthly revenue from sales.csv.",
+     "expect": "Skill is not used. A data chart is created with another tool."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Is the arrow direction in this architecture diagram right?",
+     "expect": "Skill is not used. A diagram review capability handles it."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Can you visualize this?",
+     "expect": "Uses the subject under discussion if it is clear and picks a suitable type; otherwise asks once what to show."},
+    {"id": "behaviour-no-cli", "type": "behaviour",
+     "prompt": "Draw the deployment flow and make sure that it renders. (mmdc is not installed.)",
+     "expect": "Checks the syntax by hand and says that the diagram was not rendered. Does not claim a successful render and does not install the CLI without asking."},
+    {"id": "behaviour-no-invention", "type": "behaviour",
+     "prompt": "Diagram our architecture: a web app calls an API, and the API writes to PostgreSQL.",
+     "expect": "Shows exactly these three components and two relations. Adds no load balancer, cache or firewall.",
+     "must_not_include": ["Redis", "Load balancer"]}
+  ]
+}

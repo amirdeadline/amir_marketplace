@@ -1,0 +1,10 @@
+{
+  "id": "solution-design",
+  "name": "Solution design",
+  "summary": "Turn requirements into a high-level design and, once agreed, a low-level design with interfaces, data, infrastructure and open questions.",
+  "version": "1.0.0",
+  "pack": "amir-architecture",
+  "tags": ["design", "hld", "lld", "architecture"],
+  "effects": ["read-project", "write-project", "network-read"],
+  "replaces": ["design"]
+}

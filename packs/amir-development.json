@@ -1,0 +1,28 @@
+{
+  "id": "amir-development",
+  "name": "Development",
+  "summary": "Plan implementations, review code and analyse dependencies with evidence.",
+  "tags": [
+    "development",
+    "code"
+  ],
+  "components": [
+    "implementation-plan",
+    "code-review",
+    "dependency-analysis"
+  ],
+  "native": [
+    {
+      "need": "Test-driven development loops",
+      "use": "upstream `obra/superpowers` or `mattpocock/skills` (tdd)"
+    },
+    {
+      "need": "Codebase exploration",
+      "use": "the client's built-in search and exploration agents"
+    },
+    {
+      "need": "Language-specific patterns",
+      "use": "language rules and upstream language skills, enabled only in projects that use that language"
+    }
+  ]
+}

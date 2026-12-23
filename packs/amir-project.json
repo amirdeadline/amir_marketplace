@@ -1,0 +1,23 @@
+{
+  "id": "amir-project",
+  "name": "Project lifecycle",
+  "summary": "Create, start, adopt, check, hand off and clean up projects, and capture requirements.",
+  "tags": [
+    "project"
+  ],
+  "components": [
+    "create-project",
+    "project-start",
+    "onboard-project",
+    "project-status",
+    "project-handoff",
+    "project-cleanup",
+    "requirements-discovery"
+  ],
+  "native": [
+    {
+      "need": "Project registry across workspaces",
+      "use": "Amir-CLI, which owns cross-workspace operations"
+    }
+  ]
+}

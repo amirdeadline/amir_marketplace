@@ -1,0 +1,9 @@
+{
+  "id": "network-design-review",
+  "name": "Network design review",
+  "summary": "Review a network design for routing, redundancy, addressing, NAT, IPsec, MTU, segmentation, identity, SD-WAN and operational risk.",
+  "version": "1.0.0",
+  "pack": "amir-networking",
+  "tags": ["network", "design", "review", "routing", "sd-wan"],
+  "effects": ["read-project", "write-project", "network-read"]
+}

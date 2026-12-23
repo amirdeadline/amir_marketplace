@@ -1,0 +1,11 @@
+{
+  "id": "composer-worker",
+  "name": "Composer worker",
+  "summary": "Hands one authorised brief to the user's external coding agent through the external-delegate script and returns the raw result for the lead to verify.",
+  "version": "1.0.0",
+  "pack": "amir-orchestration",
+  "tags": ["agent", "delegation", "external-agent"],
+  "supports": ["claude"],
+  "requires": ["external-delegate"],
+  "effects": ["read-project", "write-project", "git-read", "run-commands", "external-write"]
+}

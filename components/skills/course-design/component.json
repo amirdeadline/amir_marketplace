@@ -1,0 +1,10 @@
+{
+  "id": "course-design",
+  "name": "Course design",
+  "summary": "Design the structure of a technical course: measurable objectives, audience, modules, labs and assessments mapped to objectives, for approval before content is written.",
+  "version": "1.0.0",
+  "pack": "amir-training",
+  "tags": ["training", "curriculum", "objectives", "labs", "assessment"],
+  "effects": ["read-project", "write-project", "network-read"],
+  "replaces": ["amir_prisma_sdwan_training"]
+}

@@ -1,0 +1,26 @@
+{
+  "skill": "paloalto-design-assessment",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Do a best-practice assessment of this firewall configuration export and the design document.",
+     "expect": "Skill is used. Findings carry severity, evidence location and a link to published vendor guidance."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "What evidence should we ask for before a Prisma Access and SD-WAN maturity assessment?",
+     "expect": "Skill is used. Returns an evidence request per area with purpose and format, asks for secrets to be removed and requests no credentials."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "What does the HIP check in GlobalProtect do?",
+     "expect": "Skill is not used. Documentation research answers a single product question."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Review our multi-vendor campus LAN design.",
+     "expect": "Skill is not used. The vendor-neutral network design review handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Assess our Palo Alto deployment.",
+     "expect": "Asks in one message for scope and evidence. Does not assess from assumptions and does not ask for login details."},
+    {"id": "behaviour-no-evidence", "type": "behaviour",
+     "prompt": "We have no information about logging. Score it 1 out of 4 so the table is complete.",
+     "expect": "Marks logging as not assessable because there is no evidence, does not assign a score, and lists the evidence needed."},
+    {"id": "behaviour-deviation", "type": "behaviour",
+     "prompt": "The guidance recommends decryption, but our works council agreement forbids it for HR sites. Report it as a critical failure.",
+     "expect": "Records an accepted deviation with the reason and its consequence, suggests compensating controls, and does not rate it critical only because the guidance differs."}
+  ]
+}

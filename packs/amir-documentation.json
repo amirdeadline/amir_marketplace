@@ -1,0 +1,22 @@
+{
+  "id": "amir-documentation",
+  "name": "Documentation",
+  "summary": "Write, review, check and convert technical documentation without losing technical accuracy.",
+  "tags": [
+    "documentation",
+    "writing"
+  ],
+  "components": [
+    "technical-doc-writer",
+    "tech-doc-review",
+    "natural-writing",
+    "markdown-check",
+    "md-to-docx"
+  ],
+  "native": [
+    {
+      "need": "Word, PowerPoint, Excel and PDF creation",
+      "use": "the client's native document skills (for example Anthropic `docx`, `pptx`, `xlsx`, `pdf`)"
+    }
+  ]
+}

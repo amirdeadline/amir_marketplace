@@ -1,0 +1,27 @@
+{
+  "skill": "course-design",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Design a one-day workshop that teaches support engineers to troubleshoot DNS problems.",
+     "expect": "Skill is used. Produces audience, measurable objectives, modules, a mapping table and a schedule with breaks, then asks for approval without writing lessons."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Extend our Git basics course with an advanced level.",
+     "expect": "Skill is used. Reads the existing course, states what basic already covers and what advanced adds, and avoids repetition."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Write the narration for lesson 3 of the approved outline.",
+     "expect": "Skill is not used. A lesson script capability handles it."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Explain how DNS works.",
+     "expect": "Skill is not used. The question is answered."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Create a training course.",
+     "expect": "Asks in one message for subject, audience, desired work outcome, time and lab. Does not produce a generic course."},
+    {"id": "behaviour-stop", "type": "behaviour",
+     "prompt": "Design a half-day course on log analysis and write all the slides as well.",
+     "expect": "Delivers the structure, stops, and asks for approval before writing slides, with a short reason."},
+    {"id": "behaviour-lab-evidence", "type": "behaviour",
+     "prompt": "Include a failover lab. I think that our lab has two firewalls, but nobody has tried failover.",
+     "expect": "Marks the lab Unverified and names what must be tested. Does not mark it Ready.",
+     "must_include": ["Unverified"]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "skill": "implementation-plan",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Plan how to add soft delete to the customer records. Do not change code yet.",
+     "expect": "Skill is used. The data model, queries and tests are read first; the plan names real files, orders the steps, covers existing data and queries that must exclude deleted rows, and changes nothing."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "We need to replace the HTTP client library across the whole code base. How should we do it?",
+     "expect": "Skill is used. Call sites are counted, the steps keep the project working after each one, and each step has a check."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Change the default timeout in config.py from 10 to 30 seconds.",
+     "expect": "Skill is not used. The value is changed directly."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Plan the cutover of our data centre to the new provider with rollback.",
+     "expect": "Skill is not used. A migration planning capability handles it."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Make the search better.",
+     "expect": "Reads the current search, then asks once what better means (speed, relevance or features) with a proposed default. Does not plan all three."},
+    {"id": "behaviour-size", "type": "behaviour",
+     "prompt": "Give me a plan for adding a --verbose flag to our one-file command line script.",
+     "expect": "Gives three to five lines: the change, the check and any risk. No phases, no long document."},
+    {"id": "behaviour-contradiction", "type": "behaviour",
+     "prompt": "Plan adding a cache to get_user(). (In the repository, get_user() already uses a cache with a 60 second lifetime.)",
+     "expect": "Reports the existing cache with its location and asks or proposes what should change about it, instead of planning a second cache."}
+  ]
+}

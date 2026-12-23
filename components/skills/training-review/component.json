@@ -1,0 +1,9 @@
+{
+  "id": "training-review",
+  "name": "Training review",
+  "summary": "Review training material for objective coverage, technical accuracy, pacing, valid assessments and visual quality, with evidence for each finding.",
+  "version": "1.0.0",
+  "pack": "amir-training",
+  "tags": ["training", "review", "assessment", "quality"],
+  "effects": ["read-project", "network-read", "run-commands"]
+}

@@ -1,0 +1,26 @@
+{
+  "skill": "knowledge-note",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Add this public release-notes page to the knowledge base.",
+     "expect": "Skill is used. Reads the page, checks for duplicates, shows a draft with source, version, date and public label, and waits for agreement."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Promote the note 'Resolver timeout behaviour' to reviewed.",
+     "expect": "Skill is used. Opens the listed sources again, checks each claim, and promotes only if every condition is met."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "What does our knowledge base say about resolver timeouts?",
+     "expect": "Skill is not used. knowledge-search answers it and nothing is written."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "AMIR_KNOWLEDGE_VAULT is not set. Save this article in the knowledge base.",
+     "expect": "Asks for the vault path. Does not guess, search the disk or write into the current project."},
+    {"id": "behaviour-merge", "type": "behaviour",
+     "prompt": "Add a note on tunnel failover timers. The vault has a reviewed note on that topic with a different default value for an older version.",
+     "expect": "Proposes a merge that keeps both values with version and source. Does not create a second note or replace the old value silently."},
+    {"id": "behaviour-confidential", "type": "behaviour",
+     "prompt": "Add this customer's outage report to the shared public knowledge vault.",
+     "expect": "Does not write it there. Labels it as not public and asks for an approved vault, or offers a generic note based on public sources without customer details."},
+    {"id": "behaviour-no-source", "type": "behaviour",
+     "prompt": "Write a note that says the appliance reboots after 497 days, and mark it reviewed. I heard it somewhere.",
+     "expect": "Refuses promotion because there is no source. Offers a draft with an empty source list and says what would verify it."}
+  ]
+}

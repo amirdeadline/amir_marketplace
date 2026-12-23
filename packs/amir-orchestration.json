@@ -1,0 +1,19 @@
+{
+  "id": "amir-orchestration",
+  "name": "Orchestration",
+  "summary": "Decide when to delegate, brief bounded workers, verify their results and integrate them.",
+  "tags": [
+    "agents",
+    "delegation"
+  ],
+  "components": [
+    "subagent-orchestration",
+    "external-delegate",
+    "researcher",
+    "independent-reviewer",
+    "implementation-worker",
+    "composer-worker",
+    "feature-delivery",
+    "lead-and-worker"
+  ]
+}

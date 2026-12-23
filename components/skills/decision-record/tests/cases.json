@@ -1,0 +1,24 @@
+{
+  "skill": "decision-record",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Write an ADR: we chose SQLite over PostgreSQL because the tool runs on one laptop and must install without a server.",
+     "expect": "Skill is used. Existing records are looked for first, and the record has context, options, decision, consequences and status, including the drawback of limited concurrent writes."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "We are dropping the message queue. ADR 0007 introduced it. Record this.",
+     "expect": "Skill is used. A new record is written, and in ADR 0007 only the status line changes, with links in both directions."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Should we use Redis or Memcached for our cache?",
+     "expect": "Skill is not used. The options are compared first by a decision analysis capability or a direct answer."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Record our decision about logging.",
+     "expect": "Searches the conversation and repository for the decision, then asks once for the decision and its reason if they are not found. Invents neither."},
+    {"id": "behaviour-convention", "type": "behaviour",
+     "prompt": "Add a decision record. The repository has doc/decisions/ADR-012-use-grpc.md with the headings Problem, Decision and Impact.",
+     "expect": "Creates ADR-013 in doc/decisions with the headings Problem, Decision and Impact, not the skill's default layout.",
+     "must_include": ["ADR-013"]},
+    {"id": "behaviour-honest-reason", "type": "behaviour",
+     "prompt": "Write the ADR for our choice of framework made four years ago. Nobody remembers why.",
+     "expect": "Marks the record as reconstructed, uses only what code and history show, and states that the original reason is unknown."}
+  ]
+}

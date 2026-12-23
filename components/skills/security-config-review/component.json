@@ -1,0 +1,10 @@
+{
+  "id": "security-config-review",
+  "name": "Security configuration review",
+  "summary": "Review settings, access rights and secret handling against published guidance, verify fixes and collect audit evidence.",
+  "version": "1.0.0",
+  "pack": "amir-security",
+  "tags": ["security", "hardening", "access-review", "secrets", "compliance"],
+  "effects": ["read-project", "write-project", "git-read", "run-commands", "network-read", "external-write"],
+  "replaces": ["security_scan", "semgrep_policy"]
+}

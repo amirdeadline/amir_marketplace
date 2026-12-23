@@ -1,0 +1,27 @@
+{
+  "id": "playwright",
+  "name": "Playwright browser",
+  "summary": "Official Microsoft Playwright MCP server for browser automation and end-to-end checks, with an in-memory browser profile.",
+  "version": "1.0.0",
+  "pack": "amir-integrations",
+  "tags": [
+    "browser",
+    "testing",
+    "e2e"
+  ],
+  "supports": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ],
+  "effects": [
+    "run-commands",
+    "network-read",
+    "external-write"
+  ],
+  "scopes": [
+    "project",
+    "session"
+  ]
+}

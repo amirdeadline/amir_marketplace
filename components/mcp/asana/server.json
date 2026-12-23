@@ -1,0 +1,8 @@
+{
+  "transport": "http",
+  "url": "https://mcp.asana.com/v2/mcp",
+  "access": "read-write",
+  "timeout_seconds": 60,
+  "provider": "Asana (official)",
+  "docs": "https://developers.asana.com/docs/using-asanas-mcp-server"
+}

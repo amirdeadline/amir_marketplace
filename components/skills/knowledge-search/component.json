@@ -1,0 +1,10 @@
+{
+  "id": "knowledge-search",
+  "name": "Knowledge search",
+  "summary": "Answer a question from a Markdown knowledge vault with cited note paths and headings, note freshness, and a plain statement when nothing is found.",
+  "version": "1.0.0",
+  "pack": "amir-knowledge",
+  "tags": ["knowledge-base", "obsidian", "retrieval", "citations"],
+  "effects": ["read-knowledge", "run-commands"],
+  "replaces": ["palo-kb-read"]
+}

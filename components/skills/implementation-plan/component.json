@@ -1,0 +1,10 @@
+{
+  "id": "implementation-plan",
+  "name": "Implementation plan",
+  "summary": "Read the affected code, then write a right-sized plan with ordered steps that can each be checked, files, risks, tests and out-of-scope items.",
+  "version": "1.0.0",
+  "pack": "amir-development",
+  "tags": ["planning", "implementation", "scope", "risk"],
+  "effects": ["read-project", "write-project", "git-read", "run-commands"],
+  "replaces": ["plan", "build_goal"]
+}

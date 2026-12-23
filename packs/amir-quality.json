@@ -1,0 +1,24 @@
+{
+  "id": "amir-quality",
+  "name": "Quality",
+  "summary": "Plan tests, verify implementations with real evidence and check release readiness.",
+  "tags": [
+    "testing",
+    "verification"
+  ],
+  "components": [
+    "test-plan",
+    "verify-implementation",
+    "release-readiness"
+  ],
+  "native": [
+    {
+      "need": "Browser end-to-end runs",
+      "use": "the `playwright` MCP server in amir-integrations"
+    },
+    {
+      "need": "Independent review",
+      "use": "the `independent-reviewer` agent in amir-orchestration"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "network-migration-plan",
+  "name": "Network migration plan",
+  "summary": "Plan a network migration or cutover: site inventory, pilot, pre and post checks, traffic validation, rollback trigger and steps.",
+  "version": "1.0.0",
+  "pack": "amir-networking",
+  "tags": ["network", "migration", "cutover", "rollback"],
+  "effects": ["read-project", "write-project", "network-read"]
+}

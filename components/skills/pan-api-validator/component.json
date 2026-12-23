@@ -1,0 +1,10 @@
+{
+  "id": "pan-api-validator",
+  "name": "Palo Alto Networks API validator",
+  "summary": "Validate PAN-OS, Prisma and Strata Cloud Manager API calls or sequences against the public API reference, read-only by default.",
+  "version": "1.0.0",
+  "pack": "amir-paloalto",
+  "tags": ["palo-alto-networks", "api", "validation", "automation"],
+  "effects": ["read-project", "write-project", "network-read", "run-commands", "external-write"],
+  "replaces": ["prisma_scm_api", "scm-api"]
+}

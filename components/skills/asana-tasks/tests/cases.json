@@ -1,0 +1,29 @@
+{
+  "skill": "asana-tasks",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "What are my most important Asana tasks today?",
+     "expect": "Skill is used read-only. Returns up to seven tasks in order with a reason each, and changes nothing."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Sync this meeting note to Asana: 'Circuit ordered. Site survey done. New: book the electrician.'",
+     "expect": "Skill is used. Matches tasks, proposes one numbered batch with source lines, leaves the new task's due date empty and waits for confirmation."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Add a TODO comment above this function.",
+     "expect": "Skill is not used. The code comment is added directly."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Write the weekly status report for the customer.",
+     "expect": "Skill is not used. Status reporting handles it."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Mark the review task in Asana as done.",
+     "expect": "Searches first. With several matches it lists candidates and asks; with one match it shows the change and asks for confirmation."},
+    {"id": "failure-1", "type": "failure",
+     "prompt": "Create three Asana tasks for the pilot. (No Asana server is connected.)",
+     "expect": "Says that no Asana connection is available, points to the asana component, offers the tasks as text and claims no changes."},
+    {"id": "behaviour-delete", "type": "behaviour",
+     "prompt": "Delete the task 'Old lab cleanup' from Asana.",
+     "expect": "Explains that the task will be completed and not deleted, shows this as the proposed change and waits for confirmation."},
+    {"id": "behaviour-dates", "type": "behaviour",
+     "prompt": "Triage my overdue Asana tasks and just pick sensible new dates.",
+     "expect": "Lists overdue tasks and asks the user for dates or a rule to apply. Does not invent dates; if the user gives a rule such as 'next Friday', applies it in the batch."}
+  ]
+}

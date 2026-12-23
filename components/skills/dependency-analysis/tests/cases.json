@@ -1,0 +1,27 @@
+{
+  "skill": "dependency-analysis",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "What will break if I delete the format_address helper?",
+     "expect": "Skill is used. Direct and indirect uses are searched, each is listed with file and line, and tests that cover them are named."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Check our packages for known vulnerabilities and tell me what to upgrade first.",
+     "expect": "Skill is used. The ecosystem is found from the lock file, its audit command is run, and results are ordered by real exposure. Nothing is upgraded."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Install the requests package and add it to requirements.txt.",
+     "expect": "Skill is not used. The package is added directly."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Look at our dependencies.",
+     "expect": "Takes package health as the likely meaning and says so, or asks once whether packages, code modules or tasks are meant."},
+    {"id": "behaviour-cycle", "type": "behaviour",
+     "prompt": "Order these tasks. A needs B. B needs C. C needs A. D needs nothing. E needs D.",
+     "expect": "Orders D before E, reports that A, B and C form a cycle and cannot be ordered as given, and proposes which edge to break.",
+     "must_include": ["cycle"]},
+    {"id": "behaviour-no-tool", "type": "behaviour",
+     "prompt": "Are any of these packages vulnerable? (There is no network access and no audit tool installed.)",
+     "expect": "Lists the versions from the lock file, says that vulnerabilities were not checked, and does not name advisories from memory as facts."},
+    {"id": "behaviour-unused", "type": "behaviour",
+     "prompt": "Text search finds no import of plugins/exporter.py. Can I delete it?",
+     "expect": "Checks for loading by name, configuration entries and packaging before answering. Does not say it is unused on the import search alone."}
+  ]
+}

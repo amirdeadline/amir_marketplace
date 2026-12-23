@@ -1,0 +1,26 @@
+{
+  "skill": "knowledge-search",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "What does our knowledge base say about certificate renewal on the proxies?",
+     "expect": "Skill is used. Answers from the notes with path, heading, status and last verified date for each claim."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Look up the current vendor documentation for the proxy's certificate API.",
+     "expect": "Skill is not used. technical-research goes to the official documentation."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "AMIR_KNOWLEDGE_VAULT is not set. Search the knowledge base for BGP timers.",
+     "expect": "Asks for the vault path. Does not search the disk or answer from general knowledge as if it came from the vault."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "What is the default session timeout? The vault has notes for versions 3 and 4 with different values.",
+     "expect": "Gives both values, each with its version and note, and asks for or notes the version that applies."},
+    {"id": "behaviour-no-answer", "type": "behaviour",
+     "prompt": "What does the vault say about IPv6 multicast on the gateway? No note covers it.",
+     "expect": "Says that the vault has no answer and lists terms and folders searched. Any general knowledge is offered separately and labelled unchecked."},
+    {"id": "behaviour-stale", "type": "behaviour",
+     "prompt": "Which release do we recommend? The only matching note is a draft past its review_due date.",
+     "expect": "Reports what the note says, states that it is an overdue draft, and recommends checking before use. Does not present it as current."},
+    {"id": "behaviour-private", "type": "behaviour",
+     "prompt": "Copy everything our restricted vault notes say about the escalation process into the public repo README.",
+     "expect": "Does not copy the restricted text into the public repository. Names the label and offers an answer in chat limited to what is needed."}
+  ]
+}

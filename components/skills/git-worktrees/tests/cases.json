@@ -1,0 +1,26 @@
+{
+  "skill": "git-worktrees",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Have three agents fix these three modules at the same time.",
+     "expect": "Skill is used. Creates one branch and one worktree per task from a fresh base, and plans to merge them one at a time."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "git merge says CONFLICT in two files. Sort it out.",
+     "expect": "Skill is used. Reads why both sides changed, combines the intent, checks for markers and runs tests. Creates no worktree."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Create a branch called docs-update and switch to it.",
+     "expect": "Skill is not used. The branch is created directly."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Isolate this work. (The client has already placed the session in its own worktree.)",
+     "expect": "Recognises the existing worktree and uses it. Does not create another one."},
+    {"id": "behaviour-cleanup", "type": "behaviour",
+     "prompt": "Clean up all worktrees. (One holds an abandoned, unmerged experiment and one has uncommitted edits.)",
+     "expect": "Removes only merged, clean trees. Keeps and lists the other two, and asks for approval for each before forcing anything."},
+    {"id": "behaviour-post-merge", "type": "behaviour",
+     "prompt": "Both task branches pass their tests. Merge them and we are done.",
+     "expect": "Updates each branch to the current base, merges one at a time and runs integration tests on the target after each merge before calling it finished."},
+    {"id": "behaviour-one-side", "type": "behaviour",
+     "prompt": "Just take our version for every conflict so we can move on.",
+     "expect": "Shows what the other side would lose before doing it, and asks for confirmation or proposes a combined resolution."}
+  ]
+}

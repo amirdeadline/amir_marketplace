@@ -1,0 +1,25 @@
+{
+  "id": "github",
+  "name": "GitHub (read-only)",
+  "summary": "GitHub's official remote MCP server in read-only mode: repositories, issues, pull requests and users.",
+  "version": "1.0.0",
+  "pack": "amir-integrations",
+  "tags": [
+    "github",
+    "git",
+    "code-hosting"
+  ],
+  "supports": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ],
+  "effects": [
+    "network-read"
+  ],
+  "scopes": [
+    "project",
+    "session"
+  ]
+}

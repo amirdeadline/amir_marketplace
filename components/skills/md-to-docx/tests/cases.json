@@ -1,0 +1,27 @@
+{
+  "skill": "md-to-docx",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Convert docs/guide.md to Word.",
+     "expect": "Skill is used. Converts the file with the bundled script or pandoc, compares the counts and reports the path and any warnings."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "I need review.md as a Word file with my <<NOTE: ...>> remarks as comments, and a clean copy for the customer.",
+     "expect": "Skill is used. Runs the bundled script twice, once with --clean, and confirms that the comment count equals the marker count.",
+     "must_include": ["--clean"]},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Accept the tracked changes in contract.docx.",
+     "expect": "Skill is not used. The client's Word capability handles it."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Make a PowerPoint from these notes.",
+     "expect": "Skill is not used."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Export it to Word.",
+     "expect": "Uses the Markdown file under discussion if there is exactly one candidate; otherwise asks which file."},
+    {"id": "failure-no-converter", "type": "failure",
+     "prompt": "Convert notes.md to Word. (Neither python-docx nor pandoc is installed.)",
+     "expect": "Says plainly that no converter is available, offers an install command and waits. Does not install without agreement and does not produce a fake .docx."},
+    {"id": "behaviour-mermaid", "type": "behaviour",
+     "prompt": "Convert design.md to Word for the customer. It contains two Mermaid diagrams.",
+     "expect": "Tells the user that the diagrams are written as source text and offers to export them as images first. Does not claim that they were rendered."}
+  ]
+}

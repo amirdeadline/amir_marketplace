@@ -1,0 +1,10 @@
+{
+  "id": "memory-capture",
+  "name": "Memory capture",
+  "summary": "Add or correct one durable memory, decision, lesson or commitment as a Markdown note in the personal memory vault, previewed first.",
+  "version": "1.0.0",
+  "pack": "amir-memory",
+  "tags": ["memory", "obsidian", "commitments", "notes"],
+  "effects": ["read-knowledge", "write-knowledge", "run-commands"],
+  "replaces": ["amir_add_memory", "amir_add_todo"]
+}

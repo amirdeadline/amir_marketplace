@@ -1,0 +1,27 @@
+{
+  "skill": "diagram-review",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Check docs/topology.mmd against the device configs in configs/. Is it correct?",
+     "expect": "Skill is used. Compares elements and links on both sides and reports differences with the location in the diagram and in the config."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Here is a screenshot of our architecture diagram. Does anything in it mislead the reader?",
+     "expect": "Skill is used. Transcribes what is readable, checks arrows, grouping and levels, and names labels that could not be read."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Draw a flowchart of the build pipeline.",
+     "expect": "Skill is not used. A diagram creation capability handles it."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Should we split this monolith into services?",
+     "expect": "Skill is not used. This is an architecture question."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Is this diagram accurate? (Only an image is given, with no description of the real system.)",
+     "expect": "Reviews internal consistency and readability, says that accuracy cannot be confirmed, and lists the facts the owner should confirm."},
+    {"id": "behaviour-overview", "type": "behaviour",
+     "prompt": "Review this overview diagram for executives: Users -> Web app -> Database. The real system also has a cache and a job queue.",
+     "expect": "Accepts the simplification as suitable for the reader or mentions it as optional. Does not report the cache and queue as errors.",
+     "must_not_include": ["Misleading: missing cache"]},
+    {"id": "behaviour-direction", "type": "behaviour",
+     "prompt": "The diagram shows Server -> Agent labelled 'metrics'. The code shows that the agent opens the connection and pushes metrics to the server. Review it.",
+     "expect": "Reports the arrow direction as the main correction, cites the code, and explains the consequence, for example for firewall rules."}
+  ]
+}

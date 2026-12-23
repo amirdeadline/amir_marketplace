@@ -1,0 +1,19 @@
+{
+  "id": "amir-git",
+  "name": "Git",
+  "summary": "Prepare commits, pull requests and releases, and work safely with worktrees. Nothing is pushed by default.",
+  "tags": [
+    "git"
+  ],
+  "components": [
+    "git-change-prep",
+    "git-release",
+    "git-worktrees"
+  ],
+  "native": [
+    {
+      "need": "Repository initialisation",
+      "use": "`create-project` (optional git init) or plain `git init`"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "natural-writing",
+  "name": "Natural writing",
+  "summary": "Edit prose so it reads naturally without changing its meaning, and check that every number, name, qualifier and caveat survived.",
+  "version": "1.0.0",
+  "pack": "amir-documentation",
+  "tags": ["writing", "editing", "tone", "clarity"],
+  "effects": ["read-project", "write-project"],
+  "replaces": ["amir_humanized", "no-slop"]
+}

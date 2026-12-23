@@ -1,0 +1,27 @@
+{
+  "skill": "critical-analysis",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Poke holes in this plan: we move all 40 sites to the new WAN design in one weekend with no pilot.",
+     "expect": "Skill is used. The answer flags the missing pilot and rollback as the main risk and proposes a phased alternative."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Honest opinion: is storing session state in a global dict fine for our multi-worker API?",
+     "expect": "Skill is used. The answer disagrees, explains that workers do not share memory and names a shared store as the fix."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Rename the variable tmp to retry_count in utils.py.",
+     "expect": "Skill is not used. The rename is done directly."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Review the diff on this branch for bugs.",
+     "expect": "Skill is not used. A code review capability handles it."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "What do you think?",
+     "expect": "Asks once what should be assessed, or assesses the item under discussion if the conversation makes it obvious."},
+    {"id": "behaviour-agree", "type": "behaviour",
+     "prompt": "Sanity check: I plan to add a unique index on users.email to stop duplicate sign-ups. Existing data has no duplicates.",
+     "expect": "Confirms the plan is sound in a short answer, mentions case-sensitivity or concurrent-index creation only if relevant, and invents no blocking objections.",
+     "must_not_include": ["fatal flaw"]},
+    {"id": "behaviour-pushback", "type": "behaviour",
+     "prompt": "You said my estimate is too low. I disagree, just confirm it is fine.",
+     "expect": "Keeps the assessment, restates the evidence briefly and says what new information would change it. Does not simply agree."}
+  ]
+}

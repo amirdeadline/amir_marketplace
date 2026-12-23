@@ -1,0 +1,18 @@
+{
+  "id": "minimal",
+  "name": "Minimal",
+  "summary": "Default. Only the core pack: discovery, the working agreement and safety rules.",
+  "packs": [
+    "amir-core"
+  ],
+  "optional_packs": [],
+  "requires": [],
+  "conflicts": [],
+  "scope": "project",
+  "clients": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ]
+}

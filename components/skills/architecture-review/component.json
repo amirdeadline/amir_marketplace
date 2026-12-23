@@ -1,0 +1,10 @@
+{
+  "id": "architecture-review",
+  "name": "Architecture review",
+  "summary": "Review a system's architecture or design for maintainability, security, failure handling, scale and needless complexity, with evidence.",
+  "version": "1.0.0",
+  "pack": "amir-architecture",
+  "tags": ["architecture", "review", "resilience", "security"],
+  "effects": ["read-project", "git-read", "network-read"],
+  "replaces": ["design-review"]
+}

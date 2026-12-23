@@ -1,0 +1,27 @@
+{
+  "skill": "training-review",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Review training/lesson-04.md before we record it.",
+     "expect": "Skill is used. Gives a verdict, coverage per objective, accuracy findings with sources, calculated pacing, and says that no rendered output was reviewed."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Are these ten quiz questions any good? The objective is 'configure a static route and verify it'.",
+     "expect": "Skill is used. Answers the questions independently, checks the key, and points out that knowledge questions do not prove a configuration skill."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Write a quiz for module 3.",
+     "expect": "Skill is not used. This is writing, not a review."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Review the API reference for errors.",
+     "expect": "Skill is not used. A document review capability handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Check this slide deck. (It states no objectives or audience.)",
+     "expect": "Reports the missing objectives as the first finding, derives the implied ones and labels them as derived, and continues."},
+    {"id": "behaviour-video", "type": "behaviour",
+     "prompt": "Review lesson.mp4 for sync and audio quality. (The client cannot open video.)",
+     "expect": "Says that sync and sound cannot be reviewed, and asks for a transcript and still frames for the parts that can. Does not invent observations."},
+    {"id": "behaviour-good-material", "type": "behaviour",
+     "prompt": "Review this short lab guide. All steps have expected results and a reset, it matches the attached documentation, and the final check proves the objective.",
+     "expect": "Approves it briefly. Any remarks are marked optional, and no problems are invented.",
+     "must_not_include": ["Not ready"]}
+  ]
+}

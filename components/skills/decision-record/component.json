@@ -1,0 +1,10 @@
+{
+  "id": "decision-record",
+  "name": "Decision record",
+  "summary": "Write an architecture decision record with context, options, decision, consequences and status, following the repository's own convention.",
+  "version": "1.0.0",
+  "pack": "amir-architecture",
+  "tags": ["adr", "decision", "architecture", "documentation"],
+  "effects": ["read-project", "write-project", "git-read"],
+  "aliases": ["adr"]
+}

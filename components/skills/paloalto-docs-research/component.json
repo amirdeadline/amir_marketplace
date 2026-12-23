@@ -1,0 +1,14 @@
+{
+  "id": "paloalto-docs-research",
+  "name": "Palo Alto Networks documentation research",
+  "summary": "Answer Prisma SASE, PAN-OS, Strata and related questions from current public vendor documentation, with quotes, URLs and versions.",
+  "version": "1.0.0",
+  "pack": "amir-paloalto",
+  "tags": ["palo-alto-networks", "prisma-access", "sd-wan", "pan-os", "research"],
+  "effects": ["read-project", "network-read", "read-knowledge"],
+  "replaces": [
+    "prisma-sase-sme", "prisma_access", "prisma_sdwan", "prisma_adem", "prisma_scm_platform",
+    "prisma_security_policy", "prisma_troubleshooting", "prisma_ztna_access_agent",
+    "panos_ngfw", "panos_api", "panos_globalprotect", "panos_panorama", "panos_troubleshooting"
+  ]
+}

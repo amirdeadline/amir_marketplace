@@ -1,0 +1,10 @@
+{
+  "id": "git-worktrees",
+  "name": "Git worktrees",
+  "summary": "Isolate parallel tasks in git worktrees, merge them through an ordered gate, resolve conflicts safely and clean up without losing work.",
+  "version": "1.0.0",
+  "pack": "amir-git",
+  "tags": ["git", "worktree", "parallel", "merge", "conflicts"],
+  "effects": ["read-project", "write-project", "git-read", "git-write", "run-commands", "network-read", "external-write"],
+  "replaces": ["worktree_discipline"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "verify-implementation",
+  "name": "Verify implementation",
+  "summary": "Prove that finished work meets its requirements by running the checks, mapping each requirement to evidence and naming what was not verified.",
+  "version": "1.0.0",
+  "pack": "amir-quality",
+  "tags": ["verification", "evidence", "testing", "completion"],
+  "effects": ["read-project", "git-read", "run-commands", "write-project"]
+}

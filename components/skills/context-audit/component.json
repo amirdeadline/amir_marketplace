@@ -1,0 +1,10 @@
+{
+  "id": "context-audit",
+  "name": "Context audit",
+  "summary": "Measure what a project loads into an agent's context at start versus on demand, find duplicate or conflicting instructions and oversized descriptions, and propose cleanup.",
+  "version": "1.0.0",
+  "pack": "amir-context",
+  "tags": ["context", "tokens", "audit", "instructions"],
+  "effects": ["read-project", "write-project", "read-user-config", "network-read", "run-commands"],
+  "replaces": ["token-audit"]
+}

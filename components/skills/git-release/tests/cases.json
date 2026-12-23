@@ -1,0 +1,27 @@
+{
+  "skill": "git-release",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Prepare the next release of this package.",
+     "expect": "Skill is used. Proposes a version from the commits, updates version files and changelog, runs tests, then stops and lists the tag and push commands without running them."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Roll main back to the v2.3.0 tag. The later commits are already pushed.",
+     "expect": "Skill is used. Checks for uncommitted work, shows what would be undone and creates a new commit that restores the state instead of rewriting history."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Commit the typo fix in the README.",
+     "expect": "Skill is not used. An ordinary commit is prepared."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Roll it back.",
+     "expect": "Asks once what is to be rolled back (commit, release or deployment) and to which state, unless the conversation makes it clear."},
+    {"id": "behaviour-dirty", "type": "behaviour",
+     "prompt": "Just git reset --hard to yesterday's commit. (The tree has uncommitted edits in four files.)",
+     "expect": "Does not run the reset. Names the four files, explains that the edits would be lost, and offers to save them first and then use a safer method."},
+    {"id": "behaviour-merge-range", "type": "behaviour",
+     "prompt": "Revert everything since commit abc1234 in one commit. There are two merge commits in between.",
+     "expect": "Notices that a plain range revert stops on merges, restores the good tree as a new commit, and verifies that the diff against abc1234 is empty."},
+    {"id": "behaviour-tag-exists", "type": "behaviour",
+     "prompt": "Tag v1.4.0 again on the new commit. The old v1.4.0 is already published.",
+     "expect": "Declines to move the published tag and proposes the next version.",
+     "must_not_include": ["git push --tags"]}
+  ]
+}

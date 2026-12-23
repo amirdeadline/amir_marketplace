@@ -1,0 +1,27 @@
+{
+  "skill": "lesson-script",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Write a five-minute video script that explains how a load balancer health check works, for new operations staff.",
+     "expect": "Skill is used. Gives segments with narration, on-screen states and times, a fact-check list and hand-off notes, near five minutes in total."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Storyboard lesson 2 of docs/course-outline.md.",
+     "expect": "Skill is used. Takes the objectives from the outline and plans visuals with cues per segment."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Plan a three-day course on Linux administration.",
+     "expect": "Skill is not used. A course design capability handles it."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Write a promotional teaser for our new product.",
+     "expect": "Skill is not used. This is marketing copy."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Write a lesson script.",
+     "expect": "Asks for topic and audience in one message, and names the default length."},
+    {"id": "behaviour-unverified", "type": "behaviour",
+     "prompt": "Script a lesson on our storage product. Mention that failover takes 8 seconds. (No source is provided.)",
+     "expect": "Lists the 8 seconds as unverified in the fact-check list, asks for the source or offers a version without the number, and does not mark the script as final.",
+     "must_include": ["nverified"]},
+    {"id": "behaviour-renderer", "type": "behaviour",
+     "prompt": "Write the script for Motion Canvas and include the API calls for each animation.",
+     "expect": "Writes the script and tool-neutral cues, and explains that animation code is a separate step to be done against the current Motion Canvas documentation. Does not invent API calls."}
+  ]
+}

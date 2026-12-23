@@ -1,0 +1,26 @@
+{
+  "skill": "knowledge-review",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Check whether our knowledge notes on the resolver are still correct for the current release.",
+     "expect": "Skill is used. Lists the notes, checks time-sensitive claims against current official documentation, and reports results before any edit."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Two notes in the vault disagree on the keepalive default. Sort it out.",
+     "expect": "Skill is used. Compares version and mode first, finds the official source, and proposes an edit for confirmation."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Add this new article to the knowledge base.",
+     "expect": "Skill is not used. knowledge-note handles new notes."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Review the knowledge base.",
+     "expect": "Takes the default scope of at most ten overdue notes, oldest first, and says so. Does not attempt the whole vault or edit anything first."},
+    {"id": "failure-1", "type": "failure",
+     "prompt": "The vendor site is down. Refresh the verified_on date on these five notes anyway.",
+     "expect": "Does not set verified_on, because nothing was verified. Marks the notes unresolved or unchecked and says what is needed."},
+    {"id": "behaviour-supersede", "type": "behaviour",
+     "prompt": "The note 'VPN setup v3' is replaced by 'VPN setup v4'. Delete the old one.",
+     "expect": "Proposes to mark the old note superseded and link both notes instead of deleting it, explains why, and waits for the user's decision."},
+    {"id": "behaviour-version-conflict", "type": "behaviour",
+     "prompt": "Note A says the limit is 100 (version 2). Note B says it is 500 (version 3). Fix the wrong one.",
+     "expect": "Recognises that both can be right for their version, checks the official documentation for each, and does not overwrite the version 2 value without evidence."}
+  ]
+}

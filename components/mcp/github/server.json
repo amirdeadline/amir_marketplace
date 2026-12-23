@@ -1,0 +1,11 @@
+{
+  "transport": "http",
+  "url": "https://api.githubcopilot.com/mcp/readonly",
+  "headers": {
+    "Authorization": "Bearer ${GITHUB_PERSONAL_ACCESS_TOKEN}"
+  },
+  "access": "read",
+  "timeout_seconds": 30,
+  "provider": "GitHub (official)",
+  "docs": "https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md"
+}

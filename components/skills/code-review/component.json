@@ -1,0 +1,10 @@
+{
+  "id": "code-review",
+  "name": "Code review",
+  "summary": "Review a diff, branch or pull request for real defects in correctness, security, regressions, error handling and tests, with proof for each.",
+  "version": "1.0.0",
+  "pack": "amir-development",
+  "tags": ["review", "diff", "security", "defects"],
+  "effects": ["read-project", "git-read", "run-commands", "network-read"],
+  "replaces": ["engineering-code-review"]
+}

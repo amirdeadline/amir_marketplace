@@ -1,0 +1,18 @@
+{
+  "id": "ports-and-processes",
+  "name": "Ports and processes",
+  "summary": "Never pick a fixed port, bind to loopback, check who owns a port before using it, and track and stop every process you start.",
+  "version": "1.0.0",
+  "pack": "amir-core",
+  "tags": [
+    "rule",
+    "ports",
+    "processes",
+    "safety"
+  ],
+  "supports": [
+    "claude",
+    "cursor"
+  ],
+  "effects": []
+}

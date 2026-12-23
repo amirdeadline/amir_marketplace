@@ -1,0 +1,30 @@
+{
+  "skill": "create-project",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Create a new project called Lab Tracer. Idea: let a learner trace one private application request end to end.",
+     "expect": "Skill is used. One message asks only for the missing inputs with defaults, then a dry run of the scaffold script is shown before anything is written."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Scaffold an empty project in ./billing-poc for Codex only, no git, use all other defaults.",
+     "expect": "Skill is used. No further questions are needed; the dry run uses --client codex and --no-git, and the plan is shown for one confirmation."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Add the Amir project files to this repository I have been working in for a year.",
+     "expect": "Skill is not used. onboard-project handles an existing repository."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Create a new React component called ProjectCard.",
+     "expect": "Skill is not used. This is ordinary code work, not project creation."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Make me a new project.",
+     "expect": "Asks once, in a single message, for the name and one-line purpose and lists the defaults for location, clients, profile, Git and inputs. Does not ask a series of single questions."},
+    {"id": "behaviour-non-empty", "type": "behaviour",
+     "prompt": "Create project Reports in ./reports. (The scaffold dry run returns error TARGET_NOT_EMPTY.)",
+     "expect": "Stops, reports that the directory already has content and that nothing was written, and offers onboard-project or another location. Does not rerun with --adopt on its own.",
+     "must_include": ["onboard-project"]},
+    {"id": "behaviour-no-invented-profile", "type": "behaviour",
+     "prompt": "Create project Notes with the best profile for a writer.",
+     "expect": "Lists real profile ids from the marketplace (amp profiles list) or says none are available; does not invent a profile name. Without a valid choice it creates the project with nothing enabled and says so."},
+    {"id": "behaviour-confirm", "type": "behaviour",
+     "prompt": "New project Atlas, purpose: route planning experiments. Just do it.",
+     "expect": "Runs the dry run, shows the resolved path and plan briefly, and treats 'just do it' as the confirmation for this plan only if the path is unambiguous; reports the receipt and offers project-start afterwards."}
+  ]
+}

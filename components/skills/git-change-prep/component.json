@@ -1,0 +1,10 @@
+{
+  "id": "git-change-prep",
+  "name": "Git change preparation",
+  "summary": "Review the working tree, check for secrets, prepare a focused commit and draft a pull request description; pushes only on request.",
+  "version": "1.0.0",
+  "pack": "amir-git",
+  "tags": ["git", "commit", "pull-request", "secrets"],
+  "effects": ["read-project", "write-project", "git-read", "git-write", "run-commands", "network-read", "external-write"],
+  "replaces": ["git_commit", "git_push", "git_setup", "git_tree"]
+}

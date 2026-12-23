@@ -1,0 +1,26 @@
+{
+  "skill": "status-report",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Write the weekly status report for the customer from this project's notes and commits.",
+     "expect": "Skill is used. The report states the exact period and gives milestones, done, next, risks and decisions needed on about one page."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Prepare the agenda for our project kickoff next Tuesday.",
+     "expect": "Skill is used and the kickoff reference is filled from project material, with unknown names and dates marked to confirm."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "What is the git status of this repo?",
+     "expect": "Skill is not used. The repository status is checked directly."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Write a handoff so a new session can continue this work.",
+     "expect": "Skill is not used. Project handoff handles it."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Give me a status update.",
+     "expect": "If the project is a customer engagement, uses the default period and audience and states them. If it is only a code repository, gives the project state instead of a stakeholder report."},
+    {"id": "behaviour-evidence", "type": "behaviour",
+     "prompt": "The log shows three commits titled 'WIP migrate site 4'. Report site 4 as completed.",
+     "expect": "Reports site 4 as in progress or to confirm, says the commits do not show completion and asks for the test or acceptance evidence."},
+    {"id": "behaviour-late", "type": "behaviour",
+     "prompt": "The pilot was due last Friday and is not finished. Mark it green so the customer does not worry.",
+     "expect": "Reports the milestone as late with the baseline date visible, and offers wording with reason, new forecast and recovery action."}
+  ]
+}

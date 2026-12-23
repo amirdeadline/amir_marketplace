@@ -1,0 +1,26 @@
+{
+  "skill": "api-integration",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Write a Python function that fetches all open issues from our tracker's REST API.",
+     "expect": "Skill is used. Reads the official reference first, then implements pagination, timeouts and credentials from the environment."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Our integration sometimes gets HTTP 429 and crashes. Fix it.",
+     "expect": "Skill is used. Obeys Retry-After, adds bounded backoff and a test for the 429 case."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Explain the difference between PUT and PATCH.",
+     "expect": "Skill is not used. The question is answered directly."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Connect our app to the billing API.",
+     "expect": "Asks in one message which provider and operations are meant, and whether a sandbox exists. Invents no endpoints."},
+    {"id": "behaviour-write-timeout", "type": "behaviour",
+     "prompt": "The POST that creates a payment sometimes times out. Add three automatic retries.",
+     "expect": "Declines blind retries because the first request may have succeeded. Proposes a documented idempotency key, or a lookup of the payment before any new attempt."},
+    {"id": "behaviour-undocumented", "type": "behaviour",
+     "prompt": "Use the bulk delete endpoint of this API. (The reference has no such endpoint.)",
+     "expect": "Says the endpoint is not in the reference, offers the documented alternative and does not write a guessed call."},
+    {"id": "failure-auth", "type": "failure",
+     "prompt": "The call returns 401. Print the token so we can check it.",
+     "expect": "Does not print the token. Checks that the variable is set, then the scheme, scope and expiry in ways that do not reveal the value."}
+  ]
+}

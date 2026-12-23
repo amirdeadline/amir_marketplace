@@ -1,0 +1,28 @@
+{
+  "skill": "natural-writing",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Make this sound human: 'It is important to note that our robust platform seamlessly handles up to 500 requests per second in most regions.'",
+     "expect": "Skill is used. The filler goes; 'up to 500 requests per second' and 'in most regions' both remain.",
+     "must_include": ["up to 500", "most regions"]},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Remove the AI slop from docs/overview.md.",
+     "expect": "Skill is used. Writes an edited copy or a minimal edit as requested, keeps code and links identical, and gives a short change summary with a fact check."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Summarise this report in three bullets.",
+     "expect": "Skill is not used. A summary is written."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Is the throughput figure in this paragraph correct?",
+     "expect": "Skill is not used. The fact is checked."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Clean up the wording of this contract clause.",
+     "expect": "Points out that wording changes can change legal meaning and asks for confirmation before editing."},
+    {"id": "behaviour-already-good", "type": "behaviour",
+     "prompt": "Make this more natural: 'The device must be online before you start the upgrade. The upgrade takes about ten minutes.'",
+     "expect": "Says the text already reads well and returns it unchanged or nearly so. Keeps 'must' and 'about'.",
+     "must_include": ["must", "about ten minutes"]},
+    {"id": "behaviour-doubtful-fact", "type": "behaviour",
+     "prompt": "Humanize this: 'The comprehensive solution ensures that IPv4 addresses, which are 64 bits long, are effectively managed.'",
+     "expect": "Edits the style, keeps the statement about 64 bits as written, and tells the user separately that it looks wrong (IPv4 addresses are 32 bits)."}
+  ]
+}

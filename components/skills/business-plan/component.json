@@ -1,0 +1,9 @@
+{
+  "id": "business-plan",
+  "name": "Business plan",
+  "summary": "Build a business and operating plan: service catalogue, pricing assumptions, cost structure, milestones and a risk register.",
+  "version": "1.0.0",
+  "pack": "amir-business",
+  "tags": ["business", "planning", "pricing", "operations"],
+  "effects": ["read-project", "write-project", "network-read", "run-commands"]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "amir-data",
+  "name": "Data",
+  "summary": "Validate, normalise, compare and summarise CSV, JSON and YAML data.",
+  "tags": [
+    "data"
+  ],
+  "components": [
+    "data-wrangling"
+  ],
+  "native": [
+    {
+      "need": "Charts and dashboards",
+      "use": "the client's native visualisation or spreadsheet skills"
+    }
+  ]
+}

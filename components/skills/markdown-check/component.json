@@ -1,0 +1,9 @@
+{
+  "id": "markdown-check",
+  "name": "Markdown check",
+  "summary": "Find broken links and anchors, heading problems, unclosed code fences, uneven tables and trailing whitespace in Markdown files with a read-only script.",
+  "version": "1.0.0",
+  "pack": "amir-documentation",
+  "tags": ["markdown", "validation", "links", "lint"],
+  "effects": ["read-project", "write-project", "run-commands"]
+}

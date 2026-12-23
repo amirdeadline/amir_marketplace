@@ -1,0 +1,26 @@
+{
+  "id": "architecture",
+  "name": "Architecture",
+  "summary": "Solution and system design work.",
+  "packs": [
+    "amir-core",
+    "amir-architecture",
+    "amir-intelligence",
+    "amir-visualization"
+  ],
+  "optional_packs": [
+    "amir-cloud",
+    "amir-networking",
+    "amir-security",
+    "amir-documentation"
+  ],
+  "requires": [],
+  "conflicts": [],
+  "scope": "project",
+  "clients": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ]
+}

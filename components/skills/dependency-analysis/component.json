@@ -1,0 +1,9 @@
+{
+  "id": "dependency-analysis",
+  "name": "Dependency analysis",
+  "summary": "Show what depends on what in code, packages or requirements, the order that follows, what a change affects, and which packages are at risk.",
+  "version": "1.0.0",
+  "pack": "amir-development",
+  "tags": ["dependencies", "impact", "packages", "ordering"],
+  "effects": ["read-project", "git-read", "run-commands", "network-read"]
+}

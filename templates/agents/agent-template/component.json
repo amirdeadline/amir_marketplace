@@ -1,0 +1,9 @@
+{
+  "id": "agent-template",
+  "name": "Agent template",
+  "summary": "Replace with one sentence.",
+  "version": "1.0.0",
+  "pack": "amir-orchestration",
+  "supports": ["claude", "cursor"],
+  "effects": ["read-project"]
+}

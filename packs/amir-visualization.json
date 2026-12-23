@@ -1,0 +1,23 @@
+{
+  "id": "amir-visualization",
+  "name": "Visualization",
+  "summary": "Create and review Mermaid and technical diagrams.",
+  "tags": [
+    "diagrams",
+    "mermaid"
+  ],
+  "components": [
+    "mermaid-diagram",
+    "diagram-review"
+  ],
+  "native": [
+    {
+      "need": "Interactive HTML explanations",
+      "use": "upstream `Aaryan1524/Visualize`"
+    },
+    {
+      "need": "Educational animations",
+      "use": "upstream `NightZpy/explanatory-animations-skill`"
+    }
+  ]
+}

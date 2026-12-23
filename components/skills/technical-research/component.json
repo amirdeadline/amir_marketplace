@@ -1,0 +1,10 @@
+{
+  "id": "technical-research",
+  "name": "Technical research",
+  "summary": "Answer a technical question from official and primary sources, with a research plan, ranked sources, version and date checks, and stated gaps.",
+  "version": "1.0.0",
+  "pack": "amir-intelligence",
+  "tags": ["research", "documentation", "sources", "versions"],
+  "effects": ["read-project", "write-project", "network-read", "run-commands"],
+  "replaces": ["deep-research", "context7_usage"]
+}

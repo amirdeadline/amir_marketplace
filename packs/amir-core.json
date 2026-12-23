@@ -1,0 +1,21 @@
+{
+  "id": "amir-core",
+  "name": "Core",
+  "summary": "Find, inspect, enable and roll back marketplace capabilities, plus the shared working rules.",
+  "tags": [
+    "marketplace"
+  ],
+  "components": [
+    "marketplace-help",
+    "working-agreement",
+    "secrets-handling",
+    "git-safety",
+    "ports-and-processes"
+  ],
+  "native": [
+    {
+      "need": "Version inspection, dependency resolution, compatibility checks, dry-run plans, rollback",
+      "use": "`python tools/amp` commands (version, show, plan, status, doctor, rollback); no skill needed"
+    }
+  ]
+}

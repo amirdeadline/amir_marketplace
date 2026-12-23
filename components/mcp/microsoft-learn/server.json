@@ -1,0 +1,8 @@
+{
+  "transport": "http",
+  "url": "https://learn.microsoft.com/api/mcp",
+  "access": "read",
+  "timeout_seconds": 30,
+  "provider": "Microsoft (official)",
+  "docs": "https://learn.microsoft.com/en-us/training/support/mcp"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "business-validation",
+  "name": "Business validation",
+  "summary": "Test a business idea against evidence: problem, customer, alternatives, demand, risks, the cheapest useful test and a verdict.",
+  "version": "1.0.0",
+  "pack": "amir-business",
+  "tags": ["business", "validation", "market-research", "idea"],
+  "effects": ["read-project", "write-project", "network-read"]
+}

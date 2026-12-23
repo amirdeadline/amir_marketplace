@@ -1,0 +1,10 @@
+{
+  "id": "server-template",
+  "name": "Server template",
+  "summary": "Replace with one sentence naming the provider and what the server gives access to.",
+  "version": "1.0.0",
+  "pack": "amir-integrations",
+  "supports": ["claude", "cursor", "codex", "vscode"],
+  "effects": ["network-read"],
+  "scopes": ["project", "session"]
+}

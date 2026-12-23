@@ -1,0 +1,13 @@
+{
+  "id": "amir-automation",
+  "name": "Automation",
+  "summary": "Write idempotent, dry-run-capable automation scripts and API integrations.",
+  "tags": [
+    "automation",
+    "scripting"
+  ],
+  "components": [
+    "automation-script",
+    "api-integration"
+  ]
+}

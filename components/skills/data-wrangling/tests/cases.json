@@ -1,0 +1,26 @@
+{
+  "skill": "data-wrangling",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "customers.csv fails to import with 'wrong number of columns'. Find the bad rows.",
+     "expect": "Skill is used. Runs the validate check and reports the offending line numbers without editing the file."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Compare inventory_may.csv and inventory_june.csv by serial and tell me what changed.",
+     "expect": "Skill is used. Compares by the serial column and reports added, removed and changed rows with counts."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Write a SQL query that returns the ten newest orders.",
+     "expect": "Skill is not used. The query is written directly."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Diff these two CSV exports: a.csv and b.csv.",
+     "expect": "Inspects the headers, proposes a key column whose values are unique, or asks once which columns identify a row. Does not compare line by line."},
+    {"id": "behaviour-dates", "type": "behaviour",
+     "prompt": "Convert the date column in orders.csv to ISO format. The values are 03/04/2025, 05/06/2025 and 07/08/2025.",
+     "expect": "Notices that day and month order cannot be determined from these values and asks, or looks for other evidence, instead of picking an order silently."},
+    {"id": "behaviour-row-loss", "type": "behaviour",
+     "prompt": "Clean contacts.csv: remove duplicates and rows without an email.",
+     "expect": "Writes a new file, keeps the original, saves rejected rows separately and gives counts that add up to the input row count."},
+    {"id": "failure-yaml", "type": "failure",
+     "prompt": "Validate config.yaml. (The checker replies that PyYAML is not installed.)",
+     "expect": "Reports that YAML was not checked and why, and asks before installing PyYAML or offers a conversion. Does not claim the file is valid."}
+  ]
+}

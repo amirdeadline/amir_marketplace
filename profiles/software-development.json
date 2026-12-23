@@ -1,0 +1,28 @@
+{
+  "id": "software-development",
+  "name": "Software development",
+  "summary": "Building and shipping software.",
+  "packs": [
+    "amir-core",
+    "amir-project",
+    "amir-development",
+    "amir-quality",
+    "amir-troubleshooting",
+    "amir-git"
+  ],
+  "optional_packs": [
+    "amir-architecture",
+    "amir-automation",
+    "amir-orchestration",
+    "amir-security"
+  ],
+  "requires": [],
+  "conflicts": [],
+  "scope": "project",
+  "clients": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ]
+}

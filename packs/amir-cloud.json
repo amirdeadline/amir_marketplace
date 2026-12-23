@@ -1,0 +1,20 @@
+{
+  "id": "amir-cloud",
+  "name": "Cloud",
+  "summary": "Review cloud architectures and infrastructure as code, and use cloud CLIs safely.",
+  "tags": [
+    "cloud",
+    "iac"
+  ],
+  "components": [
+    "cloud-architecture-review",
+    "iac-review",
+    "cloud-cli-safety"
+  ],
+  "native": [
+    {
+      "need": "Microsoft and Azure documentation lookup",
+      "use": "the `microsoft-learn` MCP server in amir-integrations"
+    }
+  ]
+}

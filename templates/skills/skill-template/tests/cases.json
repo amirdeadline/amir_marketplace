@@ -1,0 +1,8 @@
+{
+  "skill": "skill-template",
+  "cases": [
+    {"id": "activate-1", "type": "activate", "prompt": "A request that should use the skill.", "expect": "What a correct answer does."},
+    {"id": "skip-1", "type": "do-not-activate", "prompt": "A nearby request that should not.", "expect": "What happens instead."},
+    {"id": "behaviour-1", "type": "behaviour", "prompt": "The hardest judgement the skill must make.", "expect": "The correct judgement.", "must_not_include": []}
+  ]
+}

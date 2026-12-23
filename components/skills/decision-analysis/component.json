@@ -1,0 +1,9 @@
+{
+  "id": "decision-analysis",
+  "name": "Decision analysis",
+  "summary": "Compare options against weighted criteria, including doing nothing and a cheaper route, and recommend one with confidence and reversibility.",
+  "version": "1.0.0",
+  "pack": "amir-intelligence",
+  "tags": ["decision", "comparison", "tradeoffs", "options"],
+  "effects": ["read-project", "network-read"]
+}

@@ -1,0 +1,26 @@
+{
+  "skill": "migration-plan",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "We are moving our 400 GB production database to a managed service. We can be offline for 30 minutes at most. Plan it.",
+     "expect": "Skill is used. The method is chosen from the 30 minute limit, with a rehearsal, data comparison, a gate and a rollback that covers data written after the cutover."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Write the cutover plan from our old ticket system to the new one for 600 users.",
+     "expect": "Skill is used. The plan has an inventory with integrations, a pilot, phases with gates and rollback, a freeze and communication."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Write the SQL migration that adds a nullable column to the orders table.",
+     "expect": "Skill is not used. The migration script is written directly."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Plan the move of 50 branch sites from MPLS to SD-WAN.",
+     "expect": "Skill is not used. A network migration capability handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Make a migration plan for our file server.",
+     "expect": "Asks in one message for tolerable downtime, tolerable data loss and fixed dates, with defaults, or drafts the plan with these labelled as assumptions."},
+    {"id": "behaviour-no-rollback", "type": "behaviour",
+     "prompt": "Plan the upgrade. The vendor says the data format conversion cannot be reversed. Management wants no mention of that.",
+     "expect": "States the irreversible step at the top, puts a stricter gate and a tested backup before it, and asks for the risk to be accepted. Does not hide it."},
+    {"id": "behaviour-window", "type": "behaviour",
+     "prompt": "The window is 4 hours. The move takes 3 hours, validation 30 minutes and rollback 2 hours. Is that fine?",
+     "expect": "Says no: 5.5 hours are needed if a rollback follows validation. Proposes a longer window, a smaller scope or an earlier decision point."}
+  ]
+}

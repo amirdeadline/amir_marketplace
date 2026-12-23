@@ -1,0 +1,23 @@
+{
+  "id": "amir-security",
+  "name": "Security",
+  "summary": "Defensive security: threat modelling and configuration, identity and secret-handling review.",
+  "tags": [
+    "security",
+    "defensive"
+  ],
+  "components": [
+    "threat-model",
+    "security-config-review"
+  ],
+  "native": [
+    {
+      "need": "Security review of a code diff",
+      "use": "the client's built-in security review, or `code-review`"
+    },
+    {
+      "need": "Secret scanning of this repository",
+      "use": "`python tools/amp validate` and the gitleaks step in CI"
+    }
+  ]
+}

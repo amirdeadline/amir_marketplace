@@ -1,0 +1,22 @@
+{
+  "id": "amir-context",
+  "name": "Context",
+  "summary": "Measure and reduce what an agent loads, and keep context accurate.",
+  "tags": [
+    "context",
+    "tokens"
+  ],
+  "components": [
+    "context-audit"
+  ],
+  "native": [
+    {
+      "need": "Session summaries and compact handoffs",
+      "use": "`project-handoff` in amir-project"
+    },
+    {
+      "need": "Conversation compaction",
+      "use": "the client's own compaction feature"
+    }
+  ]
+}

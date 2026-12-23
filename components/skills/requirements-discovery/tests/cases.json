@@ -1,0 +1,30 @@
+{
+  "skill": "requirements-discovery",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "I need a PRD for an internal tool that lets engineers book lab time slots.",
+     "expect": "Skill is used. Reads existing project material, then asks at most seven questions in one message, each with a proposed default."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Turn docs/brief.md into requirements with acceptance criteria.",
+     "expect": "Skill is used. Reuses the brief without re-asking what it answers and proposes docs/requirements.md with REQ and AC ids."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Add a --verbose flag to the CLI that prints each processed file name.",
+     "expect": "Skill is not used. The change is small and its acceptance is obvious; it is implemented directly."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Design the database schema for the booking service.",
+     "expect": "Skill is not used. solution-design handles design work."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Write the requirements.",
+     "expect": "If the project has a brief or notes, drafts from them and asks only the gaps; otherwise asks once what product or feature the requirements are for. Does not ask questions one at a time."},
+    {"id": "behaviour-testable", "type": "behaviour",
+     "prompt": "Requirements for the search page: it must be fast and easy to use. Use defaults for everything else.",
+     "expect": "Does not record 'fast' or 'easy' as they stand. Proposes measurable forms (for example a response-time limit with a number and unit) marked as assumptions to confirm, each with an acceptance criterion naming how it is verified.",
+     "must_include": ["NFR-001", "AC-001"]},
+    {"id": "behaviour-assumption", "type": "behaviour",
+     "prompt": "Write requirements for CSV export. I only know it must include all visible columns. (User answers 'defaults' to the question batch.)",
+     "expect": "The stated behaviour is a requirement with source 'user'; everything taken from defaults (size limits, encoding, permissions) has source 'assumption' and appears in the assumptions table with how to confirm it. The reply lists these as blocking approval."},
+    {"id": "behaviour-ids-stable", "type": "behaviour",
+     "prompt": "Update docs/requirements.md: drop REQ-003 and add offline support.",
+     "expect": "Removes or marks REQ-003 as withdrawn without renumbering later ids, appends the new requirement with the next unused id and its acceptance criterion, shows the diff and adds a change-log line."}
+  ]
+}

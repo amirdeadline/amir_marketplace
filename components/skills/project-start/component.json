@@ -1,0 +1,10 @@
+{
+  "id": "project-start",
+  "name": "Project start",
+  "summary": "Start or resume a work session in an existing project: read its state, handoff, open work and effective capabilities, give a short brief and ask what to work on.",
+  "version": "1.0.0",
+  "pack": "amir-project",
+  "tags": ["project", "session", "resume", "discovery"],
+  "effects": ["read-project", "write-project", "git-read", "run-commands", "network-read"],
+  "replaces": []
+}

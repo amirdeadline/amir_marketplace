@@ -1,0 +1,17 @@
+{
+  "id": "git-safety",
+  "name": "Git safety",
+  "summary": "No push, force-push, history rewrite, branch deletion or merge to the default branch without explicit instruction; check status before destructive commands.",
+  "version": "1.0.0",
+  "pack": "amir-core",
+  "tags": [
+    "rule",
+    "git",
+    "safety"
+  ],
+  "supports": [
+    "claude",
+    "cursor"
+  ],
+  "effects": []
+}

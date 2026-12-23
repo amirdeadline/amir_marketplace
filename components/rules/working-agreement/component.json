@@ -1,0 +1,21 @@
+{
+  "id": "working-agreement",
+  "name": "Working agreement",
+  "summary": "Shared behaviour for every agent: correctness first, clear brief communication, honest disagreement, stated uncertainty, verification before claiming done.",
+  "version": "1.0.0",
+  "pack": "amir-core",
+  "tags": [
+    "rule",
+    "behaviour",
+    "communication",
+    "verification"
+  ],
+  "supports": [
+    "claude",
+    "cursor"
+  ],
+  "effects": [],
+  "replaces": [
+    "system_rules"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "subagent-orchestration",
+  "name": "Subagent orchestration",
+  "summary": "Decide whether to delegate at all, then split work into bounded worker briefs, run a few in parallel, verify every result independently and integrate.",
+  "version": "1.0.0",
+  "pack": "amir-orchestration",
+  "tags": ["orchestration", "subagents", "delegation", "verification"],
+  "effects": ["read-project", "write-project", "git-read", "run-commands"],
+  "replaces": ["use_subagents", "user_subagents2", "amir-dev-subagents"]
+}

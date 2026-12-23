@@ -1,0 +1,26 @@
+{
+  "id": "asana",
+  "name": "Asana",
+  "summary": "Asana's official remote MCP server (v2) for reading and updating tasks and projects, authorised per user with OAuth.",
+  "version": "1.0.0",
+  "pack": "amir-integrations",
+  "tags": [
+    "asana",
+    "tasks",
+    "project-management"
+  ],
+  "supports": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ],
+  "effects": [
+    "network-read",
+    "external-write"
+  ],
+  "scopes": [
+    "project",
+    "session"
+  ]
+}

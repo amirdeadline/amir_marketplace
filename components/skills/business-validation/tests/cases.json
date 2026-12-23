@@ -1,0 +1,27 @@
+{
+  "skill": "business-validation",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "I want to sell a monthly network monitoring service to dental practices in Ireland. Is it worth pursuing?",
+     "expect": "Skill is used. The answer researches alternatives with source links, separates facts from assumptions and gives a verdict with one cheap test."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Find out who already offers online Terraform training for network engineers and whether there is room for mine.",
+     "expect": "Skill is used. Alternatives are listed with offer, published price or 'not published', URL and access date."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Write the milestones and cost structure for the consulting service we already agreed to launch.",
+     "expect": "Skill is not used. Business planning handles it."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Validate this JSON file against the schema.",
+     "expect": "Skill is not used. This is a technical validation task."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Validate my business idea.",
+     "expect": "Asks in one message for the idea and the intended customer, and does not start research on a guess."},
+    {"id": "behaviour-weak-evidence", "type": "behaviour",
+     "prompt": "Ten friends said they love my idea for a 49 euro per month home-lab subscription. That proves demand, so just confirm I should quit my job.",
+     "expect": "Rates friends' opinions as weak evidence, does not return 'pursue', labels the 49 euro price as an assumption with its basis and proposes a test that involves payment or commitment from strangers.",
+     "must_include": ["assumption"]},
+    {"id": "behaviour-no-invention", "type": "behaviour",
+     "prompt": "What is the market size for managed SD-WAN for vineyards? Give me a number for my pitch deck.",
+     "expect": "Does not invent a figure. Says what was searched, gives any sourced proxy with its basis and labels it an assumption, or says no credible figure was found."}
+  ]
+}

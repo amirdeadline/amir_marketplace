@@ -1,0 +1,23 @@
+{
+  "id": "training-production",
+  "name": "Training production",
+  "summary": "Course design, lesson scripting and review.",
+  "packs": [
+    "amir-core",
+    "amir-training",
+    "amir-documentation",
+    "amir-visualization"
+  ],
+  "optional_packs": [
+    "amir-intelligence"
+  ],
+  "requires": [],
+  "conflicts": [],
+  "scope": "project",
+  "clients": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "general",
+  "name": "General",
+  "summary": "Everyday work: core, project lifecycle, intelligence and context.",
+  "packs": [
+    "amir-core",
+    "amir-project",
+    "amir-intelligence",
+    "amir-context"
+  ],
+  "optional_packs": [
+    "amir-documentation",
+    "amir-git"
+  ],
+  "requires": [],
+  "conflicts": [],
+  "scope": "project",
+  "clients": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ]
+}

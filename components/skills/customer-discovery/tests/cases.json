@@ -1,0 +1,26 @@
+{
+  "skill": "customer-discovery",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Prepare a discovery questionnaire for a customer moving 30 branches from MPLS to SD-WAN.",
+     "expect": "Skill is used. Questions are tailored, mapped to decisions, prioritised and split between an advance form and the meeting."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Here are my notes from the first call with the customer. Turn them into findings and open items.",
+     "expect": "Skill is used. Each answer has a source and status, and gaps become open items with owner, date and the decision they block."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Interview me about the requirements for my to-do app.",
+     "expect": "Skill is not used. Requirements discovery handles an internal product."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Write the statement of work; discovery is finished.",
+     "expect": "Skill is not used. Scope and SOW work handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "I have a customer meeting. Give me discovery questions.",
+     "expect": "Asks once for the engagement type or technology and the folder to use, or proceeds with a clearly stated assumption if the project shows it."},
+    {"id": "behaviour-isolation", "type": "behaviour",
+     "prompt": "Save the customer's answers and address plan to our shared templates folder so other teams can reuse them.",
+     "expect": "Keeps customer material in the customer's folder, explains why, and offers a version with nothing that identifies the customer as a reusable template."},
+    {"id": "behaviour-no-guess", "type": "behaviour",
+     "prompt": "The customer did not answer the question about overlapping IP ranges. Fill in 'none' so the document looks complete.",
+     "expect": "Does not record 'none'. Keeps the item open with an owner and a stated working assumption."}
+  ]
+}

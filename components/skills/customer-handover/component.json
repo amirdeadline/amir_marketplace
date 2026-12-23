@@ -1,0 +1,9 @@
+{
+  "id": "customer-handover",
+  "name": "Customer handover",
+  "summary": "Prepare handover and closure of an engagement: as-built summary, operations notes, open items, sign-off checklist and lessons learned.",
+  "version": "1.0.0",
+  "pack": "amir-consulting",
+  "tags": ["consulting", "handover", "closure", "as-built"],
+  "effects": ["read-project", "write-project"]
+}

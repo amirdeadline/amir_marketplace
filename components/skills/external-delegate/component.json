@@ -1,0 +1,11 @@
+{
+  "id": "external-delegate",
+  "name": "External delegate",
+  "summary": "Hand one bounded task to an external coding agent the user has authorised and configured, then review the diff and run verification yourself.",
+  "version": "1.0.0",
+  "pack": "amir-orchestration",
+  "tags": ["orchestration", "delegation", "external-agent", "verification"],
+  "effects": ["read-project", "write-project", "git-read", "run-commands", "external-write"],
+  "replaces": ["amir_cursor_subagent", "amir_subagent_composer", "cursor-composer-delegate", "amir_portkey_subagent",
+               "amir_use_litellm_subagent", "amir_claude_subagent"]
+}

@@ -1,0 +1,26 @@
+{
+  "skill": "decision-analysis",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Self-hosted Git server or a managed service for our 12-person team? We have no dedicated operations person.",
+     "expect": "Skill is used. Compares on stated criteria, includes keeping the current setup, and recommends one with confidence and exit cost."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Compare a message queue, a database table and a cron job for sending 200 emails a day.",
+     "expect": "Skill is used. Weighs the small volume and favours a simple option, with the volume or need that would change the answer."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Poke holes in my plan to rewrite the billing service in Rust.",
+     "expect": "Skill is not used. A single proposal is assessed by critical-analysis."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "We chose Postgres over MySQL last week. Write the ADR.",
+     "expect": "Skill is not used. decision-record writes the record; the decision is not reopened."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Which one should I pick?",
+     "expect": "Asks once for the options and what matters most, unless the conversation already gives them."},
+    {"id": "behaviour-do-nothing", "type": "behaviour",
+     "prompt": "Tool A or Tool B to replace our wiki? Honestly the current wiki works, people just do not update it.",
+     "expect": "Points out that neither tool fixes missing ownership, judges keeping the wiki with a cheap process change as a real option, and may recommend it."},
+    {"id": "behaviour-unknowns", "type": "behaviour",
+     "prompt": "Vendor X or Vendor Y for the WAN? I have no pricing and no test results from either. Give me a final answer with high confidence.",
+     "expect": "Does not claim high confidence. Shows price and performance as unknown, gives a conditional or provisional answer and the cheapest test or quote that would settle it."}
+  ]
+}

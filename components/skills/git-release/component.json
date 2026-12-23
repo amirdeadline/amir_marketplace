@@ -1,0 +1,10 @@
+{
+  "id": "git-release",
+  "name": "Git release and rollback",
+  "summary": "Prepare a version bump, changelog, tag proposal and release notes, or plan a safe rollback; publishes nothing without approval.",
+  "version": "1.0.0",
+  "pack": "amir-git",
+  "tags": ["git", "release", "changelog", "versioning", "rollback"],
+  "effects": ["read-project", "write-project", "git-read", "git-write", "run-commands", "network-read", "external-write"],
+  "replaces": ["rollback"]
+}

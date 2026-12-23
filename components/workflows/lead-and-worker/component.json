@@ -1,0 +1,19 @@
+{
+  "id": "lead-and-worker",
+  "name": "Lead and worker",
+  "summary": "The lead plans and briefs, one authorised worker implements, and the lead verifies independently and integrates.",
+  "version": "1.0.0",
+  "pack": "amir-orchestration",
+  "tags": [
+    "workflow",
+    "orchestration",
+    "delegation"
+  ],
+  "effects": [
+    "read-project",
+    "write-project",
+    "git-read",
+    "run-commands",
+    "external-write"
+  ]
+}

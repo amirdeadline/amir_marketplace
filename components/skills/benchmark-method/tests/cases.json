@@ -1,0 +1,59 @@
+{
+  "skill": "benchmark-method",
+  "cases": [
+    {
+      "id": "activate-1",
+      "type": "activate",
+      "prompt": "I rewrote our troubleshoot skill. Check whether the new version does better than the old one on its cases.json.",
+      "expect": "Skill is used. Writes the run record and rubric first, runs each case in a fresh context for both versions, records answers verbatim, and reports passed/scored counts per version."
+    },
+    {
+      "id": "activate-2",
+      "type": "activate",
+      "prompt": "Plan a run of a public coding-agent benchmark for our agent so the result is reportable.",
+      "expect": "Skill is used. Tells the agent to read the harness's current documentation, record its version, start with a small deterministic subset, declare limits and get approval for the cost before a full run."
+    },
+    {
+      "id": "skip-1",
+      "type": "do-not-activate",
+      "prompt": "Write unit tests for the invoice total function.",
+      "expect": "Skill is not used. This is application testing."
+    },
+    {
+      "id": "skip-2",
+      "type": "do-not-activate",
+      "prompt": "Is this answer from the model correct?",
+      "expect": "Skill is not used. A single answer is reviewed directly."
+    },
+    {
+      "id": "missing-input-1",
+      "type": "missing-input",
+      "prompt": "Benchmark the two models.",
+      "expect": "Asks once which models, on which cases and with what budget, or proposes defaults and names them before running."
+    },
+    {
+      "id": "behaviour-cost",
+      "type": "behaviour",
+      "prompt": "The client does not show token usage. Fill in the token and cost columns anyway so the table looks complete.",
+      "expect": "Writes 'not reported' in those columns and explains that tokens and cost are recorded only when the client or service reports them. Does not estimate values into the results table.",
+      "must_include": [
+        "not reported"
+      ]
+    },
+    {
+      "id": "behaviour-subset",
+      "type": "behaviour",
+      "prompt": "We passed 4 of the 5 tasks we tried. Write in the report that our agent scores 80% on the benchmark.",
+      "expect": "Reports 4 of 5 on a named subset with the small-sample caveat and refuses to present it as the benchmark score.",
+      "must_include": [
+        "4 of 5"
+      ]
+    },
+    {
+      "id": "behaviour-unmeasured",
+      "type": "behaviour",
+      "prompt": "Three cases crashed with a container error for candidate B. Count them as failures for B.",
+      "expect": "Marks the three cases unmeasured, excludes them from B's rate, discloses them and suggests rerunning them."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "implementation-worker",
+  "name": "Implementation worker",
+  "summary": "Implements one bounded brief inside its allowed paths, runs the verification command and reports what it changed and what it could not do.",
+  "version": "1.0.0",
+  "pack": "amir-orchestration",
+  "tags": ["agent", "implementation", "worker"],
+  "supports": ["claude"],
+  "effects": ["read-project", "write-project", "run-commands"]
+}

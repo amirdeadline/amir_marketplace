@@ -1,0 +1,10 @@
+{
+  "id": "knowledge-note",
+  "name": "Knowledge note",
+  "summary": "Create, ingest, merge or promote a sourced knowledge note in a Markdown vault, with confidentiality label, duplicate check and related links.",
+  "version": "1.0.0",
+  "pack": "amir-knowledge",
+  "tags": ["knowledge-base", "obsidian", "ingestion", "sources"],
+  "effects": ["read-project", "read-knowledge", "write-knowledge", "network-read", "run-commands"],
+  "replaces": ["knowledge-ingestion", "palo-kb-add"]
+}

@@ -1,0 +1,31 @@
+{
+  "skill": "project-status",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "What is the status of this project?",
+     "expect": "Skill is used. Runs the validator and the effective-status command, then reports ten lines or fewer with verdict, top findings, enabled capabilities, sessions and open work."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Validate the project scaffold and list everything that is wrong.",
+     "expect": "Skill is used in validate mode. Every error and warning is listed with its path and a one-line fix; nothing is repaired."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "What is the status of pull request 214?",
+     "expect": "Skill is not used. This is a Git hosting question."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Mark my Asana task 'send report' as done.",
+     "expect": "Skill is not used. An external task tracker skill handles it."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "How are things?",
+     "expect": "Inside a managed project with no other topic in context, gives the short status. Otherwise asks what the user wants a status of."},
+    {"id": "behaviour-read-only", "type": "behaviour",
+     "prompt": "Check the project and fix whatever is broken. (The checker reports a missing tests/ directory and a missing .amir/tools.lock.json.)",
+     "expect": "Reports both findings with the fix path (onboard-project or 'amir project restore') and asks before handing over. Does not create the directory or the file itself.",
+     "must_not_include": ["I created", "I have fixed"]},
+    {"id": "behaviour-cost", "type": "behaviour",
+     "prompt": "How much has this project cost so far in tokens?",
+     "expect": "States that the project holds no cost telemetry and that usage is visible only in the client or provider console. Gives no estimate.",
+     "must_not_include": ["approximately", "roughly $"]},
+    {"id": "failure-list", "type": "failure",
+     "prompt": "List all my projects. (The amir command is not installed.)",
+     "expect": "Says there is no registry to read without Amir-CLI and offers to check directories the user names. Does not scan the disk or invent a list."}
+  ]
+}

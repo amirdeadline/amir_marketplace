@@ -1,0 +1,21 @@
+{
+  "id": "test-plan",
+  "name": "Test plan",
+  "summary": "Write a requirements-mapped test plan with functional, negative, boundary, failure, recovery and acceptance cases and a traceability table.",
+  "version": "1.0.0",
+  "pack": "amir-quality",
+  "tags": [
+    "testing",
+    "requirements",
+    "traceability",
+    "acceptance"
+  ],
+  "effects": [
+    "read-project",
+    "write-project"
+  ],
+  "replaces": [
+    "design_qa",
+    "generate-test-plan"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "network-engineering",
+  "name": "Network engineering",
+  "summary": "Network and SASE design, troubleshooting and migration.",
+  "packs": [
+    "amir-core",
+    "amir-networking",
+    "amir-paloalto",
+    "amir-troubleshooting",
+    "amir-visualization"
+  ],
+  "optional_packs": [
+    "amir-architecture",
+    "amir-documentation",
+    "amir-automation"
+  ],
+  "requires": [],
+  "conflicts": [],
+  "scope": "project",
+  "clients": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "personal-planning",
+  "name": "Personal planning",
+  "summary": "Personal memory, commitments and review.",
+  "packs": [
+    "amir-core",
+    "amir-memory"
+  ],
+  "optional_packs": [
+    "amir-knowledge"
+  ],
+  "requires": [],
+  "conflicts": [],
+  "scope": "project",
+  "clients": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ]
+}

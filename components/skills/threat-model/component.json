@@ -1,0 +1,9 @@
+{
+  "id": "threat-model",
+  "name": "Threat model",
+  "summary": "Model assets, trust boundaries, entry points and STRIDE threats for a system or change, then rank mitigations against real controls.",
+  "version": "1.0.0",
+  "pack": "amir-security",
+  "tags": ["security", "threat-model", "stride", "risk", "design"],
+  "effects": ["read-project"]
+}

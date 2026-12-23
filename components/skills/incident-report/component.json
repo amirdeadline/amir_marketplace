@@ -1,0 +1,10 @@
+{
+  "id": "incident-report",
+  "name": "Incident report",
+  "summary": "Write a blameless incident report with a sourced timeline, impact, root cause, contributing factors, open unknowns and corrective actions.",
+  "version": "1.0.0",
+  "pack": "amir-troubleshooting",
+  "tags": ["incident", "postmortem", "blameless", "timeline"],
+  "effects": ["read-project", "write-project", "git-read"],
+  "aliases": ["postmortem"]
+}

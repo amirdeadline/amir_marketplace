@@ -1,0 +1,10 @@
+{
+  "id": "technical-doc-writer",
+  "name": "Technical document writer",
+  "summary": "Write or update professional technical documentation in Markdown, with every factual claim traced to a source or labelled as an assumption.",
+  "version": "1.0.0",
+  "pack": "amir-documentation",
+  "tags": ["documentation", "markdown", "runbook", "design", "technical-writing"],
+  "effects": ["read-project", "write-project", "network-read", "git-read", "run-commands"],
+  "replaces": ["amir_official_doc", "documentation-generator", "create-project-doc", "document_max"]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "critical-analysis",
+  "name": "Critical analysis",
+  "summary": "Evaluate a claim, plan or idea on evidence and logic, and say plainly where it is right, wrong or unproven.",
+  "version": "1.0.0",
+  "pack": "amir-intelligence",
+  "tags": ["review", "reasoning", "assumptions", "challenge"],
+  "effects": ["read-project", "network-read"],
+  "replaces": ["amir_critical", "challenge-idea"]
+}

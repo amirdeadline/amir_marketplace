@@ -1,0 +1,21 @@
+{
+  "id": "amir-paloalto",
+  "name": "Palo Alto Networks",
+  "summary": "Public-documentation-grounded research, API validation and design assessment for Palo Alto Networks products.",
+  "tags": [
+    "paloalto",
+    "sase",
+    "network-security"
+  ],
+  "components": [
+    "paloalto-docs-research",
+    "pan-api-validator",
+    "paloalto-design-assessment"
+  ],
+  "native": [
+    {
+      "need": "Knowledge-base-grounded answers, internal workflows and lab material",
+      "use": "a private component provider; see docs/architecture/private-providers.md"
+    }
+  ]
+}

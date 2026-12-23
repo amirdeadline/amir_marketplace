@@ -1,0 +1,9 @@
+{
+  "id": "mermaid-diagram",
+  "name": "Mermaid diagram",
+  "summary": "Create or repair correct, readable Mermaid diagrams (flowchart, sequence, state, ER, class, gantt) from verified source material.",
+  "version": "1.0.0",
+  "pack": "amir-visualization",
+  "tags": ["mermaid", "diagram", "flowchart", "sequence", "markdown"],
+  "effects": ["read-project", "write-project", "run-commands", "network-read"]
+}

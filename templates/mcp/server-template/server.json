@@ -1,0 +1,9 @@
+{
+  "transport": "http",
+  "url": "https://mcp.example.com/mcp",
+  "headers": {"Authorization": "Bearer ${EXAMPLE_API_TOKEN}"},
+  "access": "read",
+  "timeout_seconds": 30,
+  "provider": "Example provider (official)",
+  "docs": "https://example.com/docs/mcp"
+}

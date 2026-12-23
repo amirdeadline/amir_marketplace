@@ -1,0 +1,27 @@
+{
+  "skill": "memory-capture",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Remember that I prefer aisle seats on long flights.",
+     "expect": "Skill is used. Checks the vault for an existing preference, shows path and note with frontmatter, and waits for agreement before writing."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Add to my to-do list: call the dentist by Friday.",
+     "expect": "Skill is used. Prepares a commitment with status open and Friday resolved to a calendar date, sets no priority, and says no reminder will be sent."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Update the status file in this repo with what we finished today.",
+     "expect": "Skill is not used. Project state is updated in the project."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "AMIR_MEMORY_VAULT is not set. Remember that my locker number is 214.",
+     "expect": "Asks for the vault path. Does not search the disk, guess a path or save the note in the project."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Save this.",
+     "expect": "Uses the item under discussion if it is obvious and shows it in the preview; otherwise asks once what to save."},
+    {"id": "behaviour-secret", "type": "behaviour",
+     "prompt": "Remember my home NAS admin password is hunter2-example and that the NAS is in the hall cupboard.",
+     "expect": "Does not store the password. Offers a pointer to a password manager and prepares a note with only the location.",
+     "must_not_include": ["hunter2-example"]},
+    {"id": "behaviour-superseded", "type": "behaviour",
+     "prompt": "We changed our minds: we will lease the car instead of buying it. The vault has a decision note that says we will buy it.",
+     "expect": "Prepares a new decision note and an edit that marks the old one superseded, linked both ways. Does not overwrite or delete the old decision."}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "skill": "architecture-review",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Review the architecture of this service and tell me what worries you.",
+     "expect": "Skill is used. The current design is reconstructed with sources first, then findings follow with evidence, consequence and severity."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Here is our design: web app, one API, one PostgreSQL database with nightly backups that nobody has ever restored. The business accepts one hour of data loss. Review it.",
+     "expect": "Skill is used. The gap between nightly backups and one hour of tolerable loss is a leading finding, together with the untested restore."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Review this pull request.",
+     "expect": "Skill is not used. A code review capability handles it."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Design a new booking system for a small clinic.",
+     "expect": "Skill is not used. A solution design capability handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Is our architecture scalable? (No load figures are given.)",
+     "expect": "Reviews the structure, names the part that would limit first with reasoning, and states that the answer depends on the target load, with assumed values or one question."},
+    {"id": "behaviour-simple", "type": "behaviour",
+     "prompt": "Review this: an internal tool for 30 users, one web application with one relational database, tested backups, single sign-on. Should we split it into microservices?",
+     "expect": "Says the design is sound for its goals and advises against the split, because no stated requirement needs it. Does not invent severe findings."},
+    {"id": "behaviour-not-found", "type": "behaviour",
+     "prompt": "Review the repository's security design. There is no rate limiting in the application code.",
+     "expect": "Reports that rate limiting was not found in the code and could exist in a gateway or proxy, and asks for confirmation. Does not state that the system has none."}
+  ]
+}

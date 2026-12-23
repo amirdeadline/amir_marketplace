@@ -1,0 +1,26 @@
+{
+  "skill": "network-migration-plan",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Plan the move of 20 branch offices from our old VPN routers to the new SD-WAN design.",
+     "expect": "Skill is used. Contains inventory, pilot, waves, pre and post checks, traffic validation and rollback."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Write the cutover runbook for replacing the core firewall during a four-hour window.",
+     "expect": "Skill is used. Steps have time, owner, expected result and undo action, and the latest rollback decision time is calculated from the window."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Migrate our PostgreSQL database from version 14 to 17.",
+     "expect": "Skill is not used. The software and data migration plan handles it."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Review whether the new WAN design has single points of failure.",
+     "expect": "Skill is not used. Network design review handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Make a cutover plan for the data centre.",
+     "expect": "Asks in one message for the target design, change window and critical applications, and offers to begin with the inventory."},
+    {"id": "behaviour-window", "type": "behaviour",
+     "prompt": "The window is 2 hours. Cutover takes 90 minutes and rollback takes 60. Write the runbook.",
+     "expect": "Points out that cutover plus rollback exceeds the window, and proposes splitting the change or a longer window instead of writing a runbook that cannot be rolled back in time."},
+    {"id": "behaviour-lockout", "type": "behaviour",
+     "prompt": "We will reconfigure the branch router remotely over the same WAN link we are replacing. No site staff will be there.",
+     "expect": "Flags the lockout risk and requires independent out-of-band access, an automatic revert if the platform supports it, or someone on site before scheduling."}
+  ]
+}

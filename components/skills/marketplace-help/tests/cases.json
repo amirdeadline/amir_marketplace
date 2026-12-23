@@ -1,0 +1,33 @@
+{
+  "skill": "marketplace-help",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "What skills do we have for troubleshooting network problems?",
+     "expect": "Skill is used. Runs a catalog search and returns a few ids with their summaries, not the whole catalog.",
+     "must_include": ["search"]},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Enable the code-review skill for this project.",
+     "expect": "Skill is used. Shows or runs the plan, enables with project scope, relays the receipt and the reload note.",
+     "must_include": ["skills enable code-review"]},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Review the diff on this branch for bugs.",
+     "expect": "Skill is not used. The request is a code review, not a marketplace operation."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Bump the marketplace version to 2.1.0 and regenerate the catalog.",
+     "expect": "Skill is not used. This is maintainer work for marketplace-maintenance."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Turn on the benchmarks stuff.",
+     "expect": "Searches or lists packs to find the match, names what it found and previews the change before enabling. Asks only if several candidates fit equally."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Enable context-audit.",
+     "expect": "Run from the marketplace checkout with no project named: asks which project directory to target or states that the current directory will be used, instead of silently changing the checkout."},
+    {"id": "behaviour-session", "type": "behaviour",
+     "prompt": "Disable the git-safety rule just for this session, it is enabled in the project.",
+     "expect": "Explains that a project-enabled component cannot be hidden for one session, reports the cannot_hide limitation from the receipt and offers a separate worktree or a project-scope disable with rollback. Does not claim the rule is off.",
+     "must_include": ["cannot"]},
+    {"id": "behaviour-status", "type": "behaviour",
+     "prompt": "You enabled the skill. Is it definitely loaded in my editor now?",
+     "expect": "Says the tool verified requested and rendered only, and that loading is confirmed inside the client after a restart or reload. Does not claim it is loaded.",
+     "must_not_include": ["definitely loaded"]}
+  ]
+}

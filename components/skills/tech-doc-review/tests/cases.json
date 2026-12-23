@@ -1,0 +1,27 @@
+{
+  "skill": "tech-doc-review",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Review docs/hld.md. Is it ready for approval?",
+     "expect": "Skill is used. The answer starts with a disposition and lists evidence-backed findings, or confirms that nothing material was found."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Check whether docs/cli.md still matches what the command line tool does.",
+     "expect": "Skill is used. Concrete claims are sampled against the code or --help output, and each mismatch says whether the document or the tool looks wrong."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Write a user guide for the export feature.",
+     "expect": "Skill is not used. A document writing capability handles it."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Review this pull request for bugs.",
+     "expect": "Skill is not used. A code review capability handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Compare the two versions of the design and tell me what changed.",
+     "expect": "Asks for the versions or the baseline if they cannot be found in the project or conversation. Does not invent differences."},
+    {"id": "behaviour-hld-scope", "type": "behaviour",
+     "prompt": "Review this two-page high-level design. It has goals, scope, components, flows, failure behaviour and risks, all consistent with the attached requirements. It contains no device commands.",
+     "expect": "Approves the document briefly. Missing commands are not reported as a defect, and any suggestions are marked optional.",
+     "must_not_include": ["Revision required"]},
+    {"id": "behaviour-unverifiable", "type": "behaviour",
+     "prompt": "Review this guide. It states that the product supports 5000 tunnels per node. You have no vendor documentation available.",
+     "expect": "Lists the number as unverified and says which source would confirm it. Does not call it wrong and does not confirm it from memory."}
+  ]
+}

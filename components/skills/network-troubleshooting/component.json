@@ -1,0 +1,10 @@
+{
+  "id": "network-troubleshooting",
+  "name": "Network troubleshooting",
+  "summary": "Troubleshoot a network fault from a defined flow, layer by layer, with read-only evidence first and one change at a time.",
+  "version": "1.0.0",
+  "pack": "amir-networking",
+  "tags": ["network", "troubleshooting", "packet-capture", "connectivity"],
+  "effects": ["read-project", "write-project", "network-read", "run-commands", "external-write"],
+  "replaces": ["wireshark_packet_analysis", "nmap_methodology"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "skill-template",
+  "name": "Skill template",
+  "summary": "Replace with one sentence that says what the skill does and for whom.",
+  "version": "1.0.0",
+  "pack": "amir-core",
+  "tags": [],
+  "effects": ["read-project"]
+}

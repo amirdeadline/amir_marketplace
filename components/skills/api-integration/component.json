@@ -1,0 +1,9 @@
+{
+  "id": "api-integration",
+  "name": "API integration",
+  "summary": "Build REST API clients from the official reference, with safe authentication, pagination, timeouts, retries, validation and mock tests.",
+  "version": "1.0.0",
+  "pack": "amir-automation",
+  "tags": ["api", "rest", "http", "integration", "retries"],
+  "effects": ["read-project", "write-project", "run-commands", "network-read", "external-write"]
+}

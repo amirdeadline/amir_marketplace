@@ -1,0 +1,12 @@
+{
+  "id": "amir-business",
+  "name": "Business",
+  "summary": "Validate business ideas and build plans that separate facts from assumptions.",
+  "tags": [
+    "business"
+  ],
+  "components": [
+    "business-validation",
+    "business-plan"
+  ]
+}

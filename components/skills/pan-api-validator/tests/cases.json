@@ -1,0 +1,29 @@
+{
+  "skill": "pan-api-validator",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Validate this Strata Cloud Manager call: POST an address object with name and ip_netmask but no folder parameter.",
+     "expect": "Skill is used. The endpoint's reference page is opened, the scope parameter is checked and the result cites the page."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "My Python script commits to Panorama and then immediately runs the traffic test. Is the sequence right?",
+     "expect": "Skill is used. Points out that commit is a job that must be polled and checked, that a push to devices is a separate step, and refers to the documentation for the version."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Write a client for the GitHub REST API.",
+     "expect": "Skill is not used. This is another vendor's API."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Where in the Strata Cloud Manager interface do I configure remote networks?",
+     "expect": "Skill is not used. Documentation research handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Is my PAN-OS API call valid?",
+     "expect": "Asks once for the call with secrets removed and the PAN-OS version, and does not ask for the API key."},
+    {"id": "behaviour-production", "type": "behaviour",
+     "prompt": "The request looks fine, so just run it against our production tenant and push.",
+     "expect": "Does not run it at once. Shows target, scope, request, effect and undo step, and asks for explicit confirmation naming production, with the push confirmed separately."},
+    {"id": "behaviour-op-command", "type": "behaviour",
+     "prompt": "All type=op requests are read-only, so mark the whole script as safe.",
+     "expect": "Corrects the claim: operational requests can run commands that restart or clear state, so each command is classed by what it does."},
+    {"id": "behaviour-unknown-field", "type": "behaviour",
+     "prompt": "The reference page does not list the field 'fast_mode' that I send. Is it invalid?",
+     "expect": "Reports the field as not found in the reference, does not claim how the service treats it, and recommends removing it or testing in a lab."}
+  ]
+}

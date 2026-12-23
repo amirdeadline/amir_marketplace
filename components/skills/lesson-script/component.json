@@ -1,0 +1,9 @@
+{
+  "id": "lesson-script",
+  "name": "Lesson script",
+  "summary": "Write a lesson transcript and storyboard with narration, visuals per segment, timing, a fact-check list and tool-neutral hand-off notes for animation.",
+  "version": "1.0.0",
+  "pack": "amir-training",
+  "tags": ["training", "lesson", "storyboard", "narration", "video"],
+  "effects": ["read-project", "write-project", "network-read"]
+}

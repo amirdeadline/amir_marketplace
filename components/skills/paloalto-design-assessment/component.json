@@ -1,0 +1,9 @@
+{
+  "id": "paloalto-design-assessment",
+  "name": "Palo Alto Networks design assessment",
+  "summary": "Assess the design and maturity of a Palo Alto Networks deployment from supplied evidence against published best-practice guidance.",
+  "version": "1.0.0",
+  "pack": "amir-paloalto",
+  "tags": ["palo-alto-networks", "assessment", "best-practice", "maturity"],
+  "effects": ["read-project", "write-project", "network-read", "read-knowledge"]
+}

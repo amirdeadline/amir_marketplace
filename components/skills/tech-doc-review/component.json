@@ -1,0 +1,10 @@
+{
+  "id": "tech-doc-review",
+  "name": "Technical document review",
+  "summary": "Review a technical document for accuracy, completeness, consistency and operability on evidence, with no forced findings, and optionally compare two versions.",
+  "version": "1.0.0",
+  "pack": "amir-documentation",
+  "tags": ["documentation", "review", "accuracy", "drift"],
+  "effects": ["read-project", "network-read", "run-commands"],
+  "replaces": ["amir_doc_review", "docs_sync"]
+}

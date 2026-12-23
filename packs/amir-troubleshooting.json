@@ -1,0 +1,14 @@
+{
+  "id": "amir-troubleshooting",
+  "name": "Troubleshooting",
+  "summary": "Structured troubleshooting, log analysis and incident reporting.",
+  "tags": [
+    "debugging",
+    "incident"
+  ],
+  "components": [
+    "troubleshoot",
+    "log-analysis",
+    "incident-report"
+  ]
+}

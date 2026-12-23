@@ -1,0 +1,10 @@
+{
+  "id": "create-project",
+  "name": "Create project",
+  "summary": "Create a new, empty, independent project with the standard scaffold, local Git and client folders from a short idea, then enable the chosen marketplace profile.",
+  "version": "1.0.0",
+  "pack": "amir-project",
+  "tags": ["project", "scaffold", "setup", "git"],
+  "effects": ["read-project", "write-project", "write-user-config", "git-write", "run-commands"],
+  "replaces": ["create_project"]
+}

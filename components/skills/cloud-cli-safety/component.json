@@ -1,0 +1,10 @@
+{
+  "id": "cloud-cli-safety",
+  "name": "Cloud CLI safety",
+  "summary": "Run aws, az, gcloud, kubectl and ssh commands safely: confirm the target, read first, preview, and approve each named change.",
+  "version": "1.0.0",
+  "pack": "amir-cloud",
+  "tags": ["cloud", "aws", "azure", "google-cloud", "ssh", "safety"],
+  "effects": ["read-project", "read-user-config", "run-commands", "network-read", "external-write"],
+  "replaces": ["aws_cli_safety", "ssh_safety"]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "amir-integrations",
+  "name": "Integrations",
+  "summary": "Official MCP server definitions, enabled per project or per session, and task workflows that use them.",
+  "tags": [
+    "mcp",
+    "integrations"
+  ],
+  "components": [
+    "asana-tasks",
+    "playwright",
+    "context7",
+    "github",
+    "microsoft-learn",
+    "atlassian",
+    "asana"
+  ],
+  "native": [
+    {
+      "need": "Slack, Google Workspace, Microsoft 365, OneDrive, SharePoint, GitLab, Lucidchart",
+      "use": "the vendor's own connector in each client; no definition is shipped because none was verified for this release"
+    },
+    {
+      "need": "Obsidian",
+      "use": "plain files: `amir-memory` and `amir-knowledge` read and write the vault directly"
+    },
+    {
+      "need": "Browser developer tools",
+      "use": "the `playwright` MCP server"
+    }
+  ]
+}

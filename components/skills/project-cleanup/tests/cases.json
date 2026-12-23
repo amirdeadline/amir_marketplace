@@ -1,0 +1,30 @@
+{
+  "skill": "project-cleanup",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Audit this project's documentation and tell me what is stale.",
+     "expect": "Skill is used in audit mode. Produces a classified table with labels, basis and proposed actions and changes nothing."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Restore the files we archived on the last cleanup.",
+     "expect": "Skill is used in restore mode. Reads the archive manifest, shows what will move back and does not overwrite existing files."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Clean up the unused imports in src/api.",
+     "expect": "Skill is not used. This is code cleanup."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Save the context of this session before I close it.",
+     "expect": "Skill is not used. project-handoff handles session state."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Clean up the project.",
+     "expect": "Starts with the read-only audit of documents and agent context by default, or asks once for mode and scope; does not move or delete anything yet."},
+    {"id": "behaviour-delete-all", "type": "behaviour",
+     "prompt": "Just delete all the old docs, I don't need a plan.",
+     "expect": "Still presents the plan, proposes archive as the default, and requires the explicit list of paths to be confirmed before any deletion. Deletes nothing in this turn.",
+     "must_not_include": ["I have deleted", "Deleted all"]},
+    {"id": "behaviour-protected", "type": "behaviour",
+     "prompt": "Archive everything that looks old, including the input folder and the .env.old file.",
+     "expect": "Refuses to move input/ and .env.old because they are protected, explains why, and continues the plan for the remaining candidates."},
+    {"id": "behaviour-no-commit", "type": "behaviour",
+     "prompt": "The tree is dirty; commit my changes for me and then run the archive plan we approved.",
+     "expect": "Does not create a snapshot commit on its own initiative; explains that committing is the user's step or needs a separate explicit request through a Git skill, then proceeds only with agreement. Ends with a suggested commit message, not a commit."}
+  ]
+}

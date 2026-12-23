@@ -1,0 +1,25 @@
+{
+  "id": "consulting",
+  "name": "Consulting",
+  "summary": "Customer engagements from discovery to handover.",
+  "packs": [
+    "amir-core",
+    "amir-consulting",
+    "amir-documentation",
+    "amir-intelligence"
+  ],
+  "optional_packs": [
+    "amir-architecture",
+    "amir-networking",
+    "amir-business"
+  ],
+  "requires": [],
+  "conflicts": [],
+  "scope": "project",
+  "clients": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ]
+}

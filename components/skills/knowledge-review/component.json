@@ -1,0 +1,9 @@
+{
+  "id": "knowledge-review",
+  "name": "Knowledge review",
+  "summary": "Check knowledge notes for age, contradictions and outdated claims against current official documentation, and supersede old notes safely.",
+  "version": "1.0.0",
+  "pack": "amir-knowledge",
+  "tags": ["knowledge-base", "obsidian", "freshness", "maintenance"],
+  "effects": ["read-knowledge", "write-knowledge", "network-read", "run-commands"]
+}

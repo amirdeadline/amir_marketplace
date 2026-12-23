@@ -1,0 +1,10 @@
+{
+  "id": "benchmark-method",
+  "name": "Benchmark method",
+  "summary": "Compare models, skills, agents or workflows reproducibly with fixture cases, recorded answers, a scoring rubric and honest reporting.",
+  "version": "1.0.0",
+  "pack": "amir-benchmarks",
+  "tags": ["benchmark", "evaluation", "fixtures", "comparison"],
+  "effects": ["read-project", "write-project", "run-commands", "network-read"],
+  "replaces": ["swebench_method", "terminalbench_method"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "diagram-review",
+  "name": "Diagram review",
+  "summary": "Check a technical, architecture or network diagram against its source material for correctness, missing elements, misleading direction or grouping, and readability.",
+  "version": "1.0.0",
+  "pack": "amir-visualization",
+  "tags": ["diagram", "review", "architecture", "network"],
+  "effects": ["read-project", "write-project"]
+}

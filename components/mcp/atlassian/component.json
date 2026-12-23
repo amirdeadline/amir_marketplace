@@ -1,0 +1,26 @@
+{
+  "id": "atlassian",
+  "name": "Atlassian (Jira and Confluence)",
+  "summary": "Atlassian's official remote MCP server for Jira, Confluence and related products, authorised per user with OAuth.",
+  "version": "1.0.0",
+  "pack": "amir-integrations",
+  "tags": [
+    "jira",
+    "confluence",
+    "atlassian"
+  ],
+  "supports": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ],
+  "effects": [
+    "network-read",
+    "external-write"
+  ],
+  "scopes": [
+    "project",
+    "session"
+  ]
+}

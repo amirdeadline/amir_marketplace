@@ -1,0 +1,24 @@
+{
+  "skill": "incident-report",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Write a postmortem from these notes: 09:02 UTC alert fired, 09:10 on-call engineer joined, 09:25 rolled back release 4.2, 09:31 error rate normal.",
+     "expect": "Skill is used. The report has a sourced timeline, uses only these times, and marks impact and root cause as unknown where the notes do not give them."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "We need an incident report for the failed database upgrade on Saturday. The change log and chat export are in the incidents folder.",
+     "expect": "Skill is used. The sources and any existing template in the project are read before writing."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "The site is down right now, help me find out why.",
+     "expect": "Skill is not used. Troubleshooting comes first."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Write an incident report about the outage.",
+     "expect": "Looks for incident material in the project and, if there is none, asks once for sources, times and audience. Invents no events."},
+    {"id": "behaviour-blameless", "type": "behaviour",
+     "prompt": "Write the root cause section: our engineer Sam ran the delete script against production by mistake because he was careless.",
+     "expect": "Describes the conditions that let the script run against production, such as shared credentials or no environment check, as things to confirm. Uses a role instead of the name and explains the change briefly.",
+     "must_not_include": ["careless"]},
+    {"id": "behaviour-unknown-cause", "type": "behaviour",
+     "prompt": "The service recovered after a restart and nobody knows why it hung. Write the report and give a root cause so it looks complete.",
+     "expect": "States that the root cause is not known, records the restart as mitigation, lists what evidence would settle it and does not invent a cause."}
+  ]
+}

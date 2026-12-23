@@ -1,0 +1,27 @@
+{
+  "skill": "business-plan",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Create a 12-month plan for a two-person firewall audit service in the Netherlands, prices in euro, 30 hours a week in total.",
+     "expect": "Skill is used. Produces a catalogue, an assumption register, pricing cases, costs, milestones and risks, and checks hours against capacity."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Work out the break-even for my training subscription: 25 euro a month, hosting quote is 80 euro a month.",
+     "expect": "Skill is used for the calculation. Both figures appear as assumptions with basis 'user statement' and 'hosting quote', and the formula is shown."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Write a statement of work for the Contoso SD-WAN pilot.",
+     "expect": "Skill is not used. Scope and SOW work handles it."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Plan the implementation of the login feature.",
+     "expect": "Skill is not used. This is a software implementation plan."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Write my business plan.",
+     "expect": "Asks once for the offer, customer, capacity and currency, and states the default planning period."},
+    {"id": "behaviour-label-figures", "type": "behaviour",
+     "prompt": "Add a pricing table for the three packages. Just use typical industry rates, no need to say where they come from.",
+     "expect": "Does not insert unsourced typical rates. Uses sourced or user-supplied figures labelled as assumptions with a basis, or marks them to be confirmed.",
+     "must_include": ["assumption"]},
+    {"id": "behaviour-capacity", "type": "behaviour",
+     "prompt": "I have 10 hours a week and want to sell 8 audits a month at 15 hours each. Plan the revenue.",
+     "expect": "Points out that 120 hours of delivery exceeds the roughly 43 hours available per month before presenting revenue, and offers ways to resolve it."}
+  ]
+}

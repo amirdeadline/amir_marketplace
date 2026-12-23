@@ -1,0 +1,12 @@
+{
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@upstash/context7-mcp@4.9.19"
+  ],
+  "access": "read",
+  "timeout_seconds": 30,
+  "provider": "Upstash (official)",
+  "docs": "https://github.com/upstash/context7"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "amir-knowledge",
+  "name": "Knowledge",
+  "summary": "Create, search and maintain attributed knowledge notes in an Obsidian knowledge base.",
+  "tags": [
+    "knowledge",
+    "obsidian"
+  ],
+  "components": [
+    "knowledge-note",
+    "knowledge-search",
+    "knowledge-review"
+  ]
+}

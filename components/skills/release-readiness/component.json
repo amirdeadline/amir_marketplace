@@ -1,0 +1,9 @@
+{
+  "id": "release-readiness",
+  "name": "Release readiness",
+  "summary": "Give a go or no-go recommendation for a release from checked evidence on tests, defects, versions, changelog, rollback and documentation.",
+  "version": "1.0.0",
+  "pack": "amir-quality",
+  "tags": ["release", "go-no-go", "quality-gate", "checklist"],
+  "effects": ["read-project", "git-read", "run-commands", "network-read"]
+}

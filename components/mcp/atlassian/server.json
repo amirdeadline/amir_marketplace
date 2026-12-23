@@ -1,0 +1,8 @@
+{
+  "transport": "http",
+  "url": "https://mcp.atlassian.com/v2/mcp",
+  "access": "read-write",
+  "timeout_seconds": 60,
+  "provider": "Atlassian (official)",
+  "docs": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/"
+}

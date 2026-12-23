@@ -1,0 +1,10 @@
+{
+  "id": "requirements-discovery",
+  "name": "Requirements discovery",
+  "summary": "Run a short batched requirements interview and write a requirements document in which every requirement has an id and a testable acceptance criterion.",
+  "version": "1.0.0",
+  "pack": "amir-project",
+  "tags": ["requirements", "prd", "acceptance-criteria", "discovery"],
+  "effects": ["read-project", "write-project", "network-read"],
+  "replaces": ["amir-prd-build", "amir-prd-init", "build-prd"]
+}

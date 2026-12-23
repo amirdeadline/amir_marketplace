@@ -1,0 +1,9 @@
+{
+  "id": "migration-plan",
+  "name": "Migration plan",
+  "summary": "Plan a migration or cutover with an inventory, a pilot, phases, validation gates, a rollback for each phase, freezes and communication points.",
+  "version": "1.0.0",
+  "pack": "amir-architecture",
+  "tags": ["migration", "cutover", "rollback", "planning"],
+  "effects": ["read-project", "write-project", "network-read"]
+}

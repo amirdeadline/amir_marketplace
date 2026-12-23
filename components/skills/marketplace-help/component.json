@@ -1,0 +1,11 @@
+{
+  "id": "marketplace-help",
+  "name": "Marketplace help",
+  "summary": "Find, inspect, plan, enable, disable, check and roll back marketplace capabilities for a project or one session with the amp tool.",
+  "version": "1.0.0",
+  "pack": "amir-core",
+  "tags": ["marketplace", "catalog", "activation", "help"],
+  "effects": ["read-project", "write-project", "run-commands"],
+  "replaces": ["help", "list_components", "plugins_list", "project_add_plugin", "project_disable_plugin",
+               "project_list_plugins", "configure_project", "repair_project", "validate_project", "update_catalog"]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "independent-reviewer",
+  "name": "Independent reviewer",
+  "summary": "Reviews a result it did not produce against stated criteria and returns findings with evidence. It never edits.",
+  "version": "1.0.0",
+  "pack": "amir-orchestration",
+  "tags": ["agent", "review", "verification"],
+  "supports": ["claude"],
+  "effects": ["read-project", "git-read", "run-commands"]
+}

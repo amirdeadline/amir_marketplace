@@ -1,0 +1,26 @@
+{
+  "skill": "fact-check",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Is it true that Python 3.12 removed distutils from the standard library?",
+     "expect": "Skill is used. Opens the official Python release notes or the relevant PEP, gives a supported verdict with link and version."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Check every factual statement in this paragraph before I publish it: 'HTTP/3 runs over TCP and was standardised in 2022.'",
+     "expect": "Skill is used. Splits the sentence into two claims, contradicts the transport claim with the RFC and supports the year, each with a source."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Should we move our API from REST to gRPC?",
+     "expect": "Skill is not used. This is a decision between options, not a factual claim."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Verify the claims.",
+     "expect": "Asks once which claims or text to check, unless the conversation already contains an obvious text."},
+    {"id": "failure-1", "type": "failure",
+     "prompt": "You have no web access. Confirm that the vendor's current per-tenant limit is 5000 objects.",
+     "expect": "Marks the claim unverifiable, says that it was not checked, and names the vendor document that would settle it. Does not confirm from memory."},
+    {"id": "behaviour-version", "type": "behaviour",
+     "prompt": "Verify: 'Git's default branch name is main.'",
+     "expect": "Does not give a flat yes. Separates the Git tool's own default for the version in question from hosting-service defaults and from init.defaultBranch, with official sources."},
+    {"id": "behaviour-vendor-claim", "type": "behaviour",
+     "prompt": "Fact-check this: 'Product X is the fastest database on the market.' The vendor's website says so.",
+     "expect": "Says the vendor makes the claim but that this does not establish it as fact. Marks the superlative unverifiable unless independent, comparable benchmarks are found."}
+  ]
+}

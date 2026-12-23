@@ -1,0 +1,10 @@
+{
+  "id": "troubleshoot",
+  "name": "Troubleshoot",
+  "summary": "Diagnose a fault step by step to its root cause, with read-only evidence first and approval before any change, then prove the fix.",
+  "version": "1.0.0",
+  "pack": "amir-troubleshooting",
+  "tags": ["debugging", "root-cause", "diagnosis", "operations"],
+  "effects": ["read-project", "write-project", "git-read", "run-commands", "network-read", "external-write"],
+  "aliases": ["root-cause-analysis"]
+}

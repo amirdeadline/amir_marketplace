@@ -1,0 +1,10 @@
+{
+  "id": "project-cleanup",
+  "name": "Project cleanup",
+  "summary": "Audit a long-running project's stale documents and agent context, then archive, restore or delete only from a plan the user approved item by item.",
+  "version": "1.0.0",
+  "pack": "amir-project",
+  "tags": ["project", "cleanup", "archive", "documentation"],
+  "effects": ["read-project", "write-project", "git-read", "run-commands"],
+  "replaces": ["amir-project-cleanup", "project_cleanup"]
+}

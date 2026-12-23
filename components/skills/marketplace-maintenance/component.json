@@ -1,0 +1,9 @@
+{
+  "id": "marketplace-maintenance",
+  "name": "Marketplace maintenance",
+  "summary": "Maintainer checks for the marketplace: validation, generated-file drift, versions, broken references, duplicates, deprecations, and upgrade and rollback plans.",
+  "version": "1.0.0",
+  "pack": "amir-maintenance",
+  "tags": ["marketplace", "maintenance", "validation", "release"],
+  "effects": ["read-project", "write-project", "git-read", "run-commands"]
+}

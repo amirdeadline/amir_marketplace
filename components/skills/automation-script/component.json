@@ -1,0 +1,9 @@
+{
+  "id": "automation-script",
+  "name": "Automation script",
+  "summary": "Write Python, PowerShell or Bash automation that is safe to rerun, has a dry run, logs its changes and can be undone.",
+  "version": "1.0.0",
+  "pack": "amir-automation",
+  "tags": ["automation", "scripting", "python", "powershell", "bash"],
+  "effects": ["read-project", "write-project", "run-commands", "external-write"]
+}

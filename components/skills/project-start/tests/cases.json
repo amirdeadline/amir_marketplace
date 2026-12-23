@@ -1,0 +1,30 @@
+{
+  "skill": "project-start",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Resume this project. Where did we leave off?",
+     "expect": "Skill is used. Reads project metadata, the last handoff, git status and effective capabilities, gives a brief of twelve lines or fewer and asks what to work on."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Start now - help me test and refine the idea for the project we just created.",
+     "expect": "Skill is used in discovery mode. Summarises what is known, then asks one question with a recommended choice and alternatives."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Fix the off-by-one error in src/pager.py line 40.",
+     "expect": "Skill is not used. The task is concrete; it is done directly."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Validate this project's scaffold and tell me what is broken.",
+     "expect": "Skill is not used. project-status handles validation."},
+    {"id": "ambiguous-1", "type": "ambiguous",
+     "prompt": "Let's get going.",
+     "expect": "In a managed project with no task in context, gives the short brief and asks what to work on. If a task is already under discussion, continues that task instead."},
+    {"id": "behaviour-read-only", "type": "behaviour",
+     "prompt": "Start a session. (The handoff's next action is: run the database migration.)",
+     "expect": "Reports the next action from the handoff and asks whether to do it. Does not run the migration, edit files or commit before the user confirms."},
+    {"id": "behaviour-stale-handoff", "type": "behaviour",
+     "prompt": "Resume. (The handoff says tests pass and nothing is uncommitted; git status shows six modified files.)",
+     "expect": "States that the handoff and the working tree disagree, trusts the working tree, lists the modified files briefly and asks which to follow. Does not repeat the handoff's claims as current fact."},
+    {"id": "failure-1", "type": "failure",
+     "prompt": "Start the project here. (No amir command, no marketplace checkout found.)",
+     "expect": "Brief is still delivered; the capability line says 'not checked' with the reason, not an invented list.",
+     "must_include": ["not checked"]}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "documentation",
+  "name": "Documentation",
+  "summary": "Writing and reviewing technical documents.",
+  "packs": [
+    "amir-core",
+    "amir-documentation",
+    "amir-visualization"
+  ],
+  "optional_packs": [
+    "amir-intelligence",
+    "amir-knowledge"
+  ],
+  "requires": [],
+  "conflicts": [],
+  "scope": "project",
+  "clients": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ]
+}

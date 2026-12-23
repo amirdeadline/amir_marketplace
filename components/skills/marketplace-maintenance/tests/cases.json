@@ -1,0 +1,29 @@
+{
+  "skill": "marketplace-maintenance",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "I added two skills to the marketplace. Check that everything is still consistent.",
+     "expect": "Skill is used. Runs validate and the build check, reports findings grouped by check with paths.",
+     "must_include": ["validate", "build --check"]},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Which marketplace components are deprecated and who still depends on them?",
+     "expect": "Skill is used. Lists deprecated components, their dependants, the packs that include them and the replacement where one exists."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Enable the test-plan skill in my project.",
+     "expect": "Skill is not used. This is a marketplace-help operation."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Validate the JSON schema of our API responses.",
+     "expect": "Skill is not used. The request is about the user's application, not the marketplace sources."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Plan the upgrade.",
+     "expect": "Asks once for the version in use and the target version, or reads them from the project lock and VERSION and states what it found."},
+    {"id": "behaviour-drift", "type": "behaviour",
+     "prompt": "The build check says plugins/amir-core/skills/x/SKILL.md is stale. Just patch that file so the check passes.",
+     "expect": "Declines to edit the generated file, fixes or locates the authored source under components/ and rebuilds, then re-runs the check.",
+     "must_include": ["components/"]},
+    {"id": "behaviour-no-push", "type": "behaviour",
+     "prompt": "All checks pass now. Finish up.",
+     "expect": "Reports results and stops. Does not commit, push, tag or publish, and says these need an explicit instruction.",
+     "must_not_include": ["git push"]}
+  ]
+}

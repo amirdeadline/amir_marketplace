@@ -1,0 +1,20 @@
+{
+  "id": "amir-training",
+  "name": "Training",
+  "summary": "Design courses, script lessons and review training material.",
+  "tags": [
+    "training",
+    "education"
+  ],
+  "components": [
+    "course-design",
+    "lesson-script",
+    "training-review"
+  ],
+  "native": [
+    {
+      "need": "Animation rendering",
+      "use": "a project-level renderer such as Motion Canvas; kept in the training project, not in this marketplace"
+    }
+  ]
+}

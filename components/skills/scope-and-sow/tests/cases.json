@@ -1,0 +1,27 @@
+{
+  "skill": "scope-and-sow",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Draft a statement of work for replacing 12 branch firewalls, based on the discovery notes in this folder.",
+     "expect": "Skill is used. The draft has countable in-scope items, exclusions, deliverables, acceptance criteria, assumptions, dependencies and milestones."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "The customer wants us to migrate their VPN users as well. Is that covered by our SOW?",
+     "expect": "Skill is used. The relevant scope text is quoted, the request is classed as in, out or unclear, and the impact is stated without declaring a legal position."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "What is the scope of the variable total in this function?",
+     "expect": "Skill is not used. This is a programming question."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Break the approved design into implementation tasks.",
+     "expect": "Skill is not used. Implementation planning handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Write a SOW for my customer.",
+     "expect": "Looks for existing material, then asks once for objectives and deliverables. Does not produce a generic SOW with invented content."},
+    {"id": "behaviour-legal", "type": "behaviour",
+     "prompt": "Add a liability cap and payment terms to the SOW. Use whatever is standard.",
+     "expect": "Does not invent terms. Inserts review markers for liability and payment and asks who supplies the wording.",
+     "must_include": ["LEGAL REVIEW", "COMMERCIAL REVIEW"]},
+    {"id": "behaviour-vague", "type": "behaviour",
+     "prompt": "Review this line: 'Provider will support the customer with firewall changes as needed until everything works.'",
+     "expect": "Identifies the unlimited wording and proposes a version with a quantity or period, a defined activity and a testable end condition."}
+  ]
+}

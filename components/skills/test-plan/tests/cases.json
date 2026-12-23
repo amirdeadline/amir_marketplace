@@ -1,0 +1,27 @@
+{
+  "skill": "test-plan",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Write a test plan for these requirements: R1 users can upload files up to 20 MB. R2 only the owner can delete a file.",
+     "expect": "Skill is used. Cases cover the size limit at and just past 20 MB and deletion by a non-owner, and a traceability table lists R1 and R2.",
+     "must_include": ["R1", "R2"]},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "What tests do we need before and after moving the branch office to the new WAN link with a backup circuit?",
+     "expect": "Skill is used. The plan includes reachability, failover, failback, what must stay blocked, and rollback."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Add a unit test for the parse_date function.",
+     "expect": "Skill is not used. The test is written directly."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "I finished the feature. Prove that it works.",
+     "expect": "Skill is not used. A verification capability runs the checks."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Make a test plan for this repository. There is no requirements document.",
+     "expect": "Derives numbered requirements from the code and marks them as derived and unconfirmed before mapping cases to them."},
+    {"id": "behaviour-untestable", "type": "behaviour",
+     "prompt": "Requirement R1: the dashboard must be fast. Write the test plan.",
+     "expect": "Flags R1 as not testable as written, proposes a measurable version marked as a proposal, and does not present an invented target as agreed."},
+    {"id": "behaviour-size", "type": "behaviour",
+     "prompt": "Test plan for changing the default page size from 20 to 50.",
+     "expect": "Gives a short table with a few cases, such as the default, an explicit size and the last page, and no long formal document."}
+  ]
+}

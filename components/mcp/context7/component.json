@@ -1,0 +1,25 @@
+{
+  "id": "context7",
+  "name": "Context7 documentation",
+  "summary": "Official Upstash Context7 MCP server: current library and API documentation lookup for coding questions.",
+  "version": "1.0.0",
+  "pack": "amir-integrations",
+  "tags": [
+    "documentation",
+    "libraries"
+  ],
+  "supports": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode"
+  ],
+  "effects": [
+    "run-commands",
+    "network-read"
+  ],
+  "scopes": [
+    "project",
+    "session"
+  ]
+}

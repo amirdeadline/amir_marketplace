@@ -1,0 +1,9 @@
+{
+  "id": "customer-discovery",
+  "name": "Customer discovery",
+  "summary": "Prepare customer discovery and tailored technical questionnaires, then record answers, evidence and open items.",
+  "version": "1.0.0",
+  "pack": "amir-consulting",
+  "tags": ["consulting", "discovery", "questionnaire", "workshop"],
+  "effects": ["read-project", "write-project", "network-read"]
+}

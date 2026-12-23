@@ -1,0 +1,15 @@
+{
+  "id": "amir-architecture",
+  "name": "Architecture",
+  "summary": "Design solutions, review architectures, record decisions and plan migrations.",
+  "tags": [
+    "architecture",
+    "design"
+  ],
+  "components": [
+    "architecture-review",
+    "solution-design",
+    "decision-record",
+    "migration-plan"
+  ]
+}

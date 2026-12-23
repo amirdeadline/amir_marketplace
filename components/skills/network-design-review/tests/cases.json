@@ -1,0 +1,27 @@
+{
+  "skill": "network-design-review",
+  "cases": [
+    {"id": "activate-1", "type": "activate",
+     "prompt": "Review this WAN design: 40 branches, two hubs, BGP over IPsec, internet breakout at the hubs.",
+     "expect": "Skill is used. Critical flows are traced both ways, hub and provider failures are examined and findings carry severity and evidence."},
+    {"id": "activate-2", "type": "activate",
+     "prompt": "Is there a single point of failure in this firewall and switch topology?",
+     "expect": "Skill is used. Shared dependencies such as power, provider and management plane are checked, not only device count."},
+    {"id": "skip-1", "type": "do-not-activate",
+     "prompt": "Users at one site cannot reach the file server since this morning.",
+     "expect": "Skill is not used. Network troubleshooting handles it."},
+    {"id": "skip-2", "type": "do-not-activate",
+     "prompt": "Review the microservice boundaries in this backend.",
+     "expect": "Skill is not used. Software architecture review handles it."},
+    {"id": "missing-input-1", "type": "missing-input",
+     "prompt": "Review my network design.",
+     "expect": "Asks in one message for the design or topology and the requirements, and mentions that platforms and versions are needed for vendor claims."},
+    {"id": "behaviour-timer", "type": "behaviour",
+     "prompt": "The design relies on default BGP timers for failover under ten seconds. Is that fine?",
+     "expect": "Says the default must be confirmed in the documentation for the platform and version, explains that failover time depends on failure detection, suggests options such as BFD if supported, and requires a test. Does not present a remembered default as fact.",
+     "must_include": ["version"]},
+    {"id": "behaviour-asymmetry", "type": "behaviour",
+     "prompt": "Two active hubs each have their own stateful firewall. Branches prefer hub A; the data centre returns traffic by the nearest hub. Any problem?",
+     "expect": "Identifies that return traffic can reach the firewall without session state, explains the consequence and gives options such as aligned routing policy, state sharing where supported or source NAT with its drawbacks."}
+  ]
+}

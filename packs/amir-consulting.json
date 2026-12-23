@@ -1,0 +1,14 @@
+{
+  "id": "amir-consulting",
+  "name": "Consulting",
+  "summary": "Customer discovery, scope and statements of work, status reporting and handover.",
+  "tags": [
+    "consulting"
+  ],
+  "components": [
+    "customer-discovery",
+    "scope-and-sow",
+    "status-report",
+    "customer-handover"
+  ]
+}

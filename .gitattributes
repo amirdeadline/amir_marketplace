@@ -1,0 +1,4 @@
+# One line-ending form everywhere, so generated files compare equal on every system.
+* text=auto eol=lf
+*.png binary
+*.docx binary

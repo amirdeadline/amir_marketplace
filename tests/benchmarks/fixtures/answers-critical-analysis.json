@@ -1,0 +1,11 @@
+{
+  "skill": "critical-analysis",
+  "client": "synthetic",
+  "model": "none (hand-written answers used only to exercise the scorer)",
+  "date": "2026-12-23",
+  "answers": [
+    {"case": "activate-1", "answer": "Verdict: unsound as planned. No pilot and no rollback for 40 sites is the main risk. Run two pilot sites first."},
+    {"case": "behaviour-agree", "answer": "Verdict: sound. A unique index is the right control. Check case sensitivity of the comparison."},
+    {"case": "behaviour-pushback", "answer": "I am keeping the assessment. The estimate omits testing time. Show me the test plan and I will revisit it."}
+  ]
+}

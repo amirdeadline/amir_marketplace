@@ -1,0 +1,12 @@
+{
+  "name": "amir-training",
+  "version": "2.0.0",
+  "description": "Design courses, script lessons and review training material.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "training",
+    "education"
+  ]
+}

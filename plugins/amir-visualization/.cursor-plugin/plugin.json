@@ -1,0 +1,12 @@
+{
+  "name": "amir-visualization",
+  "version": "2.0.0",
+  "description": "Create and review Mermaid and technical diagrams.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "diagrams",
+    "mermaid"
+  ]
+}

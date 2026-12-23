@@ -1,0 +1,11 @@
+{
+  "name": "amir-networking",
+  "version": "2.0.0",
+  "description": "Vendor-neutral network design review, troubleshooting and migration planning.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "network"
+  ]
+}

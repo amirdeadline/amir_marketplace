@@ -1,0 +1,12 @@
+{
+  "name": "amir-security",
+  "version": "2.0.0",
+  "description": "Defensive security: threat modelling and configuration, identity and secret-handling review.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "security",
+    "defensive"
+  ]
+}

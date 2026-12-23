@@ -1,0 +1,11 @@
+{
+  "name": "amir-consulting",
+  "version": "2.0.0",
+  "description": "Customer discovery, scope and statements of work, status reporting and handover.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "consulting"
+  ]
+}

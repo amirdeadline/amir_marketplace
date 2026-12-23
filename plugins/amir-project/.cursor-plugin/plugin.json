@@ -1,0 +1,11 @@
+{
+  "name": "amir-project",
+  "version": "2.0.0",
+  "description": "Create, start, adopt, check, hand off and clean up projects, and capture requirements.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "project"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "amir-maintenance",
+  "version": "2.0.0",
+  "description": "Keep the marketplace healthy: validation, drift, versions, references and upgrade planning.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "maintenance"
+  ]
+}

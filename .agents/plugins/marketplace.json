@@ -1,0 +1,386 @@
+{
+  "name": "amir-marketplace",
+  "interface": {
+    "displayName": "Amir Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "amir-architecture",
+      "description": "Design solutions, review architectures, record decisions and plan migrations.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-architecture"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-automation",
+      "description": "Write idempotent, dry-run-capable automation scripts and API integrations.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-automation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-benchmarks",
+      "description": "Reproducible comparison of models, skills, agents and workflows with fixtures.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-benchmarks"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-business",
+      "description": "Validate business ideas and build plans that separate facts from assumptions.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-business"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-cloud",
+      "description": "Review cloud architectures and infrastructure as code, and use cloud CLIs safely.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-cloud"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-consulting",
+      "description": "Customer discovery, scope and statements of work, status reporting and handover.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-consulting"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-context",
+      "description": "Measure and reduce what an agent loads, and keep context accurate.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-context"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-core",
+      "description": "Find, inspect, enable and roll back marketplace capabilities, plus the shared working rules.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-core"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-data",
+      "description": "Validate, normalise, compare and summarise CSV, JSON and YAML data.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-data"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-design",
+      "description": "Review user experience, accessibility and visual consistency with evidence.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-design"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-development",
+      "description": "Plan implementations, review code and analyse dependencies with evidence.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-documentation",
+      "description": "Write, review, check and convert technical documentation without losing technical accuracy.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-documentation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-git",
+      "description": "Prepare commits, pull requests and releases, and work safely with worktrees. Nothing is pushed by default.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-integrations",
+      "description": "Official MCP server definitions, enabled per project or per session, and task workflows that use them.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-integrations"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-intelligence",
+      "description": "Critical analysis, fact-checking, research and decision support that do not default to agreement.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-intelligence"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-knowledge",
+      "description": "Create, search and maintain attributed knowledge notes in an Obsidian knowledge base.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-knowledge"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-maintenance",
+      "description": "Keep the marketplace healthy: validation, drift, versions, references and upgrade planning.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-maintenance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-memory",
+      "description": "Capture and review durable personal memory, decisions, lessons and commitments in an Obsidian vault.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-memory"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-networking",
+      "description": "Vendor-neutral network design review, troubleshooting and migration planning.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-networking"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-orchestration",
+      "description": "Decide when to delegate, brief bounded workers, verify their results and integrate them.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-orchestration"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-paloalto",
+      "description": "Public-documentation-grounded research, API validation and design assessment for Palo Alto Networks products.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-paloalto"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-project",
+      "description": "Create, start, adopt, check, hand off and clean up projects, and capture requirements.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-project"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-quality",
+      "description": "Plan tests, verify implementations with real evidence and check release readiness.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-quality"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-security",
+      "description": "Defensive security: threat modelling and configuration, identity and secret-handling review.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-security"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-training",
+      "description": "Design courses, script lessons and review training material.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-training"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-troubleshooting",
+      "description": "Structured troubleshooting, log analysis and incident reporting.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-troubleshooting"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "amir-visualization",
+      "description": "Create and review Mermaid and technical diagrams.",
+      "version": "2.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amir-visualization"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "asana-tasks": [
+    "asana"
+  ],
+  "composer-worker": [
+    "external-delegate"
+  ],
+  "onboard-project": [
+    "create-project"
+  ]
+}

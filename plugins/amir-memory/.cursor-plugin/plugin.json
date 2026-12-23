@@ -1,0 +1,12 @@
+{
+  "name": "amir-memory",
+  "version": "2.0.0",
+  "description": "Capture and review durable personal memory, decisions, lessons and commitments in an Obsidian vault.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "memory",
+    "obsidian"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "amir-business",
+  "version": "2.0.0",
+  "description": "Validate business ideas and build plans that separate facts from assumptions.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "business"
+  ]
+}

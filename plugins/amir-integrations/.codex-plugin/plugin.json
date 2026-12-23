@@ -1,0 +1,12 @@
+{
+  "name": "amir-integrations",
+  "version": "2.0.0",
+  "description": "Official MCP server definitions, enabled per project or per session, and task workflows that use them.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "mcp",
+    "integrations"
+  ]
+}

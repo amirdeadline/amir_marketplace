@@ -1,0 +1,12 @@
+{
+  "name": "amir-knowledge",
+  "version": "2.0.0",
+  "description": "Create, search and maintain attributed knowledge notes in an Obsidian knowledge base.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "knowledge",
+    "obsidian"
+  ]
+}

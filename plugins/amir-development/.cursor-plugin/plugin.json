@@ -1,0 +1,12 @@
+{
+  "name": "amir-development",
+  "version": "2.0.0",
+  "description": "Plan implementations, review code and analyse dependencies with evidence.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "development",
+    "code"
+  ]
+}

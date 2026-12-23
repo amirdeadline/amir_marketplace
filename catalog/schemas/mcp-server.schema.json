@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MCP server definition (server.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "transport",
+    "access",
+    "timeout_seconds",
+    "provider"
+  ],
+  "properties": {
+    "transport": {
+      "enum": [
+        "stdio",
+        "http"
+      ]
+    },
+    "command": {
+      "type": "string"
+    },
+    "args": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "env": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^\\$\\{[A-Z][A-Z0-9_]*\\}$"
+      }
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "headers": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^(Bearer )?\\$\\{[A-Z][A-Z0-9_]*\\}$"
+      }
+    },
+    "access": {
+      "enum": [
+        "read",
+        "read-write"
+      ]
+    },
+    "timeout_seconds": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "provider": {
+      "type": "string"
+    },
+    "docs": {
+      "type": "string"
+    }
+  }
+}

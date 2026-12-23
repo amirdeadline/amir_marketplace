@@ -1,0 +1,11 @@
+{
+  "name": "amir-core",
+  "version": "2.0.0",
+  "description": "Find, inspect, enable and roll back marketplace capabilities, plus the shared working rules.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "marketplace"
+  ]
+}

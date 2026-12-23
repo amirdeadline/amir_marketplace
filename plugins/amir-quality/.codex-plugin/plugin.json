@@ -1,0 +1,12 @@
+{
+  "name": "amir-quality",
+  "version": "2.0.0",
+  "description": "Plan tests, verify implementations with real evidence and check release readiness.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "testing",
+    "verification"
+  ]
+}

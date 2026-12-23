@@ -1,0 +1,12 @@
+{
+  "name": "amir-orchestration",
+  "version": "2.0.0",
+  "description": "Decide when to delegate, brief bounded workers, verify their results and integrate them.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "agents",
+    "delegation"
+  ]
+}

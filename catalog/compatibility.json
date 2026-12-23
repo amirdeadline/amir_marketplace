@@ -1,0 +1,613 @@
+{
+  "clients": [
+    "claude",
+    "cursor",
+    "codex",
+    "vscode",
+    "generic"
+  ],
+  "components": {
+    "api-integration": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "architecture-review": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "asana": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": false
+    },
+    "asana-tasks": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "atlassian": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": false
+    },
+    "automation-script": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "benchmark-method": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "business-plan": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "business-validation": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "cloud-architecture-review": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "cloud-cli-safety": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "code-review": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "composer-worker": {
+      "claude": true,
+      "cursor": false,
+      "codex": false,
+      "vscode": false,
+      "generic": false
+    },
+    "context-audit": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "context7": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": false
+    },
+    "course-design": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "create-project": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "critical-analysis": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "customer-discovery": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "customer-handover": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "data-wrangling": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "decision-analysis": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "decision-record": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "dependency-analysis": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "diagram-review": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "external-delegate": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "fact-check": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "feature-delivery": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "git-change-prep": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "git-release": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "git-safety": {
+      "claude": true,
+      "cursor": true,
+      "codex": false,
+      "vscode": false,
+      "generic": false
+    },
+    "git-worktrees": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "github": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": false
+    },
+    "iac-review": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "implementation-plan": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "implementation-worker": {
+      "claude": true,
+      "cursor": false,
+      "codex": false,
+      "vscode": false,
+      "generic": false
+    },
+    "incident-report": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "independent-reviewer": {
+      "claude": true,
+      "cursor": false,
+      "codex": false,
+      "vscode": false,
+      "generic": false
+    },
+    "knowledge-note": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "knowledge-review": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "knowledge-search": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "lead-and-worker": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "lesson-script": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "log-analysis": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "markdown-check": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "marketplace-help": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "marketplace-maintenance": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "md-to-docx": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "memory-capture": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "memory-review": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "mermaid-diagram": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "microsoft-learn": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": false
+    },
+    "migration-plan": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "natural-writing": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "network-design-review": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "network-migration-plan": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "network-troubleshooting": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "onboard-project": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "paloalto-design-assessment": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "paloalto-docs-research": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "pan-api-validator": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "playwright": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": false
+    },
+    "ports-and-processes": {
+      "claude": true,
+      "cursor": true,
+      "codex": false,
+      "vscode": false,
+      "generic": false
+    },
+    "project-cleanup": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "project-handoff": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "project-start": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "project-status": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "release-readiness": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "requirements-discovery": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "researcher": {
+      "claude": true,
+      "cursor": false,
+      "codex": false,
+      "vscode": false,
+      "generic": false
+    },
+    "scope-and-sow": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "secrets-handling": {
+      "claude": true,
+      "cursor": true,
+      "codex": false,
+      "vscode": false,
+      "generic": false
+    },
+    "security-config-review": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "solution-design": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "status-report": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "subagent-orchestration": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "tech-doc-review": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "technical-doc-writer": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "technical-research": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "test-plan": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "threat-model": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "training-review": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "troubleshoot": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "ux-review": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "verify-implementation": {
+      "claude": true,
+      "cursor": true,
+      "codex": true,
+      "vscode": true,
+      "generic": true
+    },
+    "working-agreement": {
+      "claude": true,
+      "cursor": true,
+      "codex": false,
+      "vscode": false,
+      "generic": false
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "amir-paloalto",
+  "version": "2.0.0",
+  "description": "Public-documentation-grounded research, API validation and design assessment for Palo Alto Networks products.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "paloalto",
+    "sase",
+    "network-security"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "amir-automation",
+  "version": "2.0.0",
+  "description": "Write idempotent, dry-run-capable automation scripts and API integrations.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "automation",
+    "scripting"
+  ]
+}

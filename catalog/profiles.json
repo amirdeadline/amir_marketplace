@@ -1,0 +1,785 @@
+{
+  "packs": [
+    {
+      "id": "amir-architecture",
+      "name": "Architecture",
+      "summary": "Design solutions, review architectures, record decisions and plan migrations.",
+      "tags": [
+        "architecture",
+        "design"
+      ],
+      "components": [
+        "architecture-review",
+        "solution-design",
+        "decision-record",
+        "migration-plan"
+      ]
+    },
+    {
+      "id": "amir-automation",
+      "name": "Automation",
+      "summary": "Write idempotent, dry-run-capable automation scripts and API integrations.",
+      "tags": [
+        "automation",
+        "scripting"
+      ],
+      "components": [
+        "automation-script",
+        "api-integration"
+      ]
+    },
+    {
+      "id": "amir-benchmarks",
+      "name": "Benchmarks",
+      "summary": "Reproducible comparison of models, skills, agents and workflows with fixtures.",
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "components": [
+        "benchmark-method"
+      ],
+      "native": [
+        {
+          "need": "Scoring recorded answers against fixtures",
+          "use": "`python tools/amp eval`"
+        }
+      ]
+    },
+    {
+      "id": "amir-business",
+      "name": "Business",
+      "summary": "Validate business ideas and build plans that separate facts from assumptions.",
+      "tags": [
+        "business"
+      ],
+      "components": [
+        "business-validation",
+        "business-plan"
+      ]
+    },
+    {
+      "id": "amir-cloud",
+      "name": "Cloud",
+      "summary": "Review cloud architectures and infrastructure as code, and use cloud CLIs safely.",
+      "tags": [
+        "cloud",
+        "iac"
+      ],
+      "components": [
+        "cloud-architecture-review",
+        "iac-review",
+        "cloud-cli-safety"
+      ],
+      "native": [
+        {
+          "need": "Microsoft and Azure documentation lookup",
+          "use": "the `microsoft-learn` MCP server in amir-integrations"
+        }
+      ]
+    },
+    {
+      "id": "amir-consulting",
+      "name": "Consulting",
+      "summary": "Customer discovery, scope and statements of work, status reporting and handover.",
+      "tags": [
+        "consulting"
+      ],
+      "components": [
+        "customer-discovery",
+        "scope-and-sow",
+        "status-report",
+        "customer-handover"
+      ]
+    },
+    {
+      "id": "amir-context",
+      "name": "Context",
+      "summary": "Measure and reduce what an agent loads, and keep context accurate.",
+      "tags": [
+        "context",
+        "tokens"
+      ],
+      "components": [
+        "context-audit"
+      ],
+      "native": [
+        {
+          "need": "Session summaries and compact handoffs",
+          "use": "`project-handoff` in amir-project"
+        },
+        {
+          "need": "Conversation compaction",
+          "use": "the client's own compaction feature"
+        }
+      ]
+    },
+    {
+      "id": "amir-core",
+      "name": "Core",
+      "summary": "Find, inspect, enable and roll back marketplace capabilities, plus the shared working rules.",
+      "tags": [
+        "marketplace"
+      ],
+      "components": [
+        "marketplace-help",
+        "working-agreement",
+        "secrets-handling",
+        "git-safety",
+        "ports-and-processes"
+      ],
+      "native": [
+        {
+          "need": "Version inspection, dependency resolution, compatibility checks, dry-run plans, rollback",
+          "use": "`python tools/amp` commands (version, show, plan, status, doctor, rollback); no skill needed"
+        }
+      ]
+    },
+    {
+      "id": "amir-data",
+      "name": "Data",
+      "summary": "Validate, normalise, compare and summarise CSV, JSON and YAML data.",
+      "tags": [
+        "data"
+      ],
+      "components": [
+        "data-wrangling"
+      ],
+      "native": [
+        {
+          "need": "Charts and dashboards",
+          "use": "the client's native visualisation or spreadsheet skills"
+        }
+      ]
+    },
+    {
+      "id": "amir-design",
+      "name": "Design",
+      "summary": "Review user experience, accessibility and visual consistency with evidence.",
+      "tags": [
+        "design",
+        "ux"
+      ],
+      "components": [
+        "ux-review"
+      ],
+      "native": [
+        {
+          "need": "Design systems, typography, colour and component libraries",
+          "use": "upstream design plugins already installed in the client (for example `ui-ux-pro-max`); not duplicated here"
+        }
+      ]
+    },
+    {
+      "id": "amir-development",
+      "name": "Development",
+      "summary": "Plan implementations, review code and analyse dependencies with evidence.",
+      "tags": [
+        "development",
+        "code"
+      ],
+      "components": [
+        "implementation-plan",
+        "code-review",
+        "dependency-analysis"
+      ],
+      "native": [
+        {
+          "need": "Test-driven development loops",
+          "use": "upstream `obra/superpowers` or `mattpocock/skills` (tdd)"
+        },
+        {
+          "need": "Codebase exploration",
+          "use": "the client's built-in search and exploration agents"
+        },
+        {
+          "need": "Language-specific patterns",
+          "use": "language rules and upstream language skills, enabled only in projects that use that language"
+        }
+      ]
+    },
+    {
+      "id": "amir-documentation",
+      "name": "Documentation",
+      "summary": "Write, review, check and convert technical documentation without losing technical accuracy.",
+      "tags": [
+        "documentation",
+        "writing"
+      ],
+      "components": [
+        "technical-doc-writer",
+        "tech-doc-review",
+        "natural-writing",
+        "markdown-check",
+        "md-to-docx"
+      ],
+      "native": [
+        {
+          "need": "Word, PowerPoint, Excel and PDF creation",
+          "use": "the client's native document skills (for example Anthropic `docx`, `pptx`, `xlsx`, `pdf`)"
+        }
+      ]
+    },
+    {
+      "id": "amir-git",
+      "name": "Git",
+      "summary": "Prepare commits, pull requests and releases, and work safely with worktrees. Nothing is pushed by default.",
+      "tags": [
+        "git"
+      ],
+      "components": [
+        "git-change-prep",
+        "git-release",
+        "git-worktrees"
+      ],
+      "native": [
+        {
+          "need": "Repository initialisation",
+          "use": "`create-project` (optional git init) or plain `git init`"
+        }
+      ]
+    },
+    {
+      "id": "amir-integrations",
+      "name": "Integrations",
+      "summary": "Official MCP server definitions, enabled per project or per session, and task workflows that use them.",
+      "tags": [
+        "mcp",
+        "integrations"
+      ],
+      "components": [
+        "asana-tasks",
+        "playwright",
+        "context7",
+        "github",
+        "microsoft-learn",
+        "atlassian",
+        "asana"
+      ],
+      "native": [
+        {
+          "need": "Slack, Google Workspace, Microsoft 365, OneDrive, SharePoint, GitLab, Lucidchart",
+          "use": "the vendor's own connector in each client; no definition is shipped because none was verified for this release"
+        },
+        {
+          "need": "Obsidian",
+          "use": "plain files: `amir-memory` and `amir-knowledge` read and write the vault directly"
+        },
+        {
+          "need": "Browser developer tools",
+          "use": "the `playwright` MCP server"
+        }
+      ]
+    },
+    {
+      "id": "amir-intelligence",
+      "name": "Intelligence",
+      "summary": "Critical analysis, fact-checking, research and decision support that do not default to agreement.",
+      "tags": [
+        "reasoning",
+        "research"
+      ],
+      "components": [
+        "critical-analysis",
+        "fact-check",
+        "technical-research",
+        "decision-analysis"
+      ],
+      "native": [
+        {
+          "need": "Requirements interviews",
+          "use": "`requirements-discovery` in amir-project"
+        },
+        {
+          "need": "Library and API documentation lookup",
+          "use": "the `context7` MCP server in amir-integrations"
+        }
+      ]
+    },
+    {
+      "id": "amir-knowledge",
+      "name": "Knowledge",
+      "summary": "Create, search and maintain attributed knowledge notes in an Obsidian knowledge base.",
+      "tags": [
+        "knowledge",
+        "obsidian"
+      ],
+      "components": [
+        "knowledge-note",
+        "knowledge-search",
+        "knowledge-review"
+      ]
+    },
+    {
+      "id": "amir-maintenance",
+      "name": "Maintenance",
+      "summary": "Keep the marketplace healthy: validation, drift, versions, references and upgrade planning.",
+      "tags": [
+        "maintenance"
+      ],
+      "components": [
+        "marketplace-maintenance"
+      ],
+      "native": [
+        {
+          "need": "Validation, drift and version checks",
+          "use": "`python tools/amp validate`, `build --check`, `doctor`"
+        }
+      ]
+    },
+    {
+      "id": "amir-memory",
+      "name": "Memory",
+      "summary": "Capture and review durable personal memory, decisions, lessons and commitments in an Obsidian vault.",
+      "tags": [
+        "memory",
+        "obsidian"
+      ],
+      "components": [
+        "memory-capture",
+        "memory-review"
+      ]
+    },
+    {
+      "id": "amir-networking",
+      "name": "Networking",
+      "summary": "Vendor-neutral network design review, troubleshooting and migration planning.",
+      "tags": [
+        "network"
+      ],
+      "components": [
+        "network-design-review",
+        "network-troubleshooting",
+        "network-migration-plan"
+      ]
+    },
+    {
+      "id": "amir-orchestration",
+      "name": "Orchestration",
+      "summary": "Decide when to delegate, brief bounded workers, verify their results and integrate them.",
+      "tags": [
+        "agents",
+        "delegation"
+      ],
+      "components": [
+        "subagent-orchestration",
+        "external-delegate",
+        "researcher",
+        "independent-reviewer",
+        "implementation-worker",
+        "composer-worker",
+        "feature-delivery",
+        "lead-and-worker"
+      ]
+    },
+    {
+      "id": "amir-paloalto",
+      "name": "Palo Alto Networks",
+      "summary": "Public-documentation-grounded research, API validation and design assessment for Palo Alto Networks products.",
+      "tags": [
+        "paloalto",
+        "sase",
+        "network-security"
+      ],
+      "components": [
+        "paloalto-docs-research",
+        "pan-api-validator",
+        "paloalto-design-assessment"
+      ],
+      "native": [
+        {
+          "need": "Knowledge-base-grounded answers, internal workflows and lab material",
+          "use": "a private component provider; see docs/architecture/private-providers.md"
+        }
+      ]
+    },
+    {
+      "id": "amir-project",
+      "name": "Project lifecycle",
+      "summary": "Create, start, adopt, check, hand off and clean up projects, and capture requirements.",
+      "tags": [
+        "project"
+      ],
+      "components": [
+        "create-project",
+        "project-start",
+        "onboard-project",
+        "project-status",
+        "project-handoff",
+        "project-cleanup",
+        "requirements-discovery"
+      ],
+      "native": [
+        {
+          "need": "Project registry across workspaces",
+          "use": "Amir-CLI, which owns cross-workspace operations"
+        }
+      ]
+    },
+    {
+      "id": "amir-quality",
+      "name": "Quality",
+      "summary": "Plan tests, verify implementations with real evidence and check release readiness.",
+      "tags": [
+        "testing",
+        "verification"
+      ],
+      "components": [
+        "test-plan",
+        "verify-implementation",
+        "release-readiness"
+      ],
+      "native": [
+        {
+          "need": "Browser end-to-end runs",
+          "use": "the `playwright` MCP server in amir-integrations"
+        },
+        {
+          "need": "Independent review",
+          "use": "the `independent-reviewer` agent in amir-orchestration"
+        }
+      ]
+    },
+    {
+      "id": "amir-security",
+      "name": "Security",
+      "summary": "Defensive security: threat modelling and configuration, identity and secret-handling review.",
+      "tags": [
+        "security",
+        "defensive"
+      ],
+      "components": [
+        "threat-model",
+        "security-config-review"
+      ],
+      "native": [
+        {
+          "need": "Security review of a code diff",
+          "use": "the client's built-in security review, or `code-review`"
+        },
+        {
+          "need": "Secret scanning of this repository",
+          "use": "`python tools/amp validate` and the gitleaks step in CI"
+        }
+      ]
+    },
+    {
+      "id": "amir-training",
+      "name": "Training",
+      "summary": "Design courses, script lessons and review training material.",
+      "tags": [
+        "training",
+        "education"
+      ],
+      "components": [
+        "course-design",
+        "lesson-script",
+        "training-review"
+      ],
+      "native": [
+        {
+          "need": "Animation rendering",
+          "use": "a project-level renderer such as Motion Canvas; kept in the training project, not in this marketplace"
+        }
+      ]
+    },
+    {
+      "id": "amir-troubleshooting",
+      "name": "Troubleshooting",
+      "summary": "Structured troubleshooting, log analysis and incident reporting.",
+      "tags": [
+        "debugging",
+        "incident"
+      ],
+      "components": [
+        "troubleshoot",
+        "log-analysis",
+        "incident-report"
+      ]
+    },
+    {
+      "id": "amir-visualization",
+      "name": "Visualization",
+      "summary": "Create and review Mermaid and technical diagrams.",
+      "tags": [
+        "diagrams",
+        "mermaid"
+      ],
+      "components": [
+        "mermaid-diagram",
+        "diagram-review"
+      ],
+      "native": [
+        {
+          "need": "Interactive HTML explanations",
+          "use": "upstream `Aaryan1524/Visualize`"
+        },
+        {
+          "need": "Educational animations",
+          "use": "upstream `NightZpy/explanatory-animations-skill`"
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": "architecture",
+      "name": "Architecture",
+      "summary": "Solution and system design work.",
+      "packs": [
+        "amir-core",
+        "amir-architecture",
+        "amir-intelligence",
+        "amir-visualization"
+      ],
+      "optional_packs": [
+        "amir-cloud",
+        "amir-networking",
+        "amir-security",
+        "amir-documentation"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "scope": "project",
+      "clients": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ]
+    },
+    {
+      "id": "consulting",
+      "name": "Consulting",
+      "summary": "Customer engagements from discovery to handover.",
+      "packs": [
+        "amir-core",
+        "amir-consulting",
+        "amir-documentation",
+        "amir-intelligence"
+      ],
+      "optional_packs": [
+        "amir-architecture",
+        "amir-networking",
+        "amir-business"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "scope": "project",
+      "clients": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ]
+    },
+    {
+      "id": "documentation",
+      "name": "Documentation",
+      "summary": "Writing and reviewing technical documents.",
+      "packs": [
+        "amir-core",
+        "amir-documentation",
+        "amir-visualization"
+      ],
+      "optional_packs": [
+        "amir-intelligence",
+        "amir-knowledge"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "scope": "project",
+      "clients": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ]
+    },
+    {
+      "id": "general",
+      "name": "General",
+      "summary": "Everyday work: core, project lifecycle, intelligence and context.",
+      "packs": [
+        "amir-core",
+        "amir-project",
+        "amir-intelligence",
+        "amir-context"
+      ],
+      "optional_packs": [
+        "amir-documentation",
+        "amir-git"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "scope": "project",
+      "clients": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ]
+    },
+    {
+      "id": "minimal",
+      "name": "Minimal",
+      "summary": "Default. Only the core pack: discovery, the working agreement and safety rules.",
+      "packs": [
+        "amir-core"
+      ],
+      "optional_packs": [],
+      "requires": [],
+      "conflicts": [],
+      "scope": "project",
+      "clients": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ]
+    },
+    {
+      "id": "network-engineering",
+      "name": "Network engineering",
+      "summary": "Network and SASE design, troubleshooting and migration.",
+      "packs": [
+        "amir-core",
+        "amir-networking",
+        "amir-paloalto",
+        "amir-troubleshooting",
+        "amir-visualization"
+      ],
+      "optional_packs": [
+        "amir-architecture",
+        "amir-documentation",
+        "amir-automation"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "scope": "project",
+      "clients": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ]
+    },
+    {
+      "id": "personal-planning",
+      "name": "Personal planning",
+      "summary": "Personal memory, commitments and review.",
+      "packs": [
+        "amir-core",
+        "amir-memory"
+      ],
+      "optional_packs": [
+        "amir-knowledge"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "scope": "project",
+      "clients": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ]
+    },
+    {
+      "id": "project-management",
+      "name": "Project management",
+      "summary": "Planning, status and handover.",
+      "packs": [
+        "amir-core",
+        "amir-project",
+        "amir-consulting"
+      ],
+      "optional_packs": [
+        "amir-integrations",
+        "amir-documentation"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "scope": "project",
+      "clients": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ]
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "summary": "Research, fact-checking and knowledge capture.",
+      "packs": [
+        "amir-core",
+        "amir-intelligence",
+        "amir-knowledge"
+      ],
+      "optional_packs": [
+        "amir-documentation"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "scope": "project",
+      "clients": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ]
+    },
+    {
+      "id": "software-development",
+      "name": "Software development",
+      "summary": "Building and shipping software.",
+      "packs": [
+        "amir-core",
+        "amir-project",
+        "amir-development",
+        "amir-quality",
+        "amir-troubleshooting",
+        "amir-git"
+      ],
+      "optional_packs": [
+        "amir-architecture",
+        "amir-automation",
+        "amir-orchestration",
+        "amir-security"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "scope": "project",
+      "clients": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ]
+    },
+    {
+      "id": "training-production",
+      "name": "Training production",
+      "summary": "Course design, lesson scripting and review.",
+      "packs": [
+        "amir-core",
+        "amir-training",
+        "amir-documentation",
+        "amir-visualization"
+      ],
+      "optional_packs": [
+        "amir-intelligence"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "scope": "project",
+      "clients": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ]
+    }
+  ]
+}

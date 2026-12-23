@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Skill evaluation fixtures (tests/cases.json)",
+  "type": "object",
+  "required": [
+    "skill",
+    "cases"
+  ],
+  "properties": {
+    "skill": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 64
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "type",
+          "prompt",
+          "expect"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "activate",
+              "do-not-activate",
+              "ambiguous",
+              "missing-input",
+              "failure",
+              "behaviour"
+            ]
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "expect": {
+            "type": "string"
+          },
+          "must_include": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "must_not_include": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          }
+        }
+      }
+    }
+  }
+}

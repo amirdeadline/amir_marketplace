@@ -1,0 +1,12 @@
+{
+  "name": "amir-documentation",
+  "version": "2.0.0",
+  "description": "Write, review, check and convert technical documentation without losing technical accuracy.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "documentation",
+    "writing"
+  ]
+}

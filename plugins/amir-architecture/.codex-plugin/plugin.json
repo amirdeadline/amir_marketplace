@@ -1,0 +1,12 @@
+{
+  "name": "amir-architecture",
+  "version": "2.0.0",
+  "description": "Design solutions, review architectures, record decisions and plan migrations.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "architecture",
+    "design"
+  ]
+}

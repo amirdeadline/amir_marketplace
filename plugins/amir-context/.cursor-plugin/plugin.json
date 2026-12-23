@@ -1,0 +1,12 @@
+{
+  "name": "amir-context",
+  "version": "2.0.0",
+  "description": "Measure and reduce what an agent loads, and keep context accurate.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "context",
+    "tokens"
+  ]
+}

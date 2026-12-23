@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Generated catalog record (catalog/components.json)",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "description",
+    "version",
+    "category",
+    "tags",
+    "hosts",
+    "os",
+    "dependencies",
+    "conflicts",
+    "permissions",
+    "activation_scope",
+    "source",
+    "documentation",
+    "tests",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 64
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "category": {
+      "type": "string"
+    },
+    "pack": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 64
+    },
+    "hosts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "claude",
+          "cursor",
+          "codex",
+          "vscode",
+          "generic"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "permissions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "read-project",
+          "write-project",
+          "read-user-config",
+          "write-user-config",
+          "git-read",
+          "git-write",
+          "network-read",
+          "external-write",
+          "run-commands",
+          "read-knowledge",
+          "write-knowledge"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "activation_scope": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "catalog",
+          "user",
+          "domain",
+          "project",
+          "session",
+          "task"
+        ]
+      },
+      "uniqueItems": true
+    }
+  }
+}

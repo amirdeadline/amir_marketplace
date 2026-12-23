@@ -1,0 +1,11 @@
+{
+  "name": "amir-data",
+  "version": "2.0.0",
+  "description": "Validate, normalise, compare and summarise CSV, JSON and YAML data.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "data"
+  ]
+}

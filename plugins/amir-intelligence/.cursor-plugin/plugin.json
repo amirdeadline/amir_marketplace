@@ -1,0 +1,12 @@
+{
+  "name": "amir-intelligence",
+  "version": "2.0.0",
+  "description": "Critical analysis, fact-checking, research and decision support that do not default to agreement.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "reasoning",
+    "research"
+  ]
+}

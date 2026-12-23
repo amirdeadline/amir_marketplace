@@ -1,0 +1,12 @@
+{
+  "name": "amir-troubleshooting",
+  "version": "2.0.0",
+  "description": "Structured troubleshooting, log analysis and incident reporting.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "debugging",
+    "incident"
+  ]
+}

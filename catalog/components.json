@@ -1,0 +1,4175 @@
+{
+  "schema": 2,
+  "version": "2.0.0",
+  "components": [
+    {
+      "id": "api-integration",
+      "name": "API integration",
+      "description": "Build REST API clients from the official reference, with safe authentication, pagination, timeouts, retries, validation and mock tests.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-automation",
+      "tags": [
+        "api",
+        "rest",
+        "http",
+        "integration",
+        "retries"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "run-commands",
+        "network-read",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/api-integration",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/api-integration/README.md",
+      "tests": [
+        "components/skills/api-integration/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "architecture-review",
+      "name": "Architecture review",
+      "description": "Review a system's architecture or design for maintainability, security, failure handling, scale and needless complexity, with evidence.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-architecture",
+      "tags": [
+        "architecture",
+        "review",
+        "resilience",
+        "security"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "git-read",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/architecture-review",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/architecture-review/README.md",
+      "tests": [
+        "components/skills/architecture-review/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "design-review"
+      ],
+      "external": {}
+    },
+    {
+      "id": "asana",
+      "name": "Asana",
+      "description": "Asana's official remote MCP server (v2) for reading and updating tasks and projects, authorised per user with OAuth.",
+      "version": "1.0.0",
+      "category": "mcp",
+      "pack": "amir-integrations",
+      "tags": [
+        "asana",
+        "tasks",
+        "project-management"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "network-read",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session"
+      ],
+      "source": "components/mcp/asana",
+      "entry": "server.json",
+      "documentation": "components/mcp/asana/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "asana-tasks",
+      "name": "Asana tasks",
+      "description": "Review, prioritise, create, update, complete and sync Asana tasks through the connected Asana server, with one confirmation per batch.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-integrations",
+      "tags": [
+        "asana",
+        "tasks",
+        "standup",
+        "triage"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [
+        "asana"
+      ],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "network-read",
+        "external-write",
+        "write-project"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/asana-tasks",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/asana-tasks/README.md",
+      "tests": [
+        "components/skills/asana-tasks/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "asana_review_tasks",
+        "asana_priorities_today",
+        "asana_standup",
+        "asana_daily_triage",
+        "asana_create_task",
+        "asana_update_task",
+        "asana_complete_task",
+        "asana_update",
+        "asana_sync_from_report"
+      ],
+      "external": {}
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian (Jira and Confluence)",
+      "description": "Atlassian's official remote MCP server for Jira, Confluence and related products, authorised per user with OAuth.",
+      "version": "1.0.0",
+      "category": "mcp",
+      "pack": "amir-integrations",
+      "tags": [
+        "jira",
+        "confluence",
+        "atlassian"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "network-read",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session"
+      ],
+      "source": "components/mcp/atlassian",
+      "entry": "server.json",
+      "documentation": "components/mcp/atlassian/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "automation-script",
+      "name": "Automation script",
+      "description": "Write Python, PowerShell or Bash automation that is safe to rerun, has a dry run, logs its changes and can be undone.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-automation",
+      "tags": [
+        "automation",
+        "scripting",
+        "python",
+        "powershell",
+        "bash"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "run-commands",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/automation-script",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/automation-script/README.md",
+      "tests": [
+        "components/skills/automation-script/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "benchmark-method",
+      "name": "Benchmark method",
+      "description": "Compare models, skills, agents or workflows reproducibly with fixture cases, recorded answers, a scoring rubric and honest reporting.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-benchmarks",
+      "tags": [
+        "benchmark",
+        "evaluation",
+        "fixtures",
+        "comparison"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "run-commands",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/benchmark-method",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/benchmark-method/README.md",
+      "tests": [
+        "components/skills/benchmark-method/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "swebench_method",
+        "terminalbench_method"
+      ],
+      "external": {}
+    },
+    {
+      "id": "business-plan",
+      "name": "Business plan",
+      "description": "Build a business and operating plan: service catalogue, pricing assumptions, cost structure, milestones and a risk register.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-business",
+      "tags": [
+        "business",
+        "planning",
+        "pricing",
+        "operations"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/business-plan",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/business-plan/README.md",
+      "tests": [
+        "components/skills/business-plan/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "business-validation",
+      "name": "Business validation",
+      "description": "Test a business idea against evidence: problem, customer, alternatives, demand, risks, the cheapest useful test and a verdict.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-business",
+      "tags": [
+        "business",
+        "validation",
+        "market-research",
+        "idea"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/business-validation",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/business-validation/README.md",
+      "tests": [
+        "components/skills/business-validation/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "cloud-architecture-review",
+      "name": "Cloud architecture review",
+      "description": "Review AWS, Azure or Google Cloud designs for reliability, security, cost and operations against the provider's published framework.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-cloud",
+      "tags": [
+        "cloud",
+        "aws",
+        "azure",
+        "google-cloud",
+        "architecture",
+        "review"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "network-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/cloud-architecture-review",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/cloud-architecture-review/README.md",
+      "tests": [
+        "components/skills/cloud-architecture-review/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "aws_well_architected",
+        "azure_core",
+        "azure_networking",
+        "azure_monitor"
+      ],
+      "external": {}
+    },
+    {
+      "id": "cloud-cli-safety",
+      "name": "Cloud CLI safety",
+      "description": "Run aws, az, gcloud, kubectl and ssh commands safely: confirm the target, read first, preview, and approve each named change.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-cloud",
+      "tags": [
+        "cloud",
+        "aws",
+        "azure",
+        "google-cloud",
+        "ssh",
+        "safety"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "read-user-config",
+        "run-commands",
+        "network-read",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/cloud-cli-safety",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/cloud-cli-safety/README.md",
+      "tests": [
+        "components/skills/cloud-cli-safety/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "aws_cli_safety",
+        "ssh_safety"
+      ],
+      "external": {}
+    },
+    {
+      "id": "code-review",
+      "name": "Code review",
+      "description": "Review a diff, branch or pull request for real defects in correctness, security, regressions, error handling and tests, with proof for each.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-development",
+      "tags": [
+        "review",
+        "diff",
+        "security",
+        "defects"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "git-read",
+        "run-commands",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/code-review",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/code-review/README.md",
+      "tests": [
+        "components/skills/code-review/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "engineering-code-review"
+      ],
+      "external": {}
+    },
+    {
+      "id": "composer-worker",
+      "name": "Composer worker",
+      "description": "Hands one authorised brief to the user's external coding agent through the external-delegate script and returns the raw result for the lead to verify.",
+      "version": "1.0.0",
+      "category": "agent",
+      "pack": "amir-orchestration",
+      "tags": [
+        "agent",
+        "delegation",
+        "external-agent"
+      ],
+      "hosts": [
+        "claude"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [
+        "external-delegate"
+      ],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "run-commands",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/agents/composer-worker",
+      "entry": "AGENT.md",
+      "documentation": "components/agents/composer-worker/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "context-audit",
+      "name": "Context audit",
+      "description": "Measure what a project loads into an agent's context at start versus on demand, find duplicate or conflicting instructions and oversized descriptions, and propose cleanup.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-context",
+      "tags": [
+        "context",
+        "tokens",
+        "audit",
+        "instructions"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "read-user-config",
+        "network-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/context-audit",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/context-audit/README.md",
+      "tests": [
+        "components/skills/context-audit/tests/cases.json",
+        "components/skills/context-audit/tests/test_measure.py"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "token-audit"
+      ],
+      "external": {}
+    },
+    {
+      "id": "context7",
+      "name": "Context7 documentation",
+      "description": "Official Upstash Context7 MCP server: current library and API documentation lookup for coding questions.",
+      "version": "1.0.0",
+      "category": "mcp",
+      "pack": "amir-integrations",
+      "tags": [
+        "documentation",
+        "libraries"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "run-commands",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session"
+      ],
+      "source": "components/mcp/context7",
+      "entry": "server.json",
+      "documentation": "components/mcp/context7/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "course-design",
+      "name": "Course design",
+      "description": "Design the structure of a technical course: measurable objectives, audience, modules, labs and assessments mapped to objectives, for approval before content is written.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-training",
+      "tags": [
+        "training",
+        "curriculum",
+        "objectives",
+        "labs",
+        "assessment"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/course-design",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/course-design/README.md",
+      "tests": [
+        "components/skills/course-design/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "amir_prisma_sdwan_training"
+      ],
+      "external": {}
+    },
+    {
+      "id": "create-project",
+      "name": "Create project",
+      "description": "Create a new, empty, independent project with the standard scaffold, local Git and client folders from a short idea, then enable the chosen marketplace profile.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-project",
+      "tags": [
+        "project",
+        "scaffold",
+        "setup",
+        "git"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "write-user-config",
+        "git-write",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/create-project",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/create-project/README.md",
+      "tests": [
+        "components/skills/create-project/tests/cases.json",
+        "components/skills/create-project/tests/test_scaffold.py"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "create_project"
+      ],
+      "external": {}
+    },
+    {
+      "id": "critical-analysis",
+      "name": "Critical analysis",
+      "description": "Evaluate a claim, plan or idea on evidence and logic, and say plainly where it is right, wrong or unproven.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-intelligence",
+      "tags": [
+        "review",
+        "reasoning",
+        "assumptions",
+        "challenge"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/critical-analysis",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/critical-analysis/README.md",
+      "tests": [
+        "components/skills/critical-analysis/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "amir_critical",
+        "challenge-idea"
+      ],
+      "external": {}
+    },
+    {
+      "id": "customer-discovery",
+      "name": "Customer discovery",
+      "description": "Prepare customer discovery and tailored technical questionnaires, then record answers, evidence and open items.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-consulting",
+      "tags": [
+        "consulting",
+        "discovery",
+        "questionnaire",
+        "workshop"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/customer-discovery",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/customer-discovery/README.md",
+      "tests": [
+        "components/skills/customer-discovery/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "customer-handover",
+      "name": "Customer handover",
+      "description": "Prepare handover and closure of an engagement: as-built summary, operations notes, open items, sign-off checklist and lessons learned.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-consulting",
+      "tags": [
+        "consulting",
+        "handover",
+        "closure",
+        "as-built"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/customer-handover",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/customer-handover/README.md",
+      "tests": [
+        "components/skills/customer-handover/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "data-wrangling",
+      "name": "Data wrangling",
+      "description": "Validate, clean, compare and summarise CSV, JSON and YAML files with a read-only checker and a full account of every row.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-data",
+      "tags": [
+        "data",
+        "csv",
+        "json",
+        "yaml",
+        "validation"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/data-wrangling",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/data-wrangling/README.md",
+      "tests": [
+        "components/skills/data-wrangling/tests/cases.json",
+        "components/skills/data-wrangling/tests/test_datacheck.py"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "decision-analysis",
+      "name": "Decision analysis",
+      "description": "Compare options against weighted criteria, including doing nothing and a cheaper route, and recommend one with confidence and reversibility.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-intelligence",
+      "tags": [
+        "decision",
+        "comparison",
+        "tradeoffs",
+        "options"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/decision-analysis",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/decision-analysis/README.md",
+      "tests": [
+        "components/skills/decision-analysis/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "decision-record",
+      "name": "Decision record",
+      "description": "Write an architecture decision record with context, options, decision, consequences and status, following the repository's own convention.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-architecture",
+      "tags": [
+        "adr",
+        "decision",
+        "architecture",
+        "documentation"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/decision-record",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/decision-record/README.md",
+      "tests": [
+        "components/skills/decision-record/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [
+        "adr"
+      ],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "dependency-analysis",
+      "name": "Dependency analysis",
+      "description": "Show what depends on what in code, packages or requirements, the order that follows, what a change affects, and which packages are at risk.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-development",
+      "tags": [
+        "dependencies",
+        "impact",
+        "packages",
+        "ordering"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "git-read",
+        "run-commands",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/dependency-analysis",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/dependency-analysis/README.md",
+      "tests": [
+        "components/skills/dependency-analysis/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "diagram-review",
+      "name": "Diagram review",
+      "description": "Check a technical, architecture or network diagram against its source material for correctness, missing elements, misleading direction or grouping, and readability.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-visualization",
+      "tags": [
+        "diagram",
+        "review",
+        "architecture",
+        "network"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/diagram-review",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/diagram-review/README.md",
+      "tests": [
+        "components/skills/diagram-review/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "external-delegate",
+      "name": "External delegate",
+      "description": "Hand one bounded task to an external coding agent the user has authorised and configured, then review the diff and run verification yourself.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-orchestration",
+      "tags": [
+        "orchestration",
+        "delegation",
+        "external-agent",
+        "verification"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "run-commands",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/external-delegate",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/external-delegate/README.md",
+      "tests": [
+        "components/skills/external-delegate/tests/cases.json",
+        "components/skills/external-delegate/tests/test_run_delegate.py"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "amir_cursor_subagent",
+        "amir_subagent_composer",
+        "cursor-composer-delegate",
+        "amir_portkey_subagent",
+        "amir_use_litellm_subagent",
+        "amir_claude_subagent"
+      ],
+      "external": {}
+    },
+    {
+      "id": "fact-check",
+      "name": "Fact check",
+      "description": "Check specific factual claims against primary sources and mark each supported, contradicted or unverifiable, with source and date.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-intelligence",
+      "tags": [
+        "facts",
+        "verification",
+        "sources",
+        "accuracy"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "network-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/fact-check",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/fact-check/README.md",
+      "tests": [
+        "components/skills/fact-check/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "feature-delivery",
+      "name": "Feature delivery",
+      "description": "Ordered recipe from requirements to a prepared change: discover, plan, implement, verify, review, prepare the commit, with a gate between stages.",
+      "version": "1.0.0",
+      "category": "workflow",
+      "pack": "amir-orchestration",
+      "tags": [
+        "workflow",
+        "delivery",
+        "feature"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "git-write",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/workflows/feature-delivery",
+      "entry": "WORKFLOW.md",
+      "documentation": "components/workflows/feature-delivery/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "git-change-prep",
+      "name": "Git change preparation",
+      "description": "Review the working tree, check for secrets, prepare a focused commit and draft a pull request description; pushes only on request.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-git",
+      "tags": [
+        "git",
+        "commit",
+        "pull-request",
+        "secrets"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "git-write",
+        "run-commands",
+        "network-read",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/git-change-prep",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/git-change-prep/README.md",
+      "tests": [
+        "components/skills/git-change-prep/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "git_commit",
+        "git_push",
+        "git_setup",
+        "git_tree"
+      ],
+      "external": {}
+    },
+    {
+      "id": "git-release",
+      "name": "Git release and rollback",
+      "description": "Prepare a version bump, changelog, tag proposal and release notes, or plan a safe rollback; publishes nothing without approval.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-git",
+      "tags": [
+        "git",
+        "release",
+        "changelog",
+        "versioning",
+        "rollback"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "git-write",
+        "run-commands",
+        "network-read",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/git-release",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/git-release/README.md",
+      "tests": [
+        "components/skills/git-release/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "rollback"
+      ],
+      "external": {}
+    },
+    {
+      "id": "git-safety",
+      "name": "Git safety",
+      "description": "No push, force-push, history rewrite, branch deletion or merge to the default branch without explicit instruction; check status before destructive commands.",
+      "version": "1.0.0",
+      "category": "rule",
+      "pack": "amir-core",
+      "tags": [
+        "rule",
+        "git",
+        "safety"
+      ],
+      "hosts": [
+        "claude",
+        "cursor"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/rules/git-safety",
+      "entry": "RULE.md",
+      "documentation": "components/rules/git-safety/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "git-worktrees",
+      "name": "Git worktrees",
+      "description": "Isolate parallel tasks in git worktrees, merge them through an ordered gate, resolve conflicts safely and clean up without losing work.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-git",
+      "tags": [
+        "git",
+        "worktree",
+        "parallel",
+        "merge",
+        "conflicts"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "git-write",
+        "run-commands",
+        "network-read",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/git-worktrees",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/git-worktrees/README.md",
+      "tests": [
+        "components/skills/git-worktrees/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "worktree_discipline"
+      ],
+      "external": {}
+    },
+    {
+      "id": "github",
+      "name": "GitHub (read-only)",
+      "description": "GitHub's official remote MCP server in read-only mode: repositories, issues, pull requests and users.",
+      "version": "1.0.0",
+      "category": "mcp",
+      "pack": "amir-integrations",
+      "tags": [
+        "github",
+        "git",
+        "code-hosting"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session"
+      ],
+      "source": "components/mcp/github",
+      "entry": "server.json",
+      "documentation": "components/mcp/github/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "iac-review",
+      "name": "Infrastructure as code review",
+      "description": "Review Terraform, Dockerfiles, Compose and similar files for secrets, state, privilege, pinning, destructive changes and drift.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-cloud",
+      "tags": [
+        "terraform",
+        "docker",
+        "compose",
+        "infrastructure",
+        "review"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "run-commands",
+        "git-read",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/iac-review",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/iac-review/README.md",
+      "tests": [
+        "components/skills/iac-review/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "terraform_review",
+        "docker_ops"
+      ],
+      "external": {}
+    },
+    {
+      "id": "implementation-plan",
+      "name": "Implementation plan",
+      "description": "Read the affected code, then write a right-sized plan with ordered steps that can each be checked, files, risks, tests and out-of-scope items.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-development",
+      "tags": [
+        "planning",
+        "implementation",
+        "scope",
+        "risk"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/implementation-plan",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/implementation-plan/README.md",
+      "tests": [
+        "components/skills/implementation-plan/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "plan",
+        "build_goal"
+      ],
+      "external": {}
+    },
+    {
+      "id": "implementation-worker",
+      "name": "Implementation worker",
+      "description": "Implements one bounded brief inside its allowed paths, runs the verification command and reports what it changed and what it could not do.",
+      "version": "1.0.0",
+      "category": "agent",
+      "pack": "amir-orchestration",
+      "tags": [
+        "agent",
+        "implementation",
+        "worker"
+      ],
+      "hosts": [
+        "claude"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/agents/implementation-worker",
+      "entry": "AGENT.md",
+      "documentation": "components/agents/implementation-worker/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "incident-report",
+      "name": "Incident report",
+      "description": "Write a blameless incident report with a sourced timeline, impact, root cause, contributing factors, open unknowns and corrective actions.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-troubleshooting",
+      "tags": [
+        "incident",
+        "postmortem",
+        "blameless",
+        "timeline"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/incident-report",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/incident-report/README.md",
+      "tests": [
+        "components/skills/incident-report/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [
+        "postmortem"
+      ],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "independent-reviewer",
+      "name": "Independent reviewer",
+      "description": "Reviews a result it did not produce against stated criteria and returns findings with evidence. It never edits.",
+      "version": "1.0.0",
+      "category": "agent",
+      "pack": "amir-orchestration",
+      "tags": [
+        "agent",
+        "review",
+        "verification"
+      ],
+      "hosts": [
+        "claude"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "git-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/agents/independent-reviewer",
+      "entry": "AGENT.md",
+      "documentation": "components/agents/independent-reviewer/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "knowledge-note",
+      "name": "Knowledge note",
+      "description": "Create, ingest, merge or promote a sourced knowledge note in a Markdown vault, with confidentiality label, duplicate check and related links.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-knowledge",
+      "tags": [
+        "knowledge-base",
+        "obsidian",
+        "ingestion",
+        "sources"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "read-knowledge",
+        "write-knowledge",
+        "network-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/knowledge-note",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/knowledge-note/README.md",
+      "tests": [
+        "components/skills/knowledge-note/tests/cases.json",
+        "components/skills/knowledge-note/tests/test_find_duplicates.py"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "knowledge-ingestion",
+        "palo-kb-add"
+      ],
+      "external": {}
+    },
+    {
+      "id": "knowledge-review",
+      "name": "Knowledge review",
+      "description": "Check knowledge notes for age, contradictions and outdated claims against current official documentation, and supersede old notes safely.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-knowledge",
+      "tags": [
+        "knowledge-base",
+        "obsidian",
+        "freshness",
+        "maintenance"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-knowledge",
+        "write-knowledge",
+        "network-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/knowledge-review",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/knowledge-review/README.md",
+      "tests": [
+        "components/skills/knowledge-review/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "knowledge-search",
+      "name": "Knowledge search",
+      "description": "Answer a question from a Markdown knowledge vault with cited note paths and headings, note freshness, and a plain statement when nothing is found.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-knowledge",
+      "tags": [
+        "knowledge-base",
+        "obsidian",
+        "retrieval",
+        "citations"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-knowledge",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/knowledge-search",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/knowledge-search/README.md",
+      "tests": [
+        "components/skills/knowledge-search/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "palo-kb-read"
+      ],
+      "external": {}
+    },
+    {
+      "id": "lead-and-worker",
+      "name": "Lead and worker",
+      "description": "The lead plans and briefs, one authorised worker implements, and the lead verifies independently and integrates.",
+      "version": "1.0.0",
+      "category": "workflow",
+      "pack": "amir-orchestration",
+      "tags": [
+        "workflow",
+        "orchestration",
+        "delegation"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "run-commands",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/workflows/lead-and-worker",
+      "entry": "WORKFLOW.md",
+      "documentation": "components/workflows/lead-and-worker/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "lesson-script",
+      "name": "Lesson script",
+      "description": "Write a lesson transcript and storyboard with narration, visuals per segment, timing, a fact-check list and tool-neutral hand-off notes for animation.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-training",
+      "tags": [
+        "training",
+        "lesson",
+        "storyboard",
+        "narration",
+        "video"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/lesson-script",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/lesson-script/README.md",
+      "tests": [
+        "components/skills/lesson-script/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "log-analysis",
+      "name": "Log analysis",
+      "description": "Find the first real failure in large logs, separate it from its consequences, and report patterns and rates without loading whole files.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-troubleshooting",
+      "tags": [
+        "logs",
+        "troubleshooting",
+        "evidence",
+        "timeline"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/log-analysis",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/log-analysis/README.md",
+      "tests": [
+        "components/skills/log-analysis/tests/cases.json",
+        "components/skills/log-analysis/tests/test_logscan.py"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "markdown-check",
+      "name": "Markdown check",
+      "description": "Find broken links and anchors, heading problems, unclosed code fences, uneven tables and trailing whitespace in Markdown files with a read-only script.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-documentation",
+      "tags": [
+        "markdown",
+        "validation",
+        "links",
+        "lint"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/markdown-check",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/markdown-check/README.md",
+      "tests": [
+        "components/skills/markdown-check/tests/cases.json",
+        "components/skills/markdown-check/tests/test_mdcheck.py"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "marketplace-help",
+      "name": "Marketplace help",
+      "description": "Find, inspect, plan, enable, disable, check and roll back marketplace capabilities for a project or one session with the amp tool.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-core",
+      "tags": [
+        "marketplace",
+        "catalog",
+        "activation",
+        "help"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/marketplace-help",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/marketplace-help/README.md",
+      "tests": [
+        "components/skills/marketplace-help/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "help",
+        "list_components",
+        "plugins_list",
+        "project_add_plugin",
+        "project_disable_plugin",
+        "project_list_plugins",
+        "configure_project",
+        "repair_project",
+        "validate_project",
+        "update_catalog"
+      ],
+      "external": {}
+    },
+    {
+      "id": "marketplace-maintenance",
+      "name": "Marketplace maintenance",
+      "description": "Maintainer checks for the marketplace: validation, generated-file drift, versions, broken references, duplicates, deprecations, and upgrade and rollback plans.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-maintenance",
+      "tags": [
+        "marketplace",
+        "maintenance",
+        "validation",
+        "release"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/marketplace-maintenance",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/marketplace-maintenance/README.md",
+      "tests": [
+        "components/skills/marketplace-maintenance/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "md-to-docx",
+      "name": "Markdown to Word",
+      "description": "Convert a Markdown file to Word, turning review markers into Word comments or removing them for a clean copy, and report what could not be converted.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-documentation",
+      "tags": [
+        "markdown",
+        "word",
+        "docx",
+        "conversion"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/md-to-docx",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/md-to-docx/README.md",
+      "tests": [
+        "components/skills/md-to-docx/tests/cases.json",
+        "components/skills/md-to-docx/tests/test_md2docx.py"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "amir_md_to_words"
+      ],
+      "external": {}
+    },
+    {
+      "id": "memory-capture",
+      "name": "Memory capture",
+      "description": "Add or correct one durable memory, decision, lesson or commitment as a Markdown note in the personal memory vault, previewed first.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-memory",
+      "tags": [
+        "memory",
+        "obsidian",
+        "commitments",
+        "notes"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-knowledge",
+        "write-knowledge",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/memory-capture",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/memory-capture/README.md",
+      "tests": [
+        "components/skills/memory-capture/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "amir_add_memory",
+        "amir_add_todo"
+      ],
+      "external": {}
+    },
+    {
+      "id": "memory-review",
+      "name": "Memory review",
+      "description": "Search the personal memory vault, list open commitments, and recap a day, session or project from its notes. Read-only by default.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-memory",
+      "tags": [
+        "memory",
+        "obsidian",
+        "commitments",
+        "recap"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-knowledge",
+        "write-knowledge",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/memory-review",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/memory-review/README.md",
+      "tests": [
+        "components/skills/memory-review/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "mermaid-diagram",
+      "name": "Mermaid diagram",
+      "description": "Create or repair correct, readable Mermaid diagrams (flowchart, sequence, state, ER, class, gantt) from verified source material.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-visualization",
+      "tags": [
+        "mermaid",
+        "diagram",
+        "flowchart",
+        "sequence",
+        "markdown"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "run-commands",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/mermaid-diagram",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/mermaid-diagram/README.md",
+      "tests": [
+        "components/skills/mermaid-diagram/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "microsoft-learn",
+      "name": "Microsoft Learn documentation",
+      "description": "Microsoft's official remote MCP server for searching and fetching Microsoft Learn and Azure documentation.",
+      "version": "1.0.0",
+      "category": "mcp",
+      "pack": "amir-integrations",
+      "tags": [
+        "documentation",
+        "azure",
+        "microsoft"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session"
+      ],
+      "source": "components/mcp/microsoft-learn",
+      "entry": "server.json",
+      "documentation": "components/mcp/microsoft-learn/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "migration-plan",
+      "name": "Migration plan",
+      "description": "Plan a migration or cutover with an inventory, a pilot, phases, validation gates, a rollback for each phase, freezes and communication points.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-architecture",
+      "tags": [
+        "migration",
+        "cutover",
+        "rollback",
+        "planning"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/migration-plan",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/migration-plan/README.md",
+      "tests": [
+        "components/skills/migration-plan/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "natural-writing",
+      "name": "Natural writing",
+      "description": "Edit prose so it reads naturally without changing its meaning, and check that every number, name, qualifier and caveat survived.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-documentation",
+      "tags": [
+        "writing",
+        "editing",
+        "tone",
+        "clarity"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/natural-writing",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/natural-writing/README.md",
+      "tests": [
+        "components/skills/natural-writing/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "amir_humanized",
+        "no-slop"
+      ],
+      "external": {}
+    },
+    {
+      "id": "network-design-review",
+      "name": "Network design review",
+      "description": "Review a network design for routing, redundancy, addressing, NAT, IPsec, MTU, segmentation, identity, SD-WAN and operational risk.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-networking",
+      "tags": [
+        "network",
+        "design",
+        "review",
+        "routing",
+        "sd-wan"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/network-design-review",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/network-design-review/README.md",
+      "tests": [
+        "components/skills/network-design-review/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "network-migration-plan",
+      "name": "Network migration plan",
+      "description": "Plan a network migration or cutover: site inventory, pilot, pre and post checks, traffic validation, rollback trigger and steps.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-networking",
+      "tags": [
+        "network",
+        "migration",
+        "cutover",
+        "rollback"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/network-migration-plan",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/network-migration-plan/README.md",
+      "tests": [
+        "components/skills/network-migration-plan/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "network-troubleshooting",
+      "name": "Network troubleshooting",
+      "description": "Troubleshoot a network fault from a defined flow, layer by layer, with read-only evidence first and one change at a time.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-networking",
+      "tags": [
+        "network",
+        "troubleshooting",
+        "packet-capture",
+        "connectivity"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read",
+        "run-commands",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/network-troubleshooting",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/network-troubleshooting/README.md",
+      "tests": [
+        "components/skills/network-troubleshooting/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "wireshark_packet_analysis",
+        "nmap_methodology"
+      ],
+      "external": {}
+    },
+    {
+      "id": "onboard-project",
+      "name": "Onboard project",
+      "description": "Adopt an existing repository into the standard project layout: discover what is there, propose a plan, then add only what is missing without overwriting anything.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-project",
+      "tags": [
+        "project",
+        "adopt",
+        "migration",
+        "scaffold"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [
+        "create-project"
+      ],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "run-commands",
+        "git-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/onboard-project",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/onboard-project/README.md",
+      "tests": [
+        "components/skills/onboard-project/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "onboard_project"
+      ],
+      "external": {}
+    },
+    {
+      "id": "paloalto-design-assessment",
+      "name": "Palo Alto Networks design assessment",
+      "description": "Assess the design and maturity of a Palo Alto Networks deployment from supplied evidence against published best-practice guidance.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-paloalto",
+      "tags": [
+        "palo-alto-networks",
+        "assessment",
+        "best-practice",
+        "maturity"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read",
+        "read-knowledge"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/paloalto-design-assessment",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/paloalto-design-assessment/README.md",
+      "tests": [
+        "components/skills/paloalto-design-assessment/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "paloalto-docs-research",
+      "name": "Palo Alto Networks documentation research",
+      "description": "Answer Prisma SASE, PAN-OS, Strata and related questions from current public vendor documentation, with quotes, URLs and versions.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-paloalto",
+      "tags": [
+        "palo-alto-networks",
+        "prisma-access",
+        "sd-wan",
+        "pan-os",
+        "research"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "network-read",
+        "read-knowledge"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/paloalto-docs-research",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/paloalto-docs-research/README.md",
+      "tests": [
+        "components/skills/paloalto-docs-research/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "prisma-sase-sme",
+        "prisma_access",
+        "prisma_sdwan",
+        "prisma_adem",
+        "prisma_scm_platform",
+        "prisma_security_policy",
+        "prisma_troubleshooting",
+        "prisma_ztna_access_agent",
+        "panos_ngfw",
+        "panos_api",
+        "panos_globalprotect",
+        "panos_panorama",
+        "panos_troubleshooting"
+      ],
+      "external": {}
+    },
+    {
+      "id": "pan-api-validator",
+      "name": "Palo Alto Networks API validator",
+      "description": "Validate PAN-OS, Prisma and Strata Cloud Manager API calls or sequences against the public API reference, read-only by default.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-paloalto",
+      "tags": [
+        "palo-alto-networks",
+        "api",
+        "validation",
+        "automation"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read",
+        "run-commands",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/pan-api-validator",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/pan-api-validator/README.md",
+      "tests": [
+        "components/skills/pan-api-validator/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "prisma_scm_api",
+        "scm-api"
+      ],
+      "external": {}
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright browser",
+      "description": "Official Microsoft Playwright MCP server for browser automation and end-to-end checks, with an in-memory browser profile.",
+      "version": "1.0.0",
+      "category": "mcp",
+      "pack": "amir-integrations",
+      "tags": [
+        "browser",
+        "testing",
+        "e2e"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "run-commands",
+        "network-read",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session"
+      ],
+      "source": "components/mcp/playwright",
+      "entry": "server.json",
+      "documentation": "components/mcp/playwright/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "ports-and-processes",
+      "name": "Ports and processes",
+      "description": "Never pick a fixed port, bind to loopback, check who owns a port before using it, and track and stop every process you start.",
+      "version": "1.0.0",
+      "category": "rule",
+      "pack": "amir-core",
+      "tags": [
+        "rule",
+        "ports",
+        "processes",
+        "safety"
+      ],
+      "hosts": [
+        "claude",
+        "cursor"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/rules/ports-and-processes",
+      "entry": "RULE.md",
+      "documentation": "components/rules/ports-and-processes/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "project-cleanup",
+      "name": "Project cleanup",
+      "description": "Audit a long-running project's stale documents and agent context, then archive, restore or delete only from a plan the user approved item by item.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-project",
+      "tags": [
+        "project",
+        "cleanup",
+        "archive",
+        "documentation"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/project-cleanup",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/project-cleanup/README.md",
+      "tests": [
+        "components/skills/project-cleanup/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "amir-project-cleanup",
+        "project_cleanup"
+      ],
+      "external": {}
+    },
+    {
+      "id": "project-handoff",
+      "name": "Project handoff",
+      "description": "Write one self-contained, evidence-labelled handoff file so a fresh session in any client can resume the work without the chat history.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-project",
+      "tags": [
+        "handoff",
+        "session",
+        "resume",
+        "context"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/project-handoff",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/project-handoff/README.md",
+      "tests": [
+        "components/skills/project-handoff/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "amir_handoff",
+        "handoff",
+        "cleanup_context"
+      ],
+      "external": {}
+    },
+    {
+      "id": "project-start",
+      "name": "Project start",
+      "description": "Start or resume a work session in an existing project: read its state, handoff, open work and effective capabilities, give a short brief and ask what to work on.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-project",
+      "tags": [
+        "project",
+        "session",
+        "resume",
+        "discovery"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "run-commands",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/project-start",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/project-start/README.md",
+      "tests": [
+        "components/skills/project-start/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "project-status",
+      "name": "Project status",
+      "description": "Read-only status, listing and validation of managed projects: scaffold and .amir checks, enabled capabilities, open sessions and open work, reported in a few lines.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-project",
+      "tags": [
+        "project",
+        "status",
+        "validate",
+        "read-only"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "git-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/project-status",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/project-status/README.md",
+      "tests": [
+        "components/skills/project-status/tests/cases.json",
+        "components/skills/project-status/tests/test_project_check.py"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "project_tasks",
+        "project_watch",
+        "project_cost"
+      ],
+      "external": {}
+    },
+    {
+      "id": "release-readiness",
+      "name": "Release readiness",
+      "description": "Give a go or no-go recommendation for a release from checked evidence on tests, defects, versions, changelog, rollback and documentation.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-quality",
+      "tags": [
+        "release",
+        "go-no-go",
+        "quality-gate",
+        "checklist"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "git-read",
+        "run-commands",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/release-readiness",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/release-readiness/README.md",
+      "tests": [
+        "components/skills/release-readiness/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "requirements-discovery",
+      "name": "Requirements discovery",
+      "description": "Run a short batched requirements interview and write a requirements document in which every requirement has an id and a testable acceptance criterion.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-project",
+      "tags": [
+        "requirements",
+        "prd",
+        "acceptance-criteria",
+        "discovery"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/requirements-discovery",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/requirements-discovery/README.md",
+      "tests": [
+        "components/skills/requirements-discovery/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "amir-prd-build",
+        "amir-prd-init",
+        "build-prd"
+      ],
+      "external": {}
+    },
+    {
+      "id": "researcher",
+      "name": "Researcher",
+      "description": "Reads and searches in bulk in a separate context and returns conclusions with sources, so the lead keeps the answer and not the file dumps.",
+      "version": "1.0.0",
+      "category": "agent",
+      "pack": "amir-orchestration",
+      "tags": [
+        "agent",
+        "research",
+        "reading",
+        "search"
+      ],
+      "hosts": [
+        "claude"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/agents/researcher",
+      "entry": "AGENT.md",
+      "documentation": "components/agents/researcher/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "scope-and-sow",
+      "name": "Scope and statement of work",
+      "description": "Write scope, statement of work or proposal text with testable acceptance criteria, and flag what needs commercial or legal review.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-consulting",
+      "tags": [
+        "consulting",
+        "scope",
+        "sow",
+        "proposal"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/scope-and-sow",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/scope-and-sow/README.md",
+      "tests": [
+        "components/skills/scope-and-sow/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "secrets-handling",
+      "name": "Secrets handling",
+      "description": "Never print, commit or pass secrets on a command line; refer to them by environment variable name, and act at once if one is exposed.",
+      "version": "1.0.0",
+      "category": "rule",
+      "pack": "amir-core",
+      "tags": [
+        "rule",
+        "security",
+        "secrets"
+      ],
+      "hosts": [
+        "claude",
+        "cursor"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/rules/secrets-handling",
+      "entry": "RULE.md",
+      "documentation": "components/rules/secrets-handling/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "security-config-review",
+      "name": "Security configuration review",
+      "description": "Review settings, access rights and secret handling against published guidance, verify fixes and collect audit evidence.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-security",
+      "tags": [
+        "security",
+        "hardening",
+        "access-review",
+        "secrets",
+        "compliance"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "run-commands",
+        "network-read",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/security-config-review",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/security-config-review/README.md",
+      "tests": [
+        "components/skills/security-config-review/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "security_scan",
+        "semgrep_policy"
+      ],
+      "external": {}
+    },
+    {
+      "id": "solution-design",
+      "name": "Solution design",
+      "description": "Turn requirements into a high-level design and, once agreed, a low-level design with interfaces, data, infrastructure and open questions.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-architecture",
+      "tags": [
+        "design",
+        "hld",
+        "lld",
+        "architecture"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/solution-design",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/solution-design/README.md",
+      "tests": [
+        "components/skills/solution-design/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "design"
+      ],
+      "external": {}
+    },
+    {
+      "id": "status-report",
+      "name": "Status report",
+      "description": "Write a weekly project status from real evidence: done, next, risks, decisions needed and milestones. Includes kickoff and workshop agendas.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-consulting",
+      "tags": [
+        "consulting",
+        "status",
+        "milestones",
+        "agenda"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "network-read"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/status-report",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/status-report/README.md",
+      "tests": [
+        "components/skills/status-report/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "subagent-orchestration",
+      "name": "Subagent orchestration",
+      "description": "Decide whether to delegate at all, then split work into bounded worker briefs, run a few in parallel, verify every result independently and integrate.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-orchestration",
+      "tags": [
+        "orchestration",
+        "subagents",
+        "delegation",
+        "verification"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/subagent-orchestration",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/subagent-orchestration/README.md",
+      "tests": [
+        "components/skills/subagent-orchestration/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "use_subagents",
+        "user_subagents2",
+        "amir-dev-subagents"
+      ],
+      "external": {}
+    },
+    {
+      "id": "tech-doc-review",
+      "name": "Technical document review",
+      "description": "Review a technical document for accuracy, completeness, consistency and operability on evidence, with no forced findings, and optionally compare two versions.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-documentation",
+      "tags": [
+        "documentation",
+        "review",
+        "accuracy",
+        "drift"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "network-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/tech-doc-review",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/tech-doc-review/README.md",
+      "tests": [
+        "components/skills/tech-doc-review/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "amir_doc_review",
+        "docs_sync"
+      ],
+      "external": {}
+    },
+    {
+      "id": "technical-doc-writer",
+      "name": "Technical document writer",
+      "description": "Write or update professional technical documentation in Markdown, with every factual claim traced to a source or labelled as an assumption.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-documentation",
+      "tags": [
+        "documentation",
+        "markdown",
+        "runbook",
+        "design",
+        "technical-writing"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read",
+        "git-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/technical-doc-writer",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/technical-doc-writer/README.md",
+      "tests": [
+        "components/skills/technical-doc-writer/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "amir_official_doc",
+        "documentation-generator",
+        "create-project-doc",
+        "document_max"
+      ],
+      "external": {}
+    },
+    {
+      "id": "technical-research",
+      "name": "Technical research",
+      "description": "Answer a technical question from official and primary sources, with a research plan, ranked sources, version and date checks, and stated gaps.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-intelligence",
+      "tags": [
+        "research",
+        "documentation",
+        "sources",
+        "versions"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "network-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/technical-research",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/technical-research/README.md",
+      "tests": [
+        "components/skills/technical-research/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "deep-research",
+        "context7_usage"
+      ],
+      "external": {}
+    },
+    {
+      "id": "test-plan",
+      "name": "Test plan",
+      "description": "Write a requirements-mapped test plan with functional, negative, boundary, failure, recovery and acceptance cases and a traceability table.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-quality",
+      "tags": [
+        "testing",
+        "requirements",
+        "traceability",
+        "acceptance"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/test-plan",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/test-plan/README.md",
+      "tests": [
+        "components/skills/test-plan/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "design_qa",
+        "generate-test-plan"
+      ],
+      "external": {}
+    },
+    {
+      "id": "threat-model",
+      "name": "Threat model",
+      "description": "Model assets, trust boundaries, entry points and STRIDE threats for a system or change, then rank mitigations against real controls.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-security",
+      "tags": [
+        "security",
+        "threat-model",
+        "stride",
+        "risk",
+        "design"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/threat-model",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/threat-model/README.md",
+      "tests": [
+        "components/skills/threat-model/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "training-review",
+      "name": "Training review",
+      "description": "Review training material for objective coverage, technical accuracy, pacing, valid assessments and visual quality, with evidence for each finding.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-training",
+      "tags": [
+        "training",
+        "review",
+        "assessment",
+        "quality"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "network-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/training-review",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/training-review/README.md",
+      "tests": [
+        "components/skills/training-review/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "troubleshoot",
+      "name": "Troubleshoot",
+      "description": "Diagnose a fault step by step to its root cause, with read-only evidence first and approval before any change, then prove the fix.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-troubleshooting",
+      "tags": [
+        "debugging",
+        "root-cause",
+        "diagnosis",
+        "operations"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "write-project",
+        "git-read",
+        "run-commands",
+        "network-read",
+        "external-write"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/troubleshoot",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/troubleshoot/README.md",
+      "tests": [
+        "components/skills/troubleshoot/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [
+        "root-cause-analysis"
+      ],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "ux-review",
+      "name": "UX review",
+      "description": "Review a user interface for journey problems, usability, WCAG 2.2 AA accessibility, responsive behaviour and visual consistency, with evidence for each finding.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-design",
+      "tags": [
+        "ux",
+        "accessibility",
+        "wcag",
+        "usability",
+        "responsive"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "network-read",
+        "run-commands"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/ux-review",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/ux-review/README.md",
+      "tests": [
+        "components/skills/ux-review/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "verify-implementation",
+      "name": "Verify implementation",
+      "description": "Prove that finished work meets its requirements by running the checks, mapping each requirement to evidence and naming what was not verified.",
+      "version": "1.0.0",
+      "category": "skill",
+      "pack": "amir-quality",
+      "tags": [
+        "verification",
+        "evidence",
+        "testing",
+        "completion"
+      ],
+      "hosts": [
+        "claude",
+        "cursor",
+        "codex",
+        "vscode",
+        "generic"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [
+        "read-project",
+        "git-read",
+        "run-commands",
+        "write-project"
+      ],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/skills/verify-implementation",
+      "entry": "SKILL.md",
+      "documentation": "components/skills/verify-implementation/README.md",
+      "tests": [
+        "components/skills/verify-implementation/tests/cases.json"
+      ],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [],
+      "external": {}
+    },
+    {
+      "id": "working-agreement",
+      "name": "Working agreement",
+      "description": "Shared behaviour for every agent: correctness first, clear brief communication, honest disagreement, stated uncertainty, verification before claiming done.",
+      "version": "1.0.0",
+      "category": "rule",
+      "pack": "amir-core",
+      "tags": [
+        "rule",
+        "behaviour",
+        "communication",
+        "verification"
+      ],
+      "hosts": [
+        "claude",
+        "cursor"
+      ],
+      "os": [
+        "windows",
+        "linux"
+      ],
+      "dependencies": [],
+      "conflicts": [],
+      "permissions": [],
+      "activation_scope": [
+        "project",
+        "session",
+        "task"
+      ],
+      "source": "components/rules/working-agreement",
+      "entry": "RULE.md",
+      "documentation": "components/rules/working-agreement/README.md",
+      "tests": [],
+      "status": "stable",
+      "aliases": [],
+      "replaces": [
+        "system_rules"
+      ],
+      "external": {}
+    }
+  ]
+}

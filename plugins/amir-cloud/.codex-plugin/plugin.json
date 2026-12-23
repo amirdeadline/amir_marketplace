@@ -1,0 +1,12 @@
+{
+  "name": "amir-cloud",
+  "version": "2.0.0",
+  "description": "Review cloud architectures and infrastructure as code, and use cloud CLIs safely.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "cloud",
+    "iac"
+  ]
+}

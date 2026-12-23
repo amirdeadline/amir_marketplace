@@ -1,0 +1,11 @@
+{
+  "name": "amir-git",
+  "version": "2.0.0",
+  "description": "Prepare commits, pull requests and releases, and work safely with worktrees. Nothing is pushed by default.",
+  "author": {
+    "name": "Amir"
+  },
+  "keywords": [
+    "git"
+  ]
+}

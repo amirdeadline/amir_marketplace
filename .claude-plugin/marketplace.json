@@ -1,0 +1,383 @@
+{
+  "name": "amir-marketplace",
+  "owner": {
+    "name": "Amir"
+  },
+  "metadata": {
+    "description": "Amir Marketplace: modular AI capability packs for Claude Code, Cursor and Codex.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "amir-architecture",
+      "description": "Design solutions, review architectures, record decisions and plan migrations.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-architecture",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "architecture",
+        "design"
+      ]
+    },
+    {
+      "name": "amir-automation",
+      "description": "Write idempotent, dry-run-capable automation scripts and API integrations.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-automation",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "automation",
+        "scripting"
+      ]
+    },
+    {
+      "name": "amir-benchmarks",
+      "description": "Reproducible comparison of models, skills, agents and workflows with fixtures.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-benchmarks",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ]
+    },
+    {
+      "name": "amir-business",
+      "description": "Validate business ideas and build plans that separate facts from assumptions.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-business",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "business"
+      ]
+    },
+    {
+      "name": "amir-cloud",
+      "description": "Review cloud architectures and infrastructure as code, and use cloud CLIs safely.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-cloud",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "cloud",
+        "iac"
+      ]
+    },
+    {
+      "name": "amir-consulting",
+      "description": "Customer discovery, scope and statements of work, status reporting and handover.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-consulting",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "consulting"
+      ]
+    },
+    {
+      "name": "amir-context",
+      "description": "Measure and reduce what an agent loads, and keep context accurate.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-context",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "context",
+        "tokens"
+      ]
+    },
+    {
+      "name": "amir-core",
+      "description": "Find, inspect, enable and roll back marketplace capabilities, plus the shared working rules.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-core",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "marketplace"
+      ]
+    },
+    {
+      "name": "amir-data",
+      "description": "Validate, normalise, compare and summarise CSV, JSON and YAML data.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-data",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "name": "amir-design",
+      "description": "Review user experience, accessibility and visual consistency with evidence.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-design",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "design",
+        "ux"
+      ]
+    },
+    {
+      "name": "amir-development",
+      "description": "Plan implementations, review code and analyse dependencies with evidence.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-development",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "development",
+        "code"
+      ]
+    },
+    {
+      "name": "amir-documentation",
+      "description": "Write, review, check and convert technical documentation without losing technical accuracy.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-documentation",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "documentation",
+        "writing"
+      ]
+    },
+    {
+      "name": "amir-git",
+      "description": "Prepare commits, pull requests and releases, and work safely with worktrees. Nothing is pushed by default.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-git",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "git"
+      ]
+    },
+    {
+      "name": "amir-integrations",
+      "description": "Official MCP server definitions, enabled per project or per session, and task workflows that use them.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-integrations",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "mcp",
+        "integrations"
+      ]
+    },
+    {
+      "name": "amir-intelligence",
+      "description": "Critical analysis, fact-checking, research and decision support that do not default to agreement.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-intelligence",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "reasoning",
+        "research"
+      ]
+    },
+    {
+      "name": "amir-knowledge",
+      "description": "Create, search and maintain attributed knowledge notes in an Obsidian knowledge base.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-knowledge",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "knowledge",
+        "obsidian"
+      ]
+    },
+    {
+      "name": "amir-maintenance",
+      "description": "Keep the marketplace healthy: validation, drift, versions, references and upgrade planning.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-maintenance",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "maintenance"
+      ]
+    },
+    {
+      "name": "amir-memory",
+      "description": "Capture and review durable personal memory, decisions, lessons and commitments in an Obsidian vault.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-memory",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "memory",
+        "obsidian"
+      ]
+    },
+    {
+      "name": "amir-networking",
+      "description": "Vendor-neutral network design review, troubleshooting and migration planning.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-networking",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "network"
+      ]
+    },
+    {
+      "name": "amir-orchestration",
+      "description": "Decide when to delegate, brief bounded workers, verify their results and integrate them.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-orchestration",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "agents",
+        "delegation"
+      ]
+    },
+    {
+      "name": "amir-paloalto",
+      "description": "Public-documentation-grounded research, API validation and design assessment for Palo Alto Networks products.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-paloalto",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "paloalto",
+        "sase",
+        "network-security"
+      ]
+    },
+    {
+      "name": "amir-project",
+      "description": "Create, start, adopt, check, hand off and clean up projects, and capture requirements.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-project",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "project"
+      ]
+    },
+    {
+      "name": "amir-quality",
+      "description": "Plan tests, verify implementations with real evidence and check release readiness.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-quality",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "testing",
+        "verification"
+      ]
+    },
+    {
+      "name": "amir-security",
+      "description": "Defensive security: threat modelling and configuration, identity and secret-handling review.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-security",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "security",
+        "defensive"
+      ]
+    },
+    {
+      "name": "amir-training",
+      "description": "Design courses, script lessons and review training material.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-training",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "training",
+        "education"
+      ]
+    },
+    {
+      "name": "amir-troubleshooting",
+      "description": "Structured troubleshooting, log analysis and incident reporting.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-troubleshooting",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "debugging",
+        "incident"
+      ]
+    },
+    {
+      "name": "amir-visualization",
+      "description": "Create and review Mermaid and technical diagrams.",
+      "version": "2.0.0",
+      "source": "./plugins/amir-visualization",
+      "author": {
+        "name": "Amir"
+      },
+      "category": "productivity",
+      "tags": [
+        "diagrams",
+        "mermaid"
+      ]
+    }
+  ]
+}
